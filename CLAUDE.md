@@ -20,6 +20,14 @@ This folder is the toolkit for the WordPress site. Full history and page/widget 
 - Style: no emoji/generic icon grids; photos with their own background get cut out (macOS Vision) and seated on a
   page-coloured shape.
 
+## Storage (hosting is small, ~500 MB used on 30/11/2026)
+- Photos: resize to max 1600 px long side, JPEG/WebP <= 200 KB, strip metadata/GPS before uploading. Linh may send
+  full-size photos — shrinking is our job.
+- Videos: NEVER upload to WordPress. YouTube (public or unlisted) embed only.
+- Unused media cleanup 30/11/2026: 40 deleted, all 46 unused files backed up in
+  ~/Documents/GG website/backups/media_unused_20261130/ (kept on site: honour photos 2437-2439, teachers 2856/2858,
+  old share image 2999).
+
 ## Requests from Hoang Linh (website mod)
 Website requests arrive in the Google Doc "Quản trị website"
 (id 1-YtbhO_GgA4Acea1c5pp63m0XzPaGkM10V4KYsLiDaQ), watched by `doc_watch.sh` (LaunchAgent com.nhan.ggweb.docwatch).
