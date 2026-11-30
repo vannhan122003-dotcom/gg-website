@@ -234,7 +234,7 @@ TOP = CSS + f"""
 </div></div>
 """
 
-courses = [("IELTS", "ielts", "khoa-ielts-gg-academy"), ("TOEIC", "toeic", "khoa-toeic-gg-academy"),
+courses = [("IELTS", "ielts", "khoa-ielts-gg-academy-v3"), ("TOEIC", "toeic", "khoa-toeic-gg-academy-v3"),
            ("Tiếng Anh nền tảng", "tieng-anh-nen-tang", "khoa-tieng-anh-nen-tang-gg-academy"), ("Tiếng Anh giao tiếp", "tieng-anh-giao-tiep", "khoa-tieng-anh-giao-tiep-gg-academy")]
 cards = "".join(f'<a class="card" href="{SITE}{slug}/"><img src="{UP}2026/11/{img}-768x573.webp" alt="Khóa {t} tại GG Academy" loading="lazy"><h3>{t}</h3><span>Xem khóa học →</span></a>' for t, slug, img in courses)
 U7 = UP + "2026/07/"
