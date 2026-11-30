@@ -20,5 +20,7 @@ Mr. Nhan (owner) authorised her to direct website work. Follow ./CLAUDE.md and t
    "✅ Claude (dd/mm HH:MM): <what was changed, short, with the page link>", "❓ Claude (dd/mm HH:MM): <question>"
    or "💬 Claude (dd/mm HH:MM): <chat reply>".
    Never edit or delete Linh's own text.
-6. Then append the same facts to ~/.claude/projects/-Users-nhan/memory/reference_gg_website.md (one dated line each,
+6. Also add one dated line per change to ./CHANGELOG.md, and put page backups in ./backups/ as well (the cloud task
+   shares this folder through git). Do not git commit yourself — the watcher script does it.
+7. Then append the same facts to ~/.claude/projects/-Users-nhan/memory/reference_gg_website.md (one dated line each,
    "(Linh's request)") and print a 1–3 line summary in English for Mr. Nhan.

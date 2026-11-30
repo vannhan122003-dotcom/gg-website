@@ -9,9 +9,12 @@ trap 'rmdir "$ST/lock"' EXIT
 H=$(fetch) || exit 0; [[ ${#H} -eq 64 ]] || exit 0
 [[ "$H" == "$(cat "$ST/last_hash" 2>/dev/null)" ]] && exit 0
 echo "=== $(date '+%d/%m %H:%M') doc changed, running Claude" >> $LOG
+git pull -q --rebase >> $LOG 2>&1   # get changes made by the cloud task
 OUT=$(perl -e 'alarm 1800; exec @ARGV' $HOME/.local/bin/claude -p "$(cat doc_prompt.md)" \
   --allowedTools "mcp__claude_ai_Google_Docs__read_doc mcp__claude_ai_Google_Docs__update_doc" 2>&1)
 echo "$OUT" >> $LOG
+git add -A && git commit -qm "Mac: Linh's doc requests $(date '+%d/%m %H:%M')" >> $LOG 2>&1
+git pull -q --rebase >> $LOG 2>&1; git push -q >> $LOG 2>&1
 sleep 20; fetch > "$ST/last_hash"     # include Claude's own ✅/❓ replies so they don't retrigger
 if ! print -r -- "$OUT" | grep -q "NOTHING-NEW"; then
   MSG=$(print -r -- "$OUT" | tail -3 | tr '\n"' ' ' | cut -c1-200)
