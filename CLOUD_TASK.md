@@ -11,6 +11,8 @@ The same job also runs on Mr. Nhan's Mac every 5 minutes when it is awake; you c
 - No Mac tools here: no Keychain, no `tools/snap` (Mac binary), no macOS Vision cut-outs, no ~/Documents.
   Backups go to ./backups/<what>_<yyyymmdd>_before_<change>.json (committed).
 
+Working hours 07:00-22:00 Mon-Sat (Asia/Saigon); the schedule already respects them.
+
 ## The job
 Follow doc_prompt.md exactly (read the Google Doc 1-YtbhO_GgA4Acea1c5pp63m0XzPaGkM10V4KYsLiDaQ with the Google Docs
 connector, handle only requests/messages without a ✅/❓/💬 Claude line, website scope only, reply in the doc), with
