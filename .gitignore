@@ -3,3 +3,4 @@ tools/snapscroll
 __pycache__/
 .DS_Store
 *.log
+.clasp.json

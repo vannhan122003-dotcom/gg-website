@@ -3,6 +3,8 @@
 DOC=1-YtbhO_GgA4Acea1c5pp63m0XzPaGkM10V4KYsLiDaQ
 DIR=$HOME/bin/ggweb; ST="$HOME/Library/Application Support/GGWeb"; LOG=$HOME/Library/Logs/ggweb-docwatch.log
 mkdir -p "$ST"; cd $DIR || exit 1
+# Heartbeat for the Google "Mac watch" script (tells Linh in the doc when this Mac is off).
+curl -sfL --max-time 20 "$(cat "$ST/macwatch_url" 2>/dev/null)" >/dev/null 2>&1
 # Working hours: 07:00-22:00, Monday-Saturday (Asia/Saigon). Requests outside wait for the next morning.
 H24=$(TZ=Asia/Saigon date +%H); DOW=$(TZ=Asia/Saigon date +%u)
 (( 10#$H24 < 7 || 10#$H24 >= 22 || DOW == 7 )) && exit 0
