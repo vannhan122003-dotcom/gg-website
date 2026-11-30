@@ -13,6 +13,10 @@ mkdir "$ST/lock" 2>/dev/null || { find "$ST/lock" -maxdepth 0 -mmin +45 -exec rm
 trap 'rmdir "$ST/lock"' EXIT
 H=$(fetch) || exit 0; [[ ${#H} -eq 64 ]] || exit 0
 [[ "$H" == "$(cat "$ST/last_hash" 2>/dev/null)" ]] && exit 0
+# Debounce: only start Claude when the doc has stopped changing (same text as the previous check),
+# so a request Linh is still typing does not start several runs.
+PREV=$(cat "$ST/seen_hash" 2>/dev/null); print -r -- "$H" > "$ST/seen_hash"
+[[ "$H" != "$PREV" ]] && exit 0
 echo "=== $(date '+%d/%m %H:%M') doc changed, running Claude" >> $LOG
 git pull -q --rebase >> $LOG 2>&1   # get changes made by the cloud task
 OUT=$(perl -e 'alarm 1800; exec @ARGV' $HOME/.local/bin/claude -p "$(cat doc_prompt.md)" \
