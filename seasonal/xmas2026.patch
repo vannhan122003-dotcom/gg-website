@@ -1,0 +1,94 @@
+--- build_home_designB.py
++++ build_home_designB.py
+@@ -196,6 +196,35 @@
+  .ggb .picC{grid-column:2;grid-row:1;order:0!important;width:140px!important;margin:0!important;justify-self:end}
+  .ggb .picC .arch{top:26px;left:-4px;right:-4px;border-radius:90px 90px 18px 18px}
+  .ggb .cwrap .grid2c{grid-column:1/-1;grid-row:2;margin-top:10px}}
++/* ===== CHRISTMAS 2026 (remove after the season: delete this block + XMAS bits) ===== */
++.ggb .mid .rbtn{position:relative;overflow:visible}
++.ggb .rbtn .hat{position:absolute;top:-24px;left:-16px;width:52px;height:auto;transform:rotate(-22deg);pointer-events:none;filter:drop-shadow(0 3px 4px rgba(0,0,0,.18))}
++.ggb .mq2{overflow:hidden;padding:2px 0 4px;margin:0 0 2px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%)}
++.ggb .mq2__t{display:flex;width:max-content;align-items:center;gap:10px;animation:ggmq2 34s linear infinite;white-space:nowrap}
++.ggb .mq2 span{font-size:14px;font-weight:700;color:#c62828;letter-spacing:.3px}
++.ggb .mq2 span.v{color:#1b7a3a}
++.ggb .mq2 i{font-style:normal;color:#9fc4e8;margin:0 14px;font-size:13px}
++@keyframes ggmq2{from{transform:translateX(calc(-50% - 5px))}to{transform:translateX(0)}}
++#gg-snow{position:fixed;inset:0;pointer-events:none;z-index:9990;overflow:hidden}
++#gg-snow i{position:absolute;top:-30px;color:#fff;font-style:normal;line-height:1;text-shadow:0 0 2px #4f86c0,0 0 7px rgba(60,120,190,.65);animation:ggfall linear infinite}
++@keyframes ggfall{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(28px,55vh) rotate(180deg)}100%{transform:translate(-10px,110vh) rotate(360deg)}}
++.ggb .rbtn.toeic .hat{left:auto;right:-16px;transform:rotate(22deg)}
++/* Christmas Eve header */
++html{overflow-x:clip}
++.ggb .hdr{position:relative;isolation:isolate;padding:16px 0 22px;margin-bottom:12px}
++.ggb .hsky{position:absolute;top:0;bottom:0;left:calc(50% - 50vw);width:100vw;z-index:-1;overflow:hidden;pointer-events:none;
++ background:radial-gradient(1.5px 1.5px at 12% 30%,#fff9 50%,transparent),radial-gradient(1px 1px at 33% 18%,#fff8 50%,transparent),radial-gradient(1.5px 1.5px at 58% 26%,#fff7 50%,transparent),radial-gradient(1px 1px at 81% 14%,#fff9 50%,transparent),radial-gradient(1px 1px at 92% 40%,#fff7 50%,transparent),linear-gradient(180deg,#06122a 0%,#0d2547 65%,#173a63 100%)}
++.ggb .hsky::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:12px;background:radial-gradient(28px 9px at 30px 12px,#f4f9ff 98%,transparent) 0 0/60px 12px repeat-x,linear-gradient(#0000 70%,#f4f9ff 70%)}
++.ggb .hsky i{position:absolute;top:-14px;color:#fff;font-style:normal;line-height:1;text-shadow:0 0 4px rgba(255,255,255,.7);animation:gghsnow linear infinite}
++@keyframes gghsnow{0%{transform:translate(0,0)}50%{transform:translate(12px,70px)}100%{transform:translate(-4px,150px)}}
++.ggb .hdr .logo{background:#fff;padding:5px 16px 5px 6px;border-radius:999px;box-shadow:0 2px 10px rgba(0,0,0,.25)}
++.ggb .hdr .logo span{color:var(--g)}
++.ggb .hdr .nav a{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.4)}.ggb .hdr .nav a:hover{color:#ffd76a}
++.ggb .hdr .lock small{color:#d8e4f5}
++.ggb .hdr .burger{color:#fff}
++@media (prefers-reduced-motion:reduce){.ggb .hsky i{animation:none;display:none}}
++@media (prefers-reduced-motion:reduce){.ggb .mq2__t{animation:none}#gg-snow{display:none}}
++@media (max-width:760px){.ggb .rbtn .hat{width:36px;top:-17px;left:-11px}.ggb .mq2 span{font-size:12.5px}}
+ </style>
+ """
+ 
+@@ -203,11 +232,26 @@
+         ("GG Academy - Đối tác Bạc của IDP IELTS", "GG Academy - IDP IELTS Silver Partner"), ("Thực hành Reading miễn phí", "Free Reading practice")]
+ one = "".join(f'<span class="vi">{a}</span><span class="en">{b}</span><b></b>' for a, b in msgs)
+ NAV = [("Trang chủ", SITE), ("Về GG", SITE + "ve-gg/"), ("Khóa học", SITE + "khoa-hoc/"), ("Góc học viên", SITE + "goc-hoc-vien/"), ("Liên hệ", SITE + "lien-he/")]
++HAT = ('<svg class="hat" viewBox="0 0 64 56" aria-hidden="true">'
++       '<path d="M8 44 C14 22 28 6 46 8 C56 9 60 18 58 30 C54 24 48 22 44 26 C38 32 40 40 40 44 Z" fill="#d62828"/>'
++       '<path d="M46 8 C52 9 57 14 58 22 C54 18 50 17 46 18 Z" fill="#a51d1d" opacity=".55"/>'
++       '<rect x="3" y="40" width="44" height="12" rx="6" fill="#fff" stroke="#e3e3e3"/>'
++       '<circle cx="56" cy="32" r="6.5" fill="#fff" stroke="#e3e3e3"/></svg>')
++xm = '<span>Merry Christmas</span><i>❄</i><span class="v">Giáng Sinh An Lành!</span><i>❄</i>'
++XMAS_MQ = f'<div class="mq2" aria-hidden="true"><div class="mq2__t">{xm*4}{xm*4}</div></div>'
++SNOW_JS = """<script>(function(){if(document.getElementById('gg-snow')||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
++var n=innerWidth<760?10:18,b=document.createElement('div');b.id='gg-snow';b.setAttribute('aria-hidden','true');
++for(var i=0;i<n;i++){var f=document.createElement('i');f.textContent='\u2744';var z=11+Math.random()*10;
++f.style.cssText='left:'+(Math.random()*100)+'%;font-size:'+z+'px;opacity:'+(.75+Math.random()*.25)+';animation-duration:'+(11+Math.random()*10)+'s;animation-delay:-'+(Math.random()*20)+'s';b.appendChild(f);}
++document.body.appendChild(b);
++var h=document.querySelector('.ggb .hsky');if(h){for(var j=0;j<(innerWidth<760?16:34);j++){var e=document.createElement('i');e.textContent='\u2744';
++e.style.cssText='left:'+(Math.random()*100)+'%;font-size:'+(7+Math.random()*7)+'px;opacity:'+(.6+Math.random()*.4)+';animation-duration:'+(5+Math.random()*5)+'s;animation-delay:-'+(Math.random()*10)+'s';h.appendChild(e);}}
++})();</script>"""
+ nav = "".join(f'<a href="{u}">{t}</a>' for t, u in NAV)
+ 
+ TOP = CSS + f"""
+ <div class="ggb"><div class="wrap">
+-  <div class="hdr">
++  <div class="hdr"><div class="hsky" aria-hidden="true"></div>
+     <a class="logo" href="{SITE}"><img src="{LOGO}" alt="GG Academy"><span>GG Academy</span></a>
+     <nav class="nav">{nav}</nav>
+     <div class="lock">
+@@ -218,6 +262,7 @@
+   </div>
+   <nav class="mnav">{nav}</nav>
+   <div class="mq" aria-hidden="true"><div class="mq__t">{one}{one}</div></div>
++  {XMAS_MQ}
+   <div class="hero3">
+     <h1>Chuyên gia đào tạo <em>IELTS &amp; TOEIC</em> <span style="white-space:nowrap">– Đà Nẵng</span></h1>
+     <p class="lead">Học đúng lộ trình, tiến bộ thấy rõ sau từng bài kiểm tra.</p>
+@@ -225,8 +270,8 @@
+       <div class="pic picL"><div class="arch"></div><img src="{TEACHER}" alt="Ms. An My – giáo viên IELTS 8.0 tại GG Academy" width="300" height="417"><span class="tag">Ms. An My · <b>IELTS 8.0</b></span></div>
+       <div class="mid">
+         <p class="tryline">Thực hành Reading miễn phí – làm bài ngay:</p>
+-        <a class="rbtn ielts" href="{IELTS_R}" target="_blank" rel="noopener">Thực hành IELTS Reading</a>
+-        <a class="rbtn toeic" href="{TOEIC_R}" target="_blank" rel="noopener">Thực hành TOEIC Reading</a>
++        <a class="rbtn ielts" href="{IELTS_R}" target="_blank" rel="noopener">{HAT}Thực hành IELTS Reading</a>
++        <a class="rbtn toeic" href="{TOEIC_R}" target="_blank" rel="noopener">{HAT}Thực hành TOEIC Reading</a>
+         <a class="consult" href="#dang-ky">Đăng ký tư vấn &amp; kiểm tra trình độ miễn phí →</a>
+       </div>
+     </div>
+@@ -298,7 +343,7 @@
+ <div class="br"><b>GG2 · Ngũ Hành Sơn</b><br>219 Nam Kỳ Khởi Nghĩa, P. Ngũ Hành Sơn, TP. Đà Nẵng<br>📞 <a href="tel:0365667730">0365 667 730</a></div>
+ <div class="br"><b>Hotline</b><br><a href="tel:0984351477">0984 351 477</a></div></div>"""
+ 
+-TOP = TOP + STICKY
++TOP = TOP + STICKY + SNOW_JS
+ 
+ def W(i, html): return {"id": i, "elType": "widget", "widgetType": "html", "isInner": False, "elements": [], "settings": {"html": html}}
+ def C(i, els, **st):
