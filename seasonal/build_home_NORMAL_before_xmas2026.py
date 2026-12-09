@@ -21,7 +21,7 @@ CSS = """
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* ===== GG homepage – design B (scoped to page 1448) ===== */
-body.page-id-1448,body.page-id-1448 #page,body.page-id-1448 .site-content,body.page-id-1448 #content,body.page-id-1448 .ast-container{background:#eef7ea!important}
+body.page-id-1448,body.page-id-1448 #page,body.page-id-1448 .site-content,body.page-id-1448 #content,body.page-id-1448 .ast-container{background:#C8E9EA!important}
 body.page-id-1448 .elementor-1448 .e-con{--padding-top:0;--padding-bottom:0;--padding-left:0;--padding-right:0}
 .ggb{--g:#0f4d3f;--g2:#1f7a5c;--lime:#7fbf3f;--ink:#14231e;--mut:#5c6b66;--line:#dfe8e2;font-family:"Be Vietnam Pro",system-ui,sans-serif;color:var(--ink);line-height:1.5}
 .ggb *,.ggb *::before,.ggb *::after{box-sizing:border-box}
@@ -33,7 +33,7 @@ body.page-id-1448 .elementor-1448 .e-con{--padding-top:0;--padding-bottom:0;--pa
 .ggb .hdr{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 0}
 .ggb .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:var(--ink)}
 .ggb .logo img{height:40px;width:auto}
-.ggb .nav{display:flex;gap:22px;font-weight:500;font-size:15px}
+.ggb .nav{display:flex;gap:20px;font-weight:500;font-size:15px;white-space:nowrap}.ggb .logo{white-space:nowrap}@media(max-width:1300px){.ggb .nav{gap:14px;font-size:14.5px}.ggb .logo span{display:none}}
 .ggb .nav a:hover{color:var(--g2)}
 .ggb .lock{display:flex;flex-direction:column;align-items:flex-end;gap:5px}
 .ggb .lock small{font-size:11px;color:var(--mut);font-weight:500}
@@ -59,7 +59,7 @@ body.page-id-1448 .elementor-1448 .e-con{--padding-top:0;--padding-bottom:0;--pa
 .ggb .hero{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:60px;align-items:center;padding:22px 0 40px}
 .ggb .pic{position:relative;width:300px;max-width:100%;padding-top:10px}
 .ggb .pic .arch{position:absolute;left:-22px;right:-22px;bottom:0;top:64px;border-radius:180px 180px 28px 28px;
-  background:linear-gradient(160deg,#e3f3d8 0%,#bfe2a8 55%,#8fca6e 100%);box-shadow:0 16px 36px rgba(15,77,63,.18)}
+  background:linear-gradient(160deg,#f3faef 0%,#dff0d4 55%,#c3e3ae 100%);box-shadow:0 16px 36px rgba(15,77,63,.18)}
 .ggb .pic img{position:relative;width:100%;height:auto;display:block;filter:drop-shadow(0 8px 14px rgba(15,77,63,.18))}
 .ggb .pic .tag{position:absolute;right:-34px;bottom:26px;background:#fff;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;
   color:#14231e;box-shadow:0 8px 20px rgba(0,0,0,.12);white-space:nowrap}
@@ -202,7 +202,7 @@ body.page-id-1448 .wp-elce{transform:scale(.72);transform-origin:bottom right}
 msgs = [("Chào mừng bạn đến với GG Academy", "Welcome to GG Academy"), ("Luyện thi IELTS &amp; TOEIC - Đà Nẵng", "IELTS &amp; TOEIC prep - Da Nang"),
         ("GG Academy - Đối tác Bạc của IDP IELTS", "GG Academy - IDP IELTS Silver Partner"), ("Thực hành Reading miễn phí", "Free Reading practice")]
 one = "".join(f'<span class="vi">{a}</span><span class="en">{b}</span><b></b>' for a, b in msgs)
-NAV = [("Trang chủ", SITE), ("Về GG", SITE + "ve-gg/"), ("Khóa học", SITE + "khoa-hoc/"), ("Góc học viên", SITE + "goc-hoc-vien/"), ("Liên hệ", SITE + "lien-he/")]
+NAV = [("Trang chủ", SITE), ("Về GG", SITE + "ve-gg/"), ("Khóa học", SITE + "khoa-hoc/"), ("Góc học viên", SITE + "goc-hoc-vien/"), ("Liên hệ", SITE + "lien-he/"), ("Ôn bài cũ", SITE + "on-bai-cu/")]
 nav = "".join(f'<a href="{u}">{t}</a>' for t, u in NAV)
 
 TOP = CSS + f"""

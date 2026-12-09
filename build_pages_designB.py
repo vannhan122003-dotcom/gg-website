@@ -14,7 +14,7 @@ UP = "https://ggacademy.edu.vn/wp-content/uploads/"
 LOGO = UP + "2026/07/Logo-GG-1-895x1024.png"
 IDP = UP + "2026/11/idp-ielts-logo.png"
 SITE = "https://ggacademy.edu.vn/"
-NAV = [("Trang chủ", SITE), ("Về GG", SITE + "ve-gg/"), ("Khóa học", SITE + "khoa-hoc/"), ("Góc học viên", SITE + "goc-hoc-vien/"), ("Liên hệ", SITE + "lien-he/")]
+NAV = [("Trang chủ", SITE), ("Về GG", SITE + "ve-gg/"), ("Khóa học", SITE + "khoa-hoc/"), ("Góc học viên", SITE + "goc-hoc-vien/"), ("Liên hệ", SITE + "lien-he/"), ("Kiến thức Quan trọng", SITE + "on-bai-cu/")]
 nav = "".join(f'<a href="{u}">{t}</a>' for t, u in NAV)
 msgs = [("Chào mừng bạn đến với GG Academy", "Welcome to GG Academy"), ("Luyện thi IELTS &amp; TOEIC - Đà Nẵng", "IELTS &amp; TOEIC prep - Da Nang"),
         ("GG Academy - Đối tác Bạc của IDP IELTS", "GG Academy - IDP IELTS Silver Partner"), ("Thực hành Reading miễn phí", "Free Reading practice")]
@@ -25,7 +25,7 @@ HTML = """
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* ===== GG design B – site pages (only pages that contain .ggb-site) ===== */
-body:has(.ggb-site),body:has(.ggb-site) #page,body:has(.ggb-site) .site-content,body:has(.ggb-site) #content,body:has(.ggb-site) .ast-container{background:#eef7ea!important}
+body:has(.ggb-site),body:has(.ggb-site) #page,body:has(.ggb-site) .site-content,body:has(.ggb-site) #content,body:has(.ggb-site) .ast-container{background:#C8E9EA!important}
 .ggb-site{--g:#0f4d3f;--g2:#1f7a5c;--lime:#7fbf3f;--ink:#14231e;--mut:#5c6b66;font-family:"Be Vietnam Pro",system-ui,sans-serif;color:var(--ink);line-height:1.5}
 .ggb-site *{box-sizing:border-box}
 .ggb-site a{text-decoration:none;color:inherit}
@@ -34,7 +34,7 @@ body:has(.ggb-site),body:has(.ggb-site) #page,body:has(.ggb-site) .site-content,
 .ggb-site .hdr{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 0}
 .ggb-site .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px}
 .ggb-site .logo img{height:40px;width:auto}
-.ggb-site .nav{display:flex;gap:22px;font-weight:500;font-size:15px}
+.ggb-site .nav{display:flex;gap:20px;font-weight:500;font-size:15px;white-space:nowrap}.ggb-site .logo{white-space:nowrap;flex-shrink:0}.ggb-site .wrap:has(>.hdr){max-width:1380px}@media(max-width:1600px){.ggb-site .nav{gap:14px;font-size:14.5px}}@media(max-width:1440px){.ggb-site .hdr .lock{zoom:.85}.ggb-site .nav{gap:11px;font-size:14px}}@media(max-width:1240px){.ggb-site .hdr .lock{zoom:.72}.ggb-site .logo{font-size:16px}.ggb-site .nav{gap:9px;font-size:13.5px}}
 .ggb-site .nav a{padding:4px 2px;border-bottom:2px solid transparent}
 .ggb-site .nav a:hover{color:var(--g2)}
 .ggb-site .nav a.on{color:var(--g);font-weight:700;border-bottom-color:var(--lime)}
@@ -88,9 +88,32 @@ body:has(.ggb-site) .wpcf7 select{height:50px!important;-webkit-appearance:menul
 body:has(.ggb-site) .wpcf7 input[type=submit]{width:100%;background:linear-gradient(90deg,#0f4d3f,#1f7a5c);color:#fff;border:0;border-radius:12px;padding:15px;font-weight:700;font-size:16px;cursor:pointer}
 /* chat buttons: same animation, smaller */
 body:has(.ggb-site) .wp-elce{transform:scale(.72);transform-origin:bottom right}
+/* ===== CHRISTMAS 2026 banner (same as home; remove after the season: delete this block + XMAS bits) ===== */
+html{overflow-x:clip}
+.ggb-site .hdr{position:relative;isolation:isolate;padding:16px 0 22px;margin-bottom:12px}
+.ggb-site .hsky{position:absolute;top:0;bottom:0;left:calc(50% - 50vw);width:100vw;z-index:-1;overflow:hidden;pointer-events:none;
+ background:radial-gradient(1.5px 1.5px at 12% 30%,#fff9 50%,transparent),radial-gradient(1px 1px at 33% 18%,#fff8 50%,transparent),radial-gradient(1.5px 1.5px at 58% 26%,#fff7 50%,transparent),radial-gradient(1px 1px at 81% 14%,#fff9 50%,transparent),radial-gradient(1px 1px at 92% 40%,#fff7 50%,transparent),linear-gradient(180deg,#06122a 0%,#0d2547 65%,#173a63 100%)}
+.ggb-site .hsky::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:12px;background:radial-gradient(28px 9px at 30px 12px,#f4f9ff 98%,transparent) 0 0/60px 12px repeat-x,linear-gradient(#0000 70%,#f4f9ff 70%)}
+.ggb-site .hsky i{position:absolute;top:-14px;color:#fff;font-style:normal;line-height:1;text-shadow:0 0 4px rgba(255,255,255,.7);animation:gghsnow linear infinite}
+@keyframes gghsnow{0%{transform:translate(0,0)}50%{transform:translate(12px,70px)}100%{transform:translate(-4px,150px)}}
+.ggb-site .hdr .logo{background:#fff;padding:5px 16px 5px 6px;border-radius:999px;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.ggb-site .hdr .logo span{color:var(--g)}
+.ggb-site .hdr .nav a{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.4)}.ggb-site .hdr .nav a:hover{color:#ffd76a}
+.ggb-site .hdr .nav a.on{color:#ffd76a;border-bottom-color:#ffd76a}
+.ggb-site .hdr .lock small{color:#d8e4f5}
+.ggb-site .hdr .burger{color:#fff}
+.ggb-site .mq2{overflow:hidden;padding:2px 0 4px;margin:-8px 0 14px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%)}
+.ggb-site .mq2__t{display:flex;width:max-content;align-items:center;gap:10px;animation:ggxmq 34s linear infinite;white-space:nowrap}
+.ggb-site .mq2 span{font-size:14px;font-weight:700;color:#c62828;letter-spacing:.3px}
+.ggb-site .mq2 span.v{color:#1b7a3a}
+.ggb-site .mq2 i{font-style:normal;color:#9fc4e8;margin:0 14px;font-size:13px}
+@keyframes ggxmq{from{transform:translateX(calc(-50% - 5px))}to{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){.ggb-site .hsky i{display:none}.ggb-site .mq2__t{animation:none}}
+@media (max-width:760px){.ggb-site .mq2 span{font-size:12.5px}}
+/* ===== end CHRISTMAS 2026 ===== */
 </style>
 <div class="ggb-site"><div class="wrap">
-  <div class="hdr">
+  <div class="hdr"><div class="hsky" aria-hidden="true"></div>
     <a class="logo" href="@@SITE@@"><img src="@@LOGO@@" alt="GG Academy"><span>GG Academy</span></a>
     <nav class="nav">@@nav@@</nav>
     <div class="lock">
@@ -101,11 +124,17 @@ body:has(.ggb-site) .wp-elce{transform:scale(.72);transform-origin:bottom right}
   </div>
   <nav class="mnav">@@nav@@</nav>
   <div class="mq" aria-hidden="true"><div class="mq__t">@@one@@@@one@@</div></div>
+  @@XMQ@@
 </div></div>
 <script>(function(){var p=location.pathname.replace(/\\/+$/,'/');var k=/\\/(ielts|toeic|tieng-anh-nen-tang|tieng-anh-giao-tiep)\\//.test(p)?'/khoa-hoc/':p;
-document.querySelectorAll('.ggb-site .nav a,.ggb-site .mnav a').forEach(function(a){if(new URL(a.href).pathname===k)a.classList.add('on')});})();</script>
+document.querySelectorAll('.ggb-site .nav a,.ggb-site .mnav a').forEach(function(a){if(new URL(a.href).pathname===k)a.classList.add('on')});})();
+(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;var h=document.querySelector('.ggb-site .hsky');if(!h||h.children.length)return;
+for(var j=0;j<(innerWidth<760?16:34);j++){var e=document.createElement('i');e.textContent='\\u2744';
+e.style.cssText='left:'+(Math.random()*100)+'%;font-size:'+(7+Math.random()*7)+'px;opacity:'+(.6+Math.random()*.4)+';animation-duration:'+(5+Math.random()*5)+'s;animation-delay:-'+(Math.random()*10)+'s';h.appendChild(e);}})();</script>
 """
-for _k, _v in dict(SITE=SITE, LOGO=LOGO, IDP=IDP, nav=nav, one=one).items():
+xm = '<span>Merry Christmas</span><i>❄</i><span class="v">Giáng Sinh An Lành!</span><i>❄</i>'
+XMQ = f'<div class="mq2" aria-hidden="true"><div class="mq2__t">{xm*4}{xm*4}</div></div>'  # CHRISTMAS 2026
+for _k, _v in dict(SITE=SITE, LOGO=LOGO, IDP=IDP, nav=nav, one=one, XMQ=XMQ).items():
     HTML = HTML.replace("@@" + _k + "@@", _v)
 
 HTML = HTML + STICKY

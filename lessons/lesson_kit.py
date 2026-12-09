@@ -1,0 +1,121 @@
+"""Shared parts for VIETNAMESE-EXPLANATION lessons (from Hedging, 09/12/2026).
+Explanations / instructions / answer notes: Vietnamese only. Examples, exercises, options: English.
+Terms: English with Vietnamese beside them. Titles: English first, then Vietnamese."""
+import html, os, random, re
+D = os.path.dirname(os.path.abspath(__file__))
+PHONE = "0984 351 477"; ZALO = "https://zalo.me/0984351477"
+
+def t(en): return f"<i>{en}</i>"                       # an English term inside Vietnamese text
+VI = {}   # English example sentence -> Vietnamese translation (shown under the example)
+def _plain(s): return " ".join(re.sub(r"<[^>]+>", "", re.sub(r"<span class='vi'>.*?</span>", "", s)).split())
+COLLECT = os.environ.get("TVCOLLECT")   # debugging aid: list the sentences that need a translation
+def _tv(s):
+    if COLLECT:
+        open(COLLECT, "a").write(_plain(s) + "\n"); return ""
+    if not VI: return ""
+    k = _plain(s)
+    if k not in VI: raise KeyError("no Vietnamese for: " + k)
+    return f'<span class="tv">{VI[k]}</span>'
+tv = _tv
+def ex(*items): return '<ul class="ex">' + "".join(f"<li>{i}</li>" for i in items) + "</ul>"
+def xo(*pairs):
+    return '<ul class="ex xo">' + "".join(f'<li><span class="x">✗</span> {w}{_tv(w)}<span class="o">✓</span> {r}{_tv(r)}</li>' for w, r in pairs) + "</ul>"
+def box(s): return f'<div class="box">{s}</div>'
+def note(s, items=None): return f'<div class="note"><p>{s}</p>{ex(*items) if items else ""}</div>'
+def pic(src, alt, s): return f'<div class="ev sp"><img src="{src}" alt="{alt}"><p>{s}</p></div>'
+def h3(en, vn): return f'<h3>{en} <span class="vi">· {vn}</span></h3>'
+def table(head, rows): return "<table><tr>" + "".join(f"<th>{h}</th>" for h in head) + "</tr>" + "".join("<tr>" + "".join(f"<td>{c}{_tv(c) if VI and _plain(c) in VI else ''}</td>" for c in r) + "</tr>" for r in rows) + "</table>"
+
+def shuffle(EX, seed):
+    """Correct option is listed FIRST in the source; spread answers evenly over A-D."""
+    rng = random.Random(seed); out_all = []
+    for title, vn, items in EX:
+        pos = ([0, 1, 2, 3] * ((len(items) + 3) // 4))[:len(items)]
+        rng.shuffle(pos); out = []
+        for (stem, opts, why), p in zip(items, pos):
+            assert len(set(opts)) == 4, opts
+            wrong = opts[1:]; rng.shuffle(wrong)
+            out.append((stem, wrong[:p] + [opts[0]] + wrong[p:], p, why))
+        out_all.append((title, vn, out))
+    return out_all
+
+def render_mc(title, vn, items, stem_bad=False):
+    h = f'<h3 class="exh">{title} <span class="vi">· {vn}</span></h3>'
+    for i, (stem, opts, ans, why) in enumerate(items):
+        one = " one" if max(len(o) for o in opts) > 28 else ""
+        bt = "".join(f'<button data-j="{j}">{"ABCD"[j]}. {html.escape(o)}</button>' for j, o in enumerate(opts))
+        s = html.escape(stem).replace("______", "<span class=gap>______</span>")
+        st = f"{i+1}." if not stem else f'{i+1}. <span class="bad">{s}</span>' if stem_bad else f"{i+1}. {s}"
+        h += f'<div class="q" data-a="{ans}" data-w="{html.escape(why)}"><p class="s">{st}</p><div class="opts{one}">{bt}</div><div class="fb"></div></div>'
+    return h
+
+GAPRE = re.compile(r"\[\[(.+?)\]\]")
+def render_gap(title, vn, passages, start=1):
+    n = [start - 1]
+    def rep(m):
+        n[0] += 1
+        return f'<span class="gn">({n[0]})</span><input class="gi" data-a="{html.escape(m.group(1).lower())}" aria-label="gap {n[0]}" autocomplete="off" spellcheck="false">'
+    h = f'<h3 class="exh">{title} <span class="vi">· {vn}</span></h3>'
+    for words, text in passages:
+        ans = GAPRE.findall(text)
+        assert sorted(w.lower() for w in words) == sorted(a.lower() for a in ans), (words, ans)
+        h += f'<div class="gset"><div class="wbox">{"".join(f"<span>{w}</span>" for w in words)}</div><div class="passage">{GAPRE.sub(rep, text)}</div><button class="chk">Kiểm tra đáp án</button><p class="gs"></p></div>'
+    return h
+
+def bad_items(prompts, ka="a-"):
+    """Sentences to rewrite (each one has a problem)."""
+    return "".join(f'<div class="wq"><p class="s">{i+1}. <span class="bad">{html.escape(s)}</span></p><textarea class="wa" rows="2" data-k="{ka}{i+1}" data-q="{i+1}. {html.escape(s)}"></textarea></div>' for i, s in enumerate(prompts))
+
+def writing(key, lesson, ex_a, ex_a_vn, ex_b, ex_b_vn, fx, prompt_note, para_task, para_box, kb="b"):
+    """Free writing sent to Mr. Nhân via Zalo. fx = the writing items (bad_items(...) or own); kb = paragraph key."""
+    h = f'''<div class="send"><h3>Free Writing · Bài viết gửi thầy Nhân chấm</h3>
+<p>Bài làm được lưu tự động trên máy này. Nhập họ tên và lớp tại đây. Làm xong {ex_a} và {ex_b}, bấm nút ở cuối bài: bài làm được sao chép và Zalo mở khung chat với thầy Nhân ({PHONE}). Dán bài (Ctrl+V, hoặc nhấn giữ và chọn Dán) rồi gửi.</p>
+<div class="sf"><input id="sn" placeholder="Họ và tên · Full name"><input id="sc" placeholder="Lớp · Class"></div></div>
+<h3 class="exh">{ex_a} <span class="vi">· {ex_a_vn}</span></h3>{prompt_note}{fx}
+<h3 class="exh">{ex_b} <span class="vi">· {ex_b_vn}</span></h3>{para_task}{para_box}
+<div class="wq"><textarea class="wa big" rows="9" data-k="{kb}" data-q="{ex_b}"></textarea><p class="wc" id="wc">0 words</p></div>
+<div class="sendbtn"><button class="chk" id="zs">Sao chép và gửi qua Zalo · Copy &amp; send</button><p class="gs" id="zm"></p></div>'''
+    js = """<script>(function(){var K='%s',A=document.querySelectorAll('.wa'),wc=document.getElementById('wc');
+function cnt(){var x=document.querySelector('[data-k=%s]').value.trim();wc.textContent=(x?x.split(/\\s+/).length:0)+' words'}
+A.forEach(function(a){a.value=localStorage.getItem(K+a.dataset.k)||'';a.addEventListener('input',function(){localStorage.setItem(K+a.dataset.k,a.value);cnt()})});cnt();
+['sn','sc'].forEach(function(id){var e=document.getElementById(id);e.value=localStorage.getItem('gg_fts_'+id)||'';e.oninput=function(){localStorage.setItem('gg_fts_'+id,e.value)}});
+function copy(x){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(x);var y=document.createElement('textarea');y.value=x;document.body.appendChild(y);y.select();document.execCommand('copy');y.remove();return Promise.resolve()}
+document.getElementById('zs').onclick=function(){var n=document.getElementById('sn').value.trim(),c=document.getElementById('sc').value.trim(),m=document.getElementById('zm');
+if(!n){m.textContent='Vui lòng nhập họ và tên.';return}
+var x='GG Academy – %s\\nHọ tên: '+n+'\\nLớp: '+(c||'-')+'\\n\\n%s\\n',done=0;
+A.forEach(function(a){var v=a.value.trim();if(a.dataset.k==='%s')x+='\\n%s ('+(v?v.split(/\\s+/).length:0)+' words)\\n'+(v||'(chưa làm)')+'\\n';else x+=a.dataset.q+'\\n→ '+(v||'(chưa làm)')+'\\n';if(v)done++});
+if(!done){m.textContent='Bạn chưa làm bài.';return}
+copy(x).then(function(){m.textContent='✓ Đã sao chép. Zalo đang mở – hãy dán bài và gửi cho thầy Nhân.';window.open('%s','_blank')},function(){m.textContent='Không sao chép được – hãy tự chọn và sao chép bài làm.'})};})();</script>""" % (key, kb, lesson, ex_a, kb, ex_b, ZALO)
+    return h, js
+
+def mc_js(total):
+    return """<script>(function(){var done=0,right=0,tot=%d,sc=document.getElementById('score');
+document.querySelectorAll('.q').forEach(function(q){var a=+q.dataset.a,o=q.querySelector('.opts'),fb=q.querySelector('.fb'),ans=false;
+o.querySelectorAll('button').forEach(function(b){b.onclick=function(){if(ans)return;ans=true;done++;var j=+b.dataset.j;
+if(j===a){b.classList.add('ok');right++}else{b.classList.add('no');o.children[a].classList.add('ok')}
+fb.innerHTML=(j===a?'✓ Đúng. ':'✗ Đáp án: '+'ABCD'[a]+'. ')+q.dataset.w;fb.classList.add('show');
+sc.textContent='Trắc nghiệm: '+right+' / '+done+' câu đúng (còn '+(tot-done)+' câu)';}});});
+document.querySelectorAll('.gset').forEach(function(s){s.querySelector('.chk').onclick=function(){var r=0,g=s.querySelectorAll('.gi');
+g.forEach(function(i){var v=i.value.trim().toLowerCase().replace(/\\s+/g,' ');var ok=v===i.dataset.a;i.classList.toggle('ok',ok);i.classList.toggle('no',!ok);if(ok)r++;
+var n=i.nextElementSibling;if(n&&n.classList.contains('ga'))n.remove();if(!ok){var e=document.createElement('span');e.className='ga';e.textContent=i.dataset.a;i.after(e)}});
+s.querySelector('.gs').textContent=r+' / '+g.length+' câu đúng'+(r<g.length?' — đáp án đúng hiện bên cạnh ô màu đỏ.':'.');};});})();</script>""" % total
+
+def page(title_en, title_vn, crumb_html, lead, sections, practice, js):
+    css = open(os.path.join(D, "lesson.css")).read()
+    def letter(body):
+        n = iter("abcdefghij")
+        return re.sub(r"<h3>", lambda m: f"<h3>{next(n)}. ", body)
+    sections = [(L, en, vn, letter(body)) for L, en, vn, body in sections]
+    secs = "".join(f'<section class="card"><h2><span class="n">{L}</span><span>{en} <span class="vn">· {vn}</span></span></h2>{body}</section>' for L, en, vn, body in sections)
+    return f"""<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title_en} · {title_vn} – PREVIEW</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="elce.css"><style>{css}</style></head><body>
+<div class="pv">BẢN XEM TRƯỚC – CHƯA ĐĂNG · PRIVATE PREVIEW, NOT PUBLISHED</div>
+<main class="ls">
+{crumb_html}
+<section class="card head"><figure class="au"><img src="nhan_avatar.jpg" alt="Mr. Phạm Văn Nhân"><figcaption>Mr. Phạm Văn Nhân<a href="{ZALO}" target="_blank" rel="noopener">{PHONE}</a></figcaption></figure><h1>{title_en}<span class="vn">{title_vn}</span></h1>
+<p class="lead">{lead}</p></section>
+{secs}
+<section class="card" id="practice"><h2><span class="n p">✓</span><span>Practice <span class="vn">· Luyện tập</span></span></h2>{practice}<p class="score" id="score"></p></section>
+</main><div class="wp-elce" style="right:0;left:unset;transform:scale(.72);transform-origin:bottom right"><div id="elce-zalo" class="elce-contact"><div class="elce-phone"><div class="elce-phone-circle-fill"></div><div class="elce-phone-img-circle"><a target="_blank" rel="noopener" href="{ZALO}"><img src="https://ggacademy.edu.vn/wp-content/plugins/yivic-easy-live-chat-express/assets/src/images/zalo.png" alt="Zalo thầy Nhân {PHONE}"></a></div></div><a class="zlab" target="_blank" rel="noopener" href="{ZALO}">Gởi thầy Nhân chấm</a></div></div>{js}</body></html>"""

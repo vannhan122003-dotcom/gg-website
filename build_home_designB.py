@@ -4,7 +4,7 @@ Original saved in ~/Documents/GG website/backups/home_1448_FULL_before_designB_2
 and as draft page 3036 ("Trang chủ – BẢN GỐC")."""
 import sys, json
 sys.path.insert(0, "/Users/nhan/bin/ggweb")
-import wp
+import wp, wotd
 from gg_sticky import STICKY
 
 UP = "https://ggacademy.edu.vn/wp-content/uploads/"
@@ -21,7 +21,7 @@ CSS = """
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* ===== GG homepage – design B (scoped to page 1448) ===== */
-body.page-id-1448,body.page-id-1448 #page,body.page-id-1448 .site-content,body.page-id-1448 #content,body.page-id-1448 .ast-container{background:#eef7ea!important}
+body.page-id-1448,body.page-id-1448 #page,body.page-id-1448 .site-content,body.page-id-1448 #content,body.page-id-1448 .ast-container{background:#C8E9EA!important}
 body.page-id-1448 .elementor-1448 .e-con{--padding-top:0;--padding-bottom:0;--padding-left:0;--padding-right:0}
 .ggb{--g:#0f4d3f;--g2:#1f7a5c;--lime:#7fbf3f;--ink:#14231e;--mut:#5c6b66;--line:#dfe8e2;font-family:"Be Vietnam Pro",system-ui,sans-serif;color:var(--ink);line-height:1.5}
 .ggb *,.ggb *::before,.ggb *::after{box-sizing:border-box}
@@ -33,7 +33,7 @@ body.page-id-1448 .elementor-1448 .e-con{--padding-top:0;--padding-bottom:0;--pa
 .ggb .hdr{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 0}
 .ggb .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:var(--ink)}
 .ggb .logo img{height:40px;width:auto}
-.ggb .nav{display:flex;gap:22px;font-weight:500;font-size:15px}
+.ggb .nav{display:flex;gap:20px;font-weight:500;font-size:15px;white-space:nowrap}.ggb .logo{white-space:nowrap;flex-shrink:0}.ggb .wrap:has(>.hdr){max-width:1380px}@media(max-width:1600px){.ggb .nav{gap:14px;font-size:14.5px}}@media(max-width:1440px){.ggb .hdr .lock{zoom:.85}.ggb .nav{gap:11px;font-size:14px}}@media(max-width:1240px){.ggb .hdr .lock{zoom:.72}.ggb .logo{font-size:16px}.ggb .nav{gap:9px;font-size:13.5px}}
 .ggb .nav a:hover{color:var(--g2)}
 .ggb .lock{display:flex;flex-direction:column;align-items:flex-end;gap:5px}
 .ggb .lock small{font-size:11px;color:var(--mut);font-weight:500}
@@ -59,7 +59,7 @@ body.page-id-1448 .elementor-1448 .e-con{--padding-top:0;--padding-bottom:0;--pa
 .ggb .hero{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:60px;align-items:center;padding:22px 0 40px}
 .ggb .pic{position:relative;width:300px;max-width:100%;padding-top:10px}
 .ggb .pic .arch{position:absolute;left:-22px;right:-22px;bottom:0;top:64px;border-radius:180px 180px 28px 28px;
-  background:linear-gradient(160deg,#e3f3d8 0%,#bfe2a8 55%,#8fca6e 100%);box-shadow:0 16px 36px rgba(15,77,63,.18)}
+  background:linear-gradient(160deg,#f3faef 0%,#dff0d4 55%,#c3e3ae 100%);box-shadow:0 16px 36px rgba(15,77,63,.18)}
 .ggb .pic img{position:relative;width:100%;height:auto;display:block;filter:drop-shadow(0 8px 14px rgba(15,77,63,.18))}
 .ggb .pic .tag{position:absolute;right:-34px;bottom:26px;background:#fff;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;
   color:#14231e;box-shadow:0 8px 20px rgba(0,0,0,.12);white-space:nowrap}
@@ -69,6 +69,7 @@ body.page-id-1448 .elementor-1448 .e-con{--padding-top:0;--padding-bottom:0;--pa
 .ggb .rbtn{flex:1;display:inline-flex;align-items:center;justify-content:center;padding:21px 16px;border-radius:16px;font-size:16.5px;font-weight:800;text-transform:uppercase;letter-spacing:.2px;white-space:nowrap;color:#fff!important;box-shadow:0 8px 20px rgba(0,0,0,.15);transition:transform .25s,box-shadow .25s}
 .ggb .rbtn.ielts{background:linear-gradient(90deg,#FF9A00,#E8335E)}.ggb .rbtn.ielts:hover{background:linear-gradient(90deg,#E8335E,#FF9A00)}
 .ggb .rbtn.toeic{background:linear-gradient(90deg,#1FA2FF,#1A5BD8)}.ggb .rbtn.toeic:hover{background:linear-gradient(90deg,#1A5BD8,#1FA2FF)}
+.ggb .rbtn.vocab{background:linear-gradient(90deg,#1DB97A,#0E8A6A)}.ggb .rbtn.vocab:hover{background:linear-gradient(90deg,#0E8A6A,#1DB97A)}
 .ggb .rbtn:hover{transform:scale(1.05);box-shadow:0 12px 26px rgba(0,0,0,.2)}
 .ggb h1{font-size:40px;line-height:1.1;letter-spacing:-1px;font-weight:800;margin:24px 0 14px}
 .ggb h1 em{font-style:normal;background:linear-gradient(90deg,#0f4d3f,#7fbf3f);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -231,7 +232,7 @@ html{overflow-x:clip}
 msgs = [("Chào mừng bạn đến với GG Academy", "Welcome to GG Academy"), ("Luyện thi IELTS &amp; TOEIC - Đà Nẵng", "IELTS &amp; TOEIC prep - Da Nang"),
         ("GG Academy - Đối tác Bạc của IDP IELTS", "GG Academy - IDP IELTS Silver Partner"), ("Thực hành Reading miễn phí", "Free Reading practice")]
 one = "".join(f'<span class="vi">{a}</span><span class="en">{b}</span><b></b>' for a, b in msgs)
-NAV = [("Trang chủ", SITE), ("Về GG", SITE + "ve-gg/"), ("Khóa học", SITE + "khoa-hoc/"), ("Góc học viên", SITE + "goc-hoc-vien/"), ("Liên hệ", SITE + "lien-he/")]
+NAV = [("Trang chủ", SITE), ("Về GG", SITE + "ve-gg/"), ("Khóa học", SITE + "khoa-hoc/"), ("Góc học viên", SITE + "goc-hoc-vien/"), ("Liên hệ", SITE + "lien-he/"), ("Kiến thức Quan trọng", SITE + "on-bai-cu/")]
 HAT = ('<svg class="hat" viewBox="0 0 64 56" aria-hidden="true">'
        '<path d="M8 44 C14 22 28 6 46 8 C56 9 60 18 58 30 C54 24 48 22 44 26 C38 32 40 40 40 44 Z" fill="#d62828"/>'
        '<path d="M46 8 C52 9 57 14 58 22 C54 18 50 17 46 18 Z" fill="#a51d1d" opacity=".55"/>'
@@ -272,8 +273,10 @@ TOP = CSS + f"""
         <p class="tryline">Thực hành Reading miễn phí – làm bài ngay:</p>
         <a class="rbtn ielts" href="{IELTS_R}" target="_blank" rel="noopener">{HAT}Thực hành IELTS Reading</a>
         <a class="rbtn toeic" href="{TOEIC_R}" target="_blank" rel="noopener">{HAT}Thực hành TOEIC Reading</a>
+        <a class="rbtn vocab" href="{SITE}on-bai-cu/#vocabulary">{HAT}Học từ vựng theo chủ đề</a>
         <a class="consult" href="#dang-ky">Đăng ký tư vấn &amp; kiểm tra trình độ miễn phí →</a>
       </div>
+      {wotd.HTML}
     </div>
   </div>
 </div></div>
@@ -343,7 +346,7 @@ ADDR = """<div class="ggb"><p class="boxh">Địa chỉ liên hệ</p>
 <div class="br"><b>GG2 · Ngũ Hành Sơn</b><br>219 Nam Kỳ Khởi Nghĩa, P. Ngũ Hành Sơn, TP. Đà Nẵng<br>📞 <a href="tel:0365667730">0365 667 730</a></div>
 <div class="br"><b>Hotline</b><br><a href="tel:0984351477">0984 351 477</a></div></div>"""
 
-TOP = TOP + STICKY + SNOW_JS
+TOP = TOP + "<style>" + wotd.CSS + "</style>" + wotd.js() + STICKY + SNOW_JS
 
 def W(i, html): return {"id": i, "elType": "widget", "widgetType": "html", "isInner": False, "elements": [], "settings": {"html": html}}
 def C(i, els, **st):

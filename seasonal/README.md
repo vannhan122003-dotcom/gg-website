@@ -14,3 +14,8 @@ Files: build_home_NORMAL_before_xmas2026.py (plain), build_home_XMAS2026.py (dec
 
 ## Tết (to do)
 User will ask for similar decor for Tết — build it the same way: separate patch in this folder.
+
+## Christmas 2026 on the OTHER pages (06/12/2026)
+Same night-sky banner + Christmas line on all pages built by build_pages_designB.py (incl. Ôn bài cũ).
+REMOVE: cd ~/bin/ggweb && patch -R build_pages_designB.py seasonal/xmas2026_pages.patch && python3 build_pages_designB.py && python3 build_onbai.py
+Files: build_pages_NORMAL_before_xmas2026.py, build_pages_XMAS2026.py, xmas2026_pages.patch.
