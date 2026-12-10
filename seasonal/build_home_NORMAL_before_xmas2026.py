@@ -11,8 +11,8 @@ UP = "https://ggacademy.edu.vn/wp-content/uploads/"
 LOGO = UP + "2026/07/Logo-GG-1-895x1024.png"
 IDP = UP + "2026/11/idp-ielts-logo.png"
 TEACHER = UP + "2026/11/ms-an-my-gg-academy.png"  # Ms. An My cut-out (photo version: 2026/11/giao-vien-ms-an-my-gg-academy.jpg)  # Ms. An My (was 2026/08/website-1.png)
-IELTS_R = "https://script.google.com/macros/s/AKfycbypw38guyi5BVzsMVd0xc_QFUDY-pzXvGLwGS2bZN47-yMHdILNZaQfcswZa0_jD6xG3Q/exec"
-TOEIC_R = "https://script.google.com/macros/s/AKfycbzbQX-pS_nzxkWK9qr8pzlmLConKPBBGSjBE4cs8NYPpo0Ri8FNevQtVnIRf7ZUrGCp7g/exec"
+IELTS_R = "https://ggacademy.edu.vn/ielts-reading/"
+TOEIC_R = "https://ggacademy.edu.vn/toeic-reading/"
 SITE = "https://ggacademy.edu.vn/"
 TEACHER2 = UP + "2026/11/ms-khanh-binh-3-gg-academy.png"  # Ms. Khánh Bình cut-out v3 (media 3081; v2 = ms-khanh-binh-2-gg-academy.png), introduces the courses
 

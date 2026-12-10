@@ -8,10 +8,10 @@ import wp
 from build_pages_designB import HEADER, META_OFF
 
 IDF = "/Users/nhan/bin/ggweb/onbai_page.json"
-LEVELS = [  # key, button label, colour class, panel intro — 2026-12-08: by KNOWLEDGE, not by level (levels overlapped)
-    ("vocabulary", "Từ vựng theo chủ đề · Topic Vocabulary", "lp", "Ôn lại từ vựng học thuật theo chủ đề IELTS: giáo dục, môi trường, công nghệ, sức khỏe…"),
-    ("grammar", "Ngữ pháp TOEIC Reading · TOEIC Reading Grammar", "lf", "Các chủ điểm ngữ pháp thường gặp trong TOEIC Reading Part 5 và Part 6."),
+LEVELS = [  # key, button label, colour class, panel intro — 2026-12-08: by KNOWLEDGE, not by level (levels overlapped); 09/12 order: IELTS Structures, IELTS Vocabulary, TOEIC (user)
     ("structures", "Cấu trúc IELTS · IELTS Structures", "lc", "Ôn lại cấu trúc câu, đoạn văn, mở bài, Writing Task 1 & 2 và các phần thi Speaking."),
+    ("vocabulary", "Từ vựng IELTS theo chủ đề · Topic Vocabulary", "lp", "Ôn lại từ vựng học thuật theo chủ đề IELTS: giáo dục, môi trường, công nghệ, sức khỏe…"),
+    ("grammar", "Ngữ pháp TOEIC Reading · TOEIC Reading Grammar", "lf", "Các chủ điểm ngữ pháp thường gặp trong TOEIC Reading Part 5 và Part 6."),
 ]
 LESSONS = {"grammar": [], "vocabulary": [], "pronunciation": [], "structures": []}  # (title, url) — filled as lessons go online
 
@@ -59,6 +59,10 @@ HTML = """<style>
 .ob .lf,.ob .lp,.ob .lc{background:#fff!important}
 @media(max-width:900px){.ob .ob-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.ob .ob-b{width:auto}.ob .ob-t{height:72px;padding:6px 6px}.ob .ob-t span{font-size:13px!important}.ob .ob-t small{font-size:11px!important}.ob .ob-b img{padding:8px 6px 4px}}
 @media(max-width:560px){.ob .ob-row{grid-template-columns:repeat(2,minmax(0,1fr))}.ob .ob-b:last-child{grid-column:1/-1;width:calc(50% - 6px);justify-self:center}}
+/* 09/12: every title on ONE line, same size on all three cards (scales with card width) */
+.ob .ob-b{container-type:inline-size}
+.ob .ob-t span{white-space:nowrap;letter-spacing:0!important;font-size:min(15px,6cqi)!important}
+.ob .ob-t small{white-space:nowrap;font-size:min(13px,6.4cqi)!important}
 </style>
 <div class="ob">
 <h1>Kiến thức Quan trọng</h1>

@@ -12,9 +12,9 @@ from build_pages_designB import HEADER, META_OFF
 HUB_ID = 3119
 SITE = "https://ggacademy.edu.vn"
 SECTIONS = [  # slug, English, Vietnamese, colour class, intro (EN, VN)
-    ("vocabulary", "Topic Vocabulary", "Từ vựng theo chủ đề", "lp", "Academic vocabulary by topic.", "Từ vựng học thuật theo chủ đề."),
-    ("toeic-reading-grammar", "TOEIC Reading Grammar", "Ngữ pháp TOEIC Reading", "lf", "Grammar points that often appear in TOEIC Reading Parts 5 and 6.", "Các chủ điểm ngữ pháp thường gặp trong TOEIC Reading Part 5 và Part 6."),
     ("ielts-structures", "IELTS Structures", "Cấu trúc IELTS", "lc", "Sentence structures, paragraphs, introductions, Writing Task 1 and Speaking.", "Cấu trúc câu, đoạn văn, mở bài, Writing Task 1 và Speaking."),
+    ("vocabulary", "Topic Vocabulary", "Từ vựng IELTS theo chủ đề", "lp", "Academic vocabulary by topic.", "Từ vựng học thuật theo chủ đề."),
+    ("toeic-reading-grammar", "TOEIC Reading Grammar", "Ngữ pháp TOEIC Reading", "lf", "Grammar points that often appear in TOEIC Reading Parts 5 and 6.", "Các chủ điểm ngữ pháp thường gặp trong TOEIC Reading Part 5 và Part 6."),
 ]
 LESSONS = [  # section slug, lesson slug, English title, Vietnamese title, builder script, preview file, meta description
     ("ielts-structures", "four-types-of-sentences", "Four Types of Sentences", "Bốn loại câu trong tiếng Anh",
@@ -26,12 +26,29 @@ LESSONS = [  # section slug, lesson slug, English title, Vietnamese title, build
     ("ielts-structures", "hedging", "Hedging", "Ngôn ngữ thận trọng",
      "hedging.py", "hedging.html",
      "Hedging – ngôn ngữ thận trọng trong IELTS Writing: trạng từ, lượng từ, động từ khuyết thiếu, động từ và cụm từ, kèm ví dụ có dịch nghĩa và hơn 100 câu luyện tập – GG Academy."),
+    ("ielts-structures", "topic-sentences-and-concluding-sentences", "Topic Sentences and Concluding Sentences", "Câu chủ đề và câu kết đoạn",
+     "topic_sentences.py", "topic-sentences.html",
+     "Câu chủ đề có trọng tâm và câu kết đoạn trong IELTS Writing Task 2: chủ đề và ý kiểm soát, tìm ý, cụm danh từ, khi nào cần câu kết đoạn, kèm ví dụ có dịch nghĩa và hơn 100 câu luyện tập – GG Academy."),
+    ("ielts-structures", "paragraph-structure", "Paragraph Structure", "Cấu trúc đoạn văn",
+     "paragraph_structure.py", "paragraph-structure.html",
+     "Cấu trúc đoạn thân bài IELTS Writing Task 2: câu chủ đề, câu triển khai (giải thích, ví dụ, kết quả) và từ nối, kèm đoạn văn mẫu có dịch nghĩa và hơn 100 câu luyện tập – GG Academy."),
+    ("ielts-structures", "the-introduction", "The Introduction", "Mở bài",
+     "introduction.py", "introduction.html",
+     "Cách viết mở bài IELTS Writing Task 2: câu dẫn, câu luận đề, mở bài đầy đủ và mở bài hai câu, kèm ví dụ có dịch nghĩa và hơn 80 câu luyện tập – GG Academy."),
+    ("ielts-structures", "the-conclusion", "The Conclusion", "Kết bài",
+     "conclusion.py", "conclusion.html",
+     "Cách viết kết bài IELTS Writing Task 2: nhắc lại các quan điểm, câu bình luận cuối, các lỗi cần tránh và cách kết bài khớp với mở bài, kèm ví dụ có dịch nghĩa và hơn 80 câu luyện tập – GG Academy."),
+    ("ielts-structures", "writing-task-1-charts-with-a-trend", "Writing Task 1: Charts with a Trend", "Biểu đồ có xu hướng",
+     "task1_trend.py", "task1-trend.html",
+     "Cách viết IELTS Writing Task 1 biểu đồ có xu hướng: bố cục bài, đoạn tổng quan, động từ, trạng từ và giới từ mô tả số liệu, bài mẫu có dịch nghĩa và hơn 100 câu luyện tập – GG Academy."),
 ]
 # lesson pictures kept in preview/ : local file -> (name on the website, alt text)
 IMAGES = {"sp-choppy.png": ("gg-lesson-choppy-sentences.png", "Chopping vegetables into small pieces"),
           "sp-stringy.png": ("gg-lesson-stringy-sentences.png", "A tangled string"),
           "sp-fragment.jpg": ("gg-lesson-sentence-fragments.jpg", "A missing puzzle piece"),
-          "hd-exaggeration.jpg": ("gg-lesson-hedging-exaggeration.jpg", "A man exaggerating the size of a fish")}
+          "hd-exaggeration.jpg": ("gg-lesson-hedging-exaggeration.jpg", "A man exaggerating the size of a fish"),
+          "ts-hamburger.png": ("gg-lesson-paragraph-hamburger.png", "Paragraph structure as a hamburger"),
+          "ts-four-areas.png": ("gg-lesson-money-health-education.png", "Money, health and education")}
 NO_LEAD = {"ielts-structures"}  # Mr. Nhan 09/12: no intro text under the title (still used for the Google description)
 PJ, MJ = os.path.join(D, "pages.json"), os.path.join(D, "media.json")
 pages = json.load(open(PJ)) if os.path.exists(PJ) else {"sections": {}, "lessons": {}}

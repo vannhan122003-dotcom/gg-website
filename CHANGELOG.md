@@ -33,3 +33,15 @@ One dated line per change (newest last). Both the Mac and the cloud task append 
 
 ## 2026-12-09 (evening)
 - Hedging lesson published (page 3146). Four Types (3129) + Sentence Problems (3143) republished in the Vietnamese-explanation style (shared lessons/lesson_kit.py; translations in *_vi.py). Phone header: avatar floats beside title (overrides theme h1 clear:both). Backups: page_*_20261209_before_vietnamese.json, builders *_20261209_before_vietnamese.*
+- 2026-12-09: Topic Sentences and Concluding Sentences published (page 3152, /on-bai-cu/ielts-structures/topic-sentences-and-concluding-sentences/); hamburger + four-areas pictures uploaded. Body paragraphs taught WITHOUT summary concluding sentence (Mr. Nhan rule).
+- 2026-12-09: Paragraph Structure (page 3154) and The Introduction (page 3155) published under IELTS Structures.
+
+## 2026-12-09 (night)
+- Site 500 from 21:37: half-finished WP auto-update 7.1.5→7.2 (missing wp-includes/abilities/class-wp-abilities-content.php). Fixed by uploading verified WP 7.2 core (no wp-content) via DirectAdmin File Manager. Asked Mr. Nhan to delete the zip + .maintenance from public_html.
+- Published The Conclusion (page 3159, /on-bai-cu/ielts-structures/the-conclusion/); hub tabs now Cấu trúc IELTS → Từ vựng IELTS theo chủ đề → Ngữ pháp TOEIC Reading.
+- Hub tab titles + subtitles forced to one line, same size on all cards (scale with card width); backup build_onbai_20261209_before_one_line_titles.py
+
+## 2026-12-10
+- Google "created by a Google Apps Script user" banner removed: apps now shown full-screen inside website pages (build_app_pages.py, ids app_pages.json): /ielts-reading/ (3160), /toeic-reading/ (3161), /quan-ly-hoc-vien/ (3165, qlhv), /gg-workspace/ (3166, qlhv ?view=ws). Page passes its ?query to the app. Reading apps getWebAppUrl() now return these pages (IELTS @33, TOEIC @31; backup ~/Documents/GG website/backups/reading_20261210_before_wrapper/). Website Reading buttons (gg_sticky.py, build_home_designB.py + seasonal copies) point to the pages; home, 8 pages, hub, lessons rebuilt. ga_traffic @3 also counts /ielts-reading/ + /toeic-reading/ page views as Reading opens. /qlhv is still an .htaccess 301 to the old exec address (needs File Manager edit).
+- .htaccess line 58 (user edited in File Manager): Redirect 302 /qlhv https://ggacademy.edu.vn/quan-ly-hoc-vien/ (was 301 to the exec URL).
+- 10/12: lesson «Writing Task 1: Charts with a Trend» published (page 3169, builder lessons/task1_trend.py, inline SVG charts). Colour panels added to shared lesson.css (blue h3 bands, green example panels, pink ✗/✓ panels, yellow p.pt rule boxes); all lessons republished.

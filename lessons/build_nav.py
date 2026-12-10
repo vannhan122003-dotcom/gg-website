@@ -10,8 +10,8 @@ hub = page("Kiến thức Quan trọng", '''<section class="card hub"><h1>Kiến
 <a class="b lx" href="#">Pronunciation<br><small>Phát âm</small></a><a class="b lc" href="ielts-structures.html">IELTS Structures<br><small>Cấu trúc IELTS</small></a></div></section>''')
 L=[("Four Types of Sentences","Bốn loại câu trong tiếng Anh","four-types-of-sentences.html"),
 ("Sentence Problems","Các lỗi về câu","sentence-problems.html"),("Hedging","Ngôn ngữ thận trọng","hedging.html"),
-("Topic Sentences and Concluding Sentences","Câu chủ đề và câu kết đoạn",None),("Paragraph Structure","Cấu trúc đoạn văn",None),
-("The Introduction","Mở bài",None),("Writing Task 1: Charts with a Trend","Biểu đồ có xu hướng",None),
+("Topic Sentences and Concluding Sentences","Câu chủ đề và câu kết đoạn","topic-sentences.html"),("Paragraph Structure","Cấu trúc đoạn văn","paragraph-structure.html"),
+("The Introduction","Mở bài","introduction.html"),("The Conclusion","Kết bài","conclusion.html"),("Writing Task 1: Charts with a Trend","Biểu đồ có xu hướng","task1-trend.html"),
 ("Writing Task 1: Charts without a Trend","Biểu đồ không có xu hướng",None),("Writing Task 1: Maps and Processes","Bản đồ và quy trình",None),
 ("Speaking Part 1","Phần thi Nói 1",None),("Speaking Part 3","Phần thi Nói 3",None)]
 items="".join(f'<a href="{u}"><b>{e}</b><span>{v}</span></a>' if u else f'<div><b>{e}</b><span>{v}</span></div>' for e,v,u in L)

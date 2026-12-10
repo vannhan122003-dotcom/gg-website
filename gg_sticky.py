@@ -4,8 +4,8 @@ SITE = "https://ggacademy.edu.vn/"
 UP = SITE + "wp-content/uploads/"
 LOGO = UP + "2026/07/Logo-GG-1-895x1024.png"
 IDP = UP + "2026/11/idp-ielts-logo.png"
-IELTS_R = "https://script.google.com/macros/s/AKfycbypw38guyi5BVzsMVd0xc_QFUDY-pzXvGLwGS2bZN47-yMHdILNZaQfcswZa0_jD6xG3Q/exec"
-TOEIC_R = "https://script.google.com/macros/s/AKfycbzbQX-pS_nzxkWK9qr8pzlmLConKPBBGSjBE4cs8NYPpo0Ri8FNevQtVnIRf7ZUrGCp7g/exec"
+IELTS_R = "https://ggacademy.edu.vn/ielts-reading/"
+TOEIC_R = "https://ggacademy.edu.vn/toeic-reading/"
 NAV = [("Trang chủ", SITE), ("Về GG", SITE + "ve-gg/"), ("Khóa học", SITE + "khoa-hoc/"), ("Góc học viên", SITE + "goc-hoc-vien/"), ("Liên hệ", SITE + "lien-he/"), ("Kiến thức Quan trọng", SITE + "on-bai-cu/")]
 _nav = "".join(f'<a href="{u}">{t}</a>' for t, u in NAV)
 
