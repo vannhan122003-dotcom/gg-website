@@ -41,6 +41,9 @@ LESSONS = [  # section slug, lesson slug, English title, Vietnamese title, build
     ("ielts-structures", "writing-task-1-charts-with-a-trend", "Writing Task 1: Charts with a Trend", "Biểu đồ có xu hướng",
      "task1_trend.py", "task1-trend.html",
      "Cách viết IELTS Writing Task 1 biểu đồ có xu hướng: bố cục bài, đoạn tổng quan, động từ, trạng từ và giới từ mô tả số liệu, bài mẫu có dịch nghĩa và hơn 100 câu luyện tập – GG Academy."),
+    ("ielts-structures", "writing-task-1-charts-without-a-trend", "Writing Task 1: Charts without a Trend", "Biểu đồ không có xu hướng",
+     "task1_no_trend.py", "task1-no-trend.html",
+     "Cách viết IELTS Writing Task 1 biểu đồ không có xu hướng (biểu đồ tròn, biểu đồ cột một năm, bảng số liệu): đoạn tổng quan, ngôn ngữ so sánh, tỉ lệ, phân số, bài mẫu có dịch nghĩa và hơn 100 câu luyện tập – GG Academy."),
 ]
 # lesson pictures kept in preview/ : local file -> (name on the website, alt text)
 IMAGES = {"sp-choppy.png": ("gg-lesson-choppy-sentences.png", "Chopping vegetables into small pieces"),

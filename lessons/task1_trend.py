@@ -89,8 +89,24 @@ VI.update({
  "In 2003, membership rose to 75, which was the highest point in the period.": "Năm 2003, số thành viên tăng lên 75, đây là mức cao nhất trong cả giai đoạn.",
 })
 
+
+VI.update({
+ "Overall, the number of visitors to the park rose and then levelled off, but it fell sharply towards the end of the period before partly recovering.": "Nhìn chung, số lượng khách tham quan công viên tăng rồi chững lại, nhưng giảm mạnh vào cuối giai đoạn trước khi phục hồi một phần.",
+ "Overall, visitor numbers fell sharply towards the end of the period.": "Nhìn chung, số lượng khách tham quan giảm mạnh vào cuối giai đoạn.",
+ "The number of visitors increased in 2015.": "Số lượng khách tham quan tăng vào năm 2015.",
+ "Visitor numbers remained stable at 2 million.": "Số lượng khách tham quan giữ ổn định ở mức 2 triệu.",
+ "The price of coffee fluctuated between $5 and $8 from 2012 to 2017.": "Giá cà phê dao động trong khoảng 5 đến 8 đô la từ năm 2012 đến 2017.",
+ "Car sales peaked at 45,000 in 2019.": "Doanh số ô tô đạt đỉnh 45.000 chiếc vào năm 2019.",
+ "The number of visitors levelled off at 2 million between 2017 and 2019.": "Số lượng khách tham quan chững lại ở mức 2 triệu trong giai đoạn 2017–2019.",
+ "Visitor numbers grew steadily between 2014 and 2017.": "Số lượng khách tham quan tăng đều trong giai đoạn từ 2014 đến 2017.",
+ "There was steady growth in visitor numbers between 2014 and 2017.": "Số lượng khách tham quan có sự tăng trưởng đều trong giai đoạn từ 2014 đến 2017.",
+ "Car sales rose slightly in 2018.": "Doanh số ô tô tăng nhẹ vào năm 2018.",
+ "There was a slight rise in car sales in 2018.": "Doanh số ô tô có một sự tăng nhẹ vào năm 2018.",
+ "Car sales peaked at 45,000. → Car sales reached a peak of 45,000.": "Doanh số ô tô đạt đỉnh ở mức 45.000. → Doanh số ô tô đạt mức đỉnh 45.000.",
+ "The number of tourists is predicted to grow more slowly after 2020.": "Số lượng khách du lịch được dự đoán sẽ tăng chậm hơn sau năm 2020.",
+})
 # ---------------- charts (inline SVG) ----------------
-COL = ["#1f7a5c", "#E8590C"]
+COL = ["#1f7a5c", "#E8590C", "#2f6fb3"]
 def chart(title, xs, series, ymax, step, fmt=lambda v: f"{v:g}", ylab="", kind="line", w=680, h=330):
     L, R, T, B = 58, 18, 44, 66
     pw, ph = w - L - R, h - T - B
@@ -148,6 +164,29 @@ CH_NET = chart("Time teenagers spent online each day, 2010–2015", list(range(2
 CH_UNEMP = chart("Unemployment rate in Country A and Country B, 2012–2017", list(range(2012, 2018)),
                  [("Country A", [8, 5, 7, 6, 7, 6]), ("Country B", [4, 4, 5, 6, 8, 9])], 10, 2, lambda v: f"{v:g}%", "Unemployment rate")
 
+CH_ELEC = chart("Electricity used in a city, 2000–2020", [2000, 2005, 2010, 2015, 2020],
+                [("Electricity (million kWh)", [300, 380, 450, 520, 600])], 700, 100, ylab="Million kWh", kind="bar")
+CH_INTERNET = chart("Households with internet access in Country A and Country B, 2005–2015", [2005, 2007, 2009, 2011, 2013, 2015],
+                    [("Country A", [40, 50, 62, 72, 80, 88]), ("Country B", [15, 22, 30, 45, 58, 70])], 100, 20, lambda v: f"{v:g}%", "Households (%)")
+CH_PARK = chart("Visitors to a national park, 2014–2022", list(range(2014, 2023)),
+                [("Visitors (millions)", [1.0, 1.3, 1.7, 2.0, 2.0, 2.0, 0.6, 1.1, 1.6])], 2.5, .5, ylab="Millions")
+CH_CARS = chart("Car sales in Country A, 2017–2021", list(range(2017, 2022)),
+                [("Cars sold", [40000, 43000, 45000, 20000, 38000])], 50000, 10000, th, "Cars sold")
+CH_PRICE = chart("Price of coffee per kilogram, 2012–2017", list(range(2012, 2018)),
+                 [("Price (US$)", [5, 8, 6, 7, 5, 8])], 10, 2, lambda v: f"${v:g}", "US$")
+CH_SALES = chart("Sales of Company Z, 2016–2019", list(range(2016, 2020)),
+                 [("Products sold", [50000, 55000, 60000, 75000])], 80000, 20000, th, "Products sold", kind="bar")
+CH_TOUR = chart("Tourists visiting Country T, 2010–2030 (* = predicted)", ["2010", "2015", "2020", "2025*", "2030*"],
+                [("Tourists (millions)", [1.0, 2.0, 3.5, 4.3, 5.0])], 6, 1, ylab="Millions")
+CH_RAIN = chart("Average monthly rainfall in City R", ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+                [("Rainfall (mm)", [20, 30, 45, 70, 110, 150, 180, 210, 160, 90, 50, 25])], 250, 50, ylab="mm", kind="bar")
+CH_TEMP = chart("Average monthly temperature in City G", ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+                [("Temperature (°C)", [5, 7, 11, 15, 20, 24, 28, 27, 22, 16, 10, 6])], 30, 10, lambda v: f"{v:g}°", "°C")
+CH_SUBJ = chart("Students taking three subjects at a school, 1990, 2000 and 2010", ["1990", "2000", "2010"],
+                [("Maths", [120, 150, 200]), ("Science", [90, 110, 160]), ("Art", [60, 70, 95])], 250, 50, ylab="Students", kind="bar")
+def grid(*figs): return "".join(figs)  # full width, one under another (side by side was too small to read)
+def look(s): return f'<p class="legend"><b>Xem biểu đồ:</b> {s}</p>'
+
 def exv(*items): return '<ul class="ex">' + "".join(f"<li>{i}{tv(i)}</li>" for i in items) + "</ul>"
 def lab(s): return f" <span class='vi'>[{s}]</span>"
 def para(q, a): return f"<li><b>Đề:</b> <i>{q}</i><br>→ {a}{tv(a)}</li>"
@@ -166,6 +205,8 @@ S.append(("A", "The Structure of a Task 1 Report", "Bố cục bài Task 1", f""
 {note("Task 1 chỉ <b>mô tả số liệu</b>: không nêu ý kiến (<i>I think</i>), không dùng <i>I / we / you</i>, không viết tắt (<i>didn't</i> → <i>did not</i>) và không giải thích nguyên nhân mà biểu đồ không cho biết.")}
 {h3("The Introduction", "Câu mở bài")}
 <p>Câu mở bài viết lại đề bằng cách đổi từ: <i>shows</i> → <i>illustrates / gives information about / compares</i>; <i>from … to …</i> → <i>between … and …</i>. Chọn đúng danh từ: <i>the number of</i> + danh từ đếm được số nhiều, <i>the amount of</i> + danh từ không đếm được, <i>the percentage of / the proportion of</i> + tỉ lệ phần trăm.</p>
+{grid(CH_LIB, CH_ELEC, CH_INTERNET)}
+{look("ba biểu đồ trên được dùng cho các ví dụ về mở bài, tổng quan và đoạn chi tiết ở phần này.")}
 <ul class="ex">{para("The graph below shows the number of books borrowed from a library from 2015 to 2020.", "The line graph illustrates how many books were borrowed from a library between 2015 and 2020.")}
 {para("The chart below shows the amount of electricity used in a city from 2000 to 2020.", "The bar chart gives information about how much electricity a city used between 2000 and 2020.")}
 {para("The graph below shows the percentage of households with internet access in two countries from 2005 to 2015.", "The line graph compares the proportion of homes with internet access in two countries between 2005 and 2015.")}</ul>
@@ -174,9 +215,10 @@ S.append(("A", "The Structure of a Task 1 Report", "Bố cục bài Task 1", f""
      ("The graph shows the percentage of households had internet access.", "thừa động từ had", "The graph shows the percentage of households with internet access."))}
 {h3("The Overview", "Đoạn tổng quan")}
 <p>Đoạn tổng quan (<i>overview</i>) cho người đọc thấy bức tranh chung: <b>xu hướng chính</b> của từng đối tượng (tăng, giảm, ổn định, dao động) và <b>điểm nổi bật nhất</b> (cao nhất, thấp nhất, thay đổi lớn nhất). Đoạn này không có số liệu và thường bắt đầu bằng <i>Overall,</i>. Đây là phần quan trọng nhất của bài: theo tiêu chí chấm, bài không có overview rõ ràng khó đạt band 6 ở tiêu chí <i>Task Achievement</i>.</p>
+{CH_PARK}
 {exv("Overall, the number of books borrowed rose sharply in the first three years before falling dramatically towards the end of the period.",
      "Overall, the proportion of homes with internet access increased in both countries, and Country A had higher figures throughout the period.",
-     "Overall, car sales fell over the period, while the number of electric cars sold grew steadily.")}
+     "Overall, the number of visitors to the park rose and then levelled off, but it fell sharply towards the end of the period before partly recovering.")}
 {xo2(("Overall, the chart shows many changes in the number of books.", "quá chung chung", "Overall, borrowing rose sharply at first and then fell to its lowest level."),
      ("In my opinion, fewer people borrow books because they prefer e-books.", "ý kiến và nguyên nhân", "Overall, the number of books borrowed fell to its lowest level by the end of the period."))}
 <p class="pt"><b>No numbers, no dates · Không con số, không mốc thời gian.</b> Tổng quan là bức tranh từ xa: người đọc chỉ cần biết số liệu <b>đi lên hay đi xuống</b> và <b>đối tượng nào nổi bật</b>. Vì vậy đoạn này không có con số (<i>4,000, 25%</i>) và cũng không có năm cụ thể (<i>in 2017, from 2015 to 2018</i>) – những chi tiết đó để dành cho hai đoạn sau. Thay mốc thời gian bằng cách nói chung về giai đoạn:</p>
@@ -187,15 +229,17 @@ S.append(("A", "The Structure of a Task 1 Report", "Bố cục bài Task 1", f""
  ["in 2017 (năm ở giữa)", "in the middle of the period"],
  ["from 2015 to 2020 (cả biểu đồ)", "over the period / throughout the period"]])}
 {xo2(("Overall, borrowing peaked in 2017 and then fell sharply.", "có năm", "Overall, borrowing peaked in the middle of the period and then fell sharply."),
-     ("Overall, car sales fell from 45,000 to 20,000.", "có con số", "Overall, car sales fell significantly over the period."),
+     ("Overall, visitor numbers fell from 2 million to 0.6 million.", "có con số", "Overall, visitor numbers fell sharply towards the end of the period."),
      ("Overall, e-books had overtaken printed books by 2020.", "có năm", "Overall, e-books had overtaken printed books by the end of the period."),
      ("Overall, the number rose from 4,000 in 2015 to 8,000 in 2017, then fell to 1,000 in 2020.", "có cả năm và con số", "Overall, the number of books borrowed rose in the first three years and then fell sharply."))}
 {note("<b>Ngoại lệ: khi thời gian chính là đối tượng được so sánh.</b> Ở biểu đồ thư viện, năm 2017 chỉ là <i>lúc</i> số liệu thay đổi, nên không cần nêu. Nhưng có những biểu đồ mà câu hỏi chính là <b>“tháng nào / năm nào cao nhất?”</b> – ví dụ lượng mưa theo 12 tháng, hay số học sinh của ba năm 1990, 2000 và 2010 đặt cạnh nhau. Khi đó tháng hoặc năm là đặc điểm nổi bật nhất của biểu đồ, nên được nêu trong tổng quan (nhưng vẫn không có con số).")}
+{grid(CH_RAIN, CH_TEMP, CH_SUBJ)}
 {exv("Overall, August was the wettest month, while January was the driest.",
      "Overall, July was the hottest month of the year in City G, and January was the coldest.",
      "Overall, 2010 had the highest number of students in all three subjects.")}
 {h3("The Details", "Hai đoạn chi tiết")}
 <p>Hai đoạn chi tiết đưa ra số liệu cụ thể để chứng minh đoạn tổng quan. Không cần nêu mọi con số: chọn các điểm chính – <b>số liệu đầu kỳ, cuối kỳ, điểm cao nhất, điểm thấp nhất và thay đổi lớn nhất</b> – rồi chia thành hai nhóm, theo giai đoạn (tăng / giảm) hoặc theo đối tượng (A / B).</p>
+{look("biểu đồ thư viện và biểu đồ internet ở mục a.")}
 {exv("In 2015, around 4,000 books were borrowed, and this figure rose to a peak of 8,000 in 2017.",
      "The number then dropped significantly to 5,000 in 2018 and reached a low of 1,000 in 2020.",
      "Country A started at 40% in 2005, while Country B began at only 15%.")}
@@ -213,10 +257,11 @@ S.append(("B", "Trend Language", "Ngôn ngữ mô tả xu hướng", f"""
  ["Đạt đỉnh", "peak at, reach a peak of", "a peak"],
  ["Chạm đáy", "hit a low of, fall to a low of", "a low"]])}
 <p>Khi mô tả số liệu, các động từ này là <b>nội động từ</b>: số liệu tự tăng, tự giảm, không ai "làm tăng" nó. Vì vậy không dùng thể bị động.</p>
-{xo2(("The number of visitors was increased in 2018.", "bị động", "The number of visitors increased in 2018."),
+{grid(CH_PARK, CH_CARS, CH_PRICE)}
+{xo2(("The number of visitors was increased in 2015.", "bị động", "The number of visitors increased in 2015."),
      ("Car sales were fallen to 20,000 in 2020.", "bị động", "Car sales fell to 20,000 in 2020."),
-     ("The figure was remained stable at 30%.", "bị động", "The figure remained stable at 30%."))}
-{exv("The unemployment rate fluctuated between 5% and 8% from 2012 to 2017.", "Membership peaked at 75 in 2003.", "The number of visitors levelled off at around 2 million after 2018.")}
+     ("Visitor numbers were remained stable at 2 million.", "bị động", "Visitor numbers remained stable at 2 million."))}
+{exv("The price of coffee fluctuated between $5 and $8 from 2012 to 2017.", "Car sales peaked at 45,000 in 2019.", "The number of visitors levelled off at 2 million between 2017 and 2019.")}
 {h3("Adverbs and adjectives", "Trạng từ và tính từ chỉ mức độ")}
 <p>Có hai cách viết cùng một ý: <b>động từ + trạng từ</b> (<i>rose sharply</i>) hoặc <b>There was a/an + tính từ + danh từ + in</b> (<i>There was a sharp rise in …</i>). Trạng từ và tính từ cho biết mức độ thay đổi.</p>
 {table(["Mức độ", "Trạng từ (sau động từ)", "Tính từ (trước danh từ)"], [
@@ -224,26 +269,29 @@ S.append(("B", "Trend Language", "Ngôn ngữ mô tả xu hướng", f"""
  ["Vừa phải, đều", "steadily, moderately", "steady, moderate"],
  ["Nhỏ", "slightly", "slight"],
  ["Chậm, từ từ qua nhiều năm", "gradually", "gradual"]])}
+{look("biểu đồ khách tham quan công viên và doanh số ô tô ở mục a.")}
 {exv("Car sales fell sharply in 2020.", "There was a sharp fall in car sales in 2020.",
-     "The population grew steadily between 2010 and 2015.", "There was steady growth in the population between 2010 and 2015.",
-     "The price of tickets rose slightly in 2019.", "There was a slight rise in the price of tickets in 2019.")}
+     "Visitor numbers grew steadily between 2014 and 2017.", "There was steady growth in visitor numbers between 2014 and 2017.",
+     "Car sales rose slightly in 2018.", "There was a slight rise in car sales in 2018.")}
 {xo2(("There was a sharply rise in car sales.", "trước danh từ dùng tính từ", "There was a sharp rise in car sales."),
      ("Car sales increased sharp in 2021.", "sau động từ dùng trạng từ", "Car sales increased sharply in 2021."),
      ("There was a significant decrease of visitors in 2020.", "a decrease in + đối tượng", "There was a significant decrease in visitors in 2020."))}
 {h3("Prepositions with numbers", "Giới từ đi với số liệu")}
 <p>Hãy xem một ví dụ: doanh số của một công ty là <b>60.000</b> sản phẩm vào năm 2018 và <b>75.000</b> vào năm 2019. Như vậy có ba con số: <b>mức cũ</b> (60.000), <b>mức mới</b> (75.000) và <b>phần chênh lệch</b> (15.000). Tiếng Việt phân biệt chúng bằng "lên đến", "thêm", "từ"; tiếng Anh phân biệt bằng giới từ. Dùng sai giới từ, người đọc sẽ hiểu sai con số.</p>
+{CH_SALES}
 <p class="pt"><b>1. to = mức mới, nơi con số "đi đến"</b> – giống <i>go <b>to</b> school</i>: <i>to</i> chỉ điểm đến. <i>Sales rose to 75,000</i> nghĩa là sau khi tăng, doanh số là 75.000.</p>
 <p class="pt"><b>2. by = phần chênh lệch, trả lời câu hỏi "tăng / giảm bao nhiêu?"</b> <i>Sales rose by 15,000</i> nghĩa là doanh số tăng <b>thêm</b> 15.000 – không cho biết mức mới là bao nhiêu.</p>
 {exv("Sales rose <b>to</b> 75,000 in 2019.", "Sales rose <b>by</b> 15,000 in 2019.", "Sales rose <b>from</b> 60,000 <b>to</b> 75,000 in 2019.")}
 {note("Đổi <i>to</i> thành <i>by</i> là đổi cả nghĩa: <i>Sales rose <b>to</b> 15,000</i> nghĩa là sau khi tăng, doanh số là 15.000 – còn thấp hơn mức cũ 60.000, nên câu này sai hoàn toàn so với biểu đồ. Trước khi viết, hãy tự hỏi: con số này là <b>mức mới</b> (to) hay <b>phần tăng thêm</b> (by)?")}
 <p class="pt"><b>3. at = đứng yên tại một mức.</b> <i>to</i> và <i>by</i> đi với sự thay đổi (rise, fall). Khi chỉ nói con số <b>đang ở đâu</b> tại một thời điểm, không có chuyển động, ta dùng <i>at</i>: <i>stand at</i> (ở mức), <i>peak at</i> (đạt đỉnh ở mức), <i>remain stable at</i> (giữ nguyên ở mức).</p>
-{exv("Sales stood <b>at</b> 60,000 in 2018.", "Membership peaked <b>at</b> 75 in 2003.", "The figure remained stable <b>at</b> 30%.")}
+{exv("Sales stood <b>at</b> 60,000 in 2018.", "Car sales peaked <b>at</b> 45,000 in 2019.", "Visitor numbers remained stable <b>at</b> 2 million.")}
 <p class="pt"><b>4. Khi dùng danh từ (a rise, a fall, a peak), con số đi với of, đối tượng đi với in.</b> Câu <i>There was a rise … in …</i> trả lời hai câu hỏi: tăng <b>bao nhiêu</b>? → <i>of</i> + con số; tăng <b>cái gì</b>? → <i>in</i> + đối tượng. Như vậy <i>rose <b>by</b> 15,000</i> (động từ) chuyển thành <i>a rise <b>of</b> 15,000</i> (danh từ).</p>
-{exv("Sales rose <b>by</b> 15,000. → There was a rise <b>of</b> 15,000 <b>in</b> sales.", "Membership peaked at 75. → Membership reached a peak <b>of</b> 75.", "There was a sharp fall <b>in</b> the number of visitors <b>in</b> 2020.")}
+{exv("Sales rose <b>by</b> 15,000. → There was a rise <b>of</b> 15,000 <b>in</b> sales.", "Car sales peaked at 45,000. → Car sales reached a peak <b>of</b> 45,000.", "There was a sharp fall <b>in</b> the number of visitors <b>in</b> 2020.")}
 <p>Trong câu cuối có hai chữ <i>in</i> với hai nhiệm vụ khác nhau: <i>a fall <b>in</b> the number of visitors</i> (giảm cái gì) và <i><b>in</b> 2020</i> (giảm khi nào, vì trước năm luôn dùng <i>in</i>).</p>
 {h3("Tenses", "Thì của động từ")}
 <p>Thì phụ thuộc vào mốc thời gian trên biểu đồ: các năm đã qua dùng <b>quá khứ đơn</b>; số liệu dự đoán cho tương lai dùng <b>is expected / predicted / projected to + động từ nguyên mẫu</b>. Nếu biểu đồ có cả quá khứ và tương lai, bài viết dùng cả hai.</p>
-{exv("The number of tourists rose sharply between 2010 and 2020.", "The number of tourists is expected to reach 5 million by 2030.", "Oil consumption is predicted to fall slightly after 2025.")}
+{CH_TOUR}
+{exv("The number of tourists rose sharply between 2010 and 2020.", "The number of tourists is expected to reach 5 million by 2030.", "The number of tourists is predicted to grow more slowly after 2020.")}
 """))
 
 # ---------------- C ----------------
