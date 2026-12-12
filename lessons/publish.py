@@ -44,6 +44,9 @@ LESSONS = [  # section slug, lesson slug, English title, Vietnamese title, build
     ("ielts-structures", "writing-task-1-charts-without-a-trend", "Writing Task 1: Charts without a Trend", "Biểu đồ không có xu hướng",
      "task1_no_trend.py", "task1-no-trend.html",
      "Cách viết IELTS Writing Task 1 biểu đồ không có xu hướng (biểu đồ tròn, biểu đồ cột một năm, bảng số liệu): đoạn tổng quan, ngôn ngữ so sánh, tỉ lệ, phân số, bài mẫu có dịch nghĩa và hơn 100 câu luyện tập – GG Academy."),
+    ("ielts-structures", "writing-task-1-map", "Writing Task 1: Map", "Bản đồ",
+     "task1_map.py", "task1-map.html",
+     "Cách viết IELTS Writing Task 1 dạng bản đồ (map): thì của động từ, đoạn tổng quan, cụm từ chỉ vị trí và sự thay đổi, bài mẫu có dịch nghĩa và hơn 100 câu luyện tập – GG Academy."),
 ]
 # lesson pictures kept in preview/ : local file -> (name on the website, alt text)
 IMAGES = {"sp-choppy.png": ("gg-lesson-choppy-sentences.png", "Chopping vegetables into small pieces"),
@@ -144,7 +147,10 @@ if __name__ == "__main__":
     av = upload(os.path.join(D, "nhan_avatar.jpg"), "mr-pham-van-nhan-avatar.jpg", "Mr. Phạm Văn Nhân")
     hub = f"{SITE}/on-bai-cu/"
     # sections
+    ONLY = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None   # one lesson + its section list
+    only_sec = next(l[0] for l in LESSONS if l[1] == ONLY) if ONLY else None
     for slug, en, vn, cls, ien, ivn in SECTIONS:
+        if ONLY and slug != only_sec: continue
         items = "".join(f'<a href="{link(s, ls)}"><b>{e}</b><span>{v}</span></a>' for s, ls, e, v, *_ in LESSONS if s == slug)
         lst = f'<div class="list">{items}</div>' if items else '<p class="vi" style="margin-top:16px">Bài ôn tập đang được cập nhật. · Lessons are being updated.</p>'
         lead = "" if slug in NO_LEAD else f'<p class="lead">{ien}<br><span class="vi">({ivn})</span></p>'
@@ -154,6 +160,7 @@ if __name__ == "__main__":
         print("section", pid, url)
     # lessons
     for sec, slug, en, vn, script, prev, desc in LESSONS:
+        if ONLY and slug != ONLY: continue
         subprocess.run([sys.executable, os.path.join(D, script)], check=True, capture_output=True)
         h = open(os.path.join(D, "preview", prev)).read()
         main = h.split('<main class="ls">', 1)[1].split("</main>", 1)[0]
