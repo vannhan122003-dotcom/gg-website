@@ -7,6 +7,7 @@ import sys, json, os
 sys.path.insert(0, "/Users/nhan/bin/ggweb")
 import wp
 from gg_sticky import STICKY
+from gg_lang import LANG   # flag language switch, visitor pages
 
 PAGES = [1710, 45, 47, 1712, 2689, 2762, 2654, 2683]
 BK = "/Users/nhan/Documents/GG website/backups/"
@@ -108,7 +109,7 @@ document.querySelectorAll('.ggb-site .nav a,.ggb-site .mnav a').forEach(function
 for _k, _v in dict(SITE=SITE, LOGO=LOGO, IDP=IDP, nav=nav, one=one).items():
     HTML = HTML.replace("@@" + _k + "@@", _v)
 
-HTML = HTML + STICKY
+HTML = HTML + STICKY + LANG
 
 HEADER = {"id": "gghdr01", "elType": "container", "isInner": False,
           "settings": {"content_width": "full", "padding": {"unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": True}},

@@ -10,7 +10,16 @@ if [[ "$cur" != "$want" ]]; then
 fi
 # lid closed + not allowed to stay awake (battery, night, Sunday) -> sleep
 # (not when an external monitor is connected: then the user may be working with the lid closed)
-if [[ $want == 0 ]] && ioreg -r -k AppleClamshellState -d 1 | grep -q '"AppleClamshellState" = Yes' \
-   && ! system_profiler SPDisplaysDataType 2>/dev/null | grep "Connection Type" | grep -vq Internal; then
-  sudo -n /usr/bin/pmset sleepnow >/dev/null 2>&1 || pmset sleepnow >/dev/null 2>&1
+# external = online displays minus the built-in one (the Gigabyte reports no "Connection Type" line, so never test for that)
+has_external() {
+  local info=$(system_profiler SPDisplaysDataType 2>/dev/null)
+  local all=$(grep -c "Online: Yes" <<< "$info") internal=$(grep -c "Connection Type: Internal" <<< "$info")
+  (( all > internal ))
+}
+lid_closed() { ioreg -r -k AppleClamshellState -d 1 | grep -q '"AppleClamshellState" = Yes'; }
+if [[ $want == 0 ]] && lid_closed && ! has_external; then
+  sleep 5   # screens may still be switching right after the lid closes: check again
+  if lid_closed && ! has_external; then
+    sudo -n /usr/bin/pmset sleepnow >/dev/null 2>&1 || pmset sleepnow >/dev/null 2>&1
+  fi
 fi

@@ -6,6 +6,7 @@ import sys, json
 sys.path.insert(0, "/Users/nhan/bin/ggweb")
 import wp
 from gg_sticky import STICKY
+from gg_lang import LANG   # flag language switch, visitor pages
 
 UP = "https://ggacademy.edu.vn/wp-content/uploads/"
 LOGO = UP + "2026/07/Logo-GG-1-895x1024.png"
@@ -343,7 +344,7 @@ ADDR = """<div class="ggb"><p class="boxh">Địa chỉ liên hệ</p>
 <div class="br"><b>GG2 · Ngũ Hành Sơn</b><br>219 Nam Kỳ Khởi Nghĩa, P. Ngũ Hành Sơn, TP. Đà Nẵng<br>📞 <a href="tel:0365667730">0365 667 730</a></div>
 <div class="br"><b>Hotline</b><br><a href="tel:0984351477">0984 351 477</a></div></div>"""
 
-TOP = TOP + STICKY + SNOW_JS
+TOP = TOP + STICKY + LANG + SNOW_JS
 
 def W(i, html): return {"id": i, "elType": "widget", "widgetType": "html", "isInner": False, "elements": [], "settings": {"html": html}}
 def C(i, els, **st):

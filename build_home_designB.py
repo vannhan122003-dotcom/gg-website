@@ -6,6 +6,7 @@ import sys, json
 sys.path.insert(0, "/Users/nhan/bin/ggweb")
 import wp, wotd
 from gg_sticky import STICKY
+from gg_lang import LANG   # flag language switch, visitor pages
 
 UP = "https://ggacademy.edu.vn/wp-content/uploads/"
 LOGO = UP + "2026/07/Logo-GG-1-895x1024.png"
@@ -346,7 +347,48 @@ ADDR = """<div class="ggb"><p class="boxh">Địa chỉ liên hệ</p>
 <div class="br"><b>GG2 · Ngũ Hành Sơn</b><br>219 Nam Kỳ Khởi Nghĩa, P. Ngũ Hành Sơn, TP. Đà Nẵng<br>📞 <a href="tel:0365667730">0365 667 730</a></div>
 <div class="br"><b>Hotline</b><br><a href="tel:0984351477">0984 351 477</a></div></div>"""
 
-TOP = TOP + "<style>" + wotd.CSS + "</style>" + wotd.js() + STICKY + SNOW_JS
+TOP = TOP + "<style>" + wotd.CSS + "</style>" + wotd.js() + STICKY + LANG + SNOW_JS
+
+# RED + GREEN CHRISTMAS theme (17/12/2026). After Christmas: delete this block and rerun.
+XMAS_THEME = """<style>
+body.page-id-1448,body.page-id-1448 #page,body.page-id-1448 .site-content,body.page-id-1448 #content,body.page-id-1448 .ast-container{background:#FBF6EE!important}
+.ggb{--g:#14503a;--g2:#b3202a;--lime:#e0b354;--ink:#1d2a22;--mut:#665f57}
+.ggb h1 em{background:linear-gradient(90deg,#b3202a,#d9483b);-webkit-background-clip:text;background-clip:text}
+.ggb .hsky{background:linear-gradient(180deg,#0c3a29,#14503a)!important}
+.ggb .hsky::after{background:radial-gradient(28px 9px at 30px 12px,#FBF6EE 98%,transparent) 0 0/60px 12px repeat-x!important}
+.ggb .hdr .lock small{color:#f3e4bd}.ggb .hdr .nav a:hover{color:#ffd76a}
+.ggb .card,html body.page-id-1448 #page .ggb-box.ggb-box{border:1.5px solid #ead9ad}
+.ggb .pic .arch{background:linear-gradient(160deg,#c9333d,#a81d28 55%,#86141f)!important}
+.ggb .consult{background:#14503a!important;border:2px solid #e0b354}
+.ggb .mq{border-color:#ead9ad}.ggb .mq .en{color:#14503a}
+.ggb .rbtn.ielts,.ggb .rbtn.ielts:hover{background:#b3202a!important}.ggb .rbtn.toeic,.ggb .rbtn.toeic:hover{background:#14503a!important}.ggb .rbtn.vocab,.ggb .rbtn.vocab:hover{background:#9a6b14!important}.ggb .rbtn{border:2px solid #e8c56c}body.page-id-1448 .ggb-box .wpcf7 input[type=submit]{background:#b3202a!important}
+</style>"""
+TOP = TOP + XMAS_THEME
+
+# Tabs on the SAME line as logo, IDP badge and flags above phone width (17/12/2026): everything shrinks, nothing wraps.
+ONE_LINE = """<style>@media(min-width:761px) and (max-width:1220px){
+html body .ggb .hdr{flex-wrap:nowrap!important;gap:10px!important}
+html body .ggb .hdr .nav{display:flex!important;flex:0 0 auto;gap:9px!important;font-size:13px!important}
+html body .ggb .hdr .burger,html body .ggb .mnav{display:none!important}
+html body .ggb .hdr .nav a[href$="/on-bai-cu/"]{padding:6px 10px!important}
+html body .ggb .hdr .logo{font-size:14px!important;gap:6px;padding:4px 10px 4px 4px}
+html body .ggb .hdr .logo img{height:32px!important;width:auto!important}
+html body .ggb .hdr .lock{zoom:.68!important;margin-left:auto;flex:none}
+html body .ggb .hdr .gglang img,html body .ggb .hdr .gglang svg{width:26px!important;height:auto!important}}
+@media(min-width:761px) and (max-width:1060px){
+html body .ggb .hdr>:not(.hsky){zoom:.86}
+html body .ggb .hdr .nav{gap:7px!important;font-size:12.5px!important}
+html body .ggb .hdr .lock{zoom:.56!important}}
+@media(min-width:761px) and (max-width:920px){html body .ggb .hdr>:not(.hsky){zoom:.76}}
+@media(min-width:761px) and (max-width:860px){html body .ggb .hdr{gap:6px!important}html body .ggb .hdr>:not(.hsky){zoom:.68}}</style>"""
+TOP = TOP + ONE_LINE
+
+# Header row centred on every screen (17/12/2026).
+CENTER = """<style>
+html body .ggb .hdr{justify-content:center!important}
+html body .ggb .hdr>:not(.hsky){margin-left:0!important;margin-right:0!important}
+@media(min-width:1221px){html body .ggb .hdr{gap:32px!important}}</style>"""
+TOP = TOP + CENTER
 
 def W(i, html): return {"id": i, "elType": "widget", "widgetType": "html", "isInner": False, "elements": [], "settings": {"html": html}}
 def C(i, els, **st):

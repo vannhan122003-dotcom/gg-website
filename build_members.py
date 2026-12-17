@@ -17,7 +17,6 @@ MEMBERS = [  # (media key, name, role, [short info lines])
      ["Tiến sĩ GD mầm non – ĐH Victoria (New Zealand)", "Trưởng ngành GD mầm non – ĐH Đông Á", "Sáng lập hệ thống mầm non Monties"]),
     ("phan-tran-thanh-truc", "TS. Phan Trần Thanh Trúc", "Chuyên gia đào tạo ESG, STEM",
      ["Tiến sĩ – ĐH Công nghệ Quốc gia Đài Bắc (Đài Loan)", "Giảng viên ĐH Xây dựng Miền Trung"]),
-    ("pham-minh-man", "ThS. Phạm Minh Mận", "Chuyên gia giáo dục STEM & Art quốc tế", []),
     ("pham-van-nhan", "Mr. Phạm Văn Nhân", "Giám đốc Trung tâm Ngoại ngữ GG · Chuyên gia IELTS",
      ["IELTS 8.0 · Cử nhân Ngôn ngữ Anh"]),
 ]
