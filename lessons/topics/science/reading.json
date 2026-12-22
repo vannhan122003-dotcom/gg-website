@@ -1,0 +1,35 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "short",
+  "items": [
+   [
+    "What do researchers form before they carry out a test? A ____.",
+    "hypothesis",
+    "“form a hypothesis”"
+   ],
+   [
+    "Where may experiments be done, apart from the natural world? In a ____.",
+    "laboratory",
+    "“either in a laboratory or in the natural world”"
+   ],
+   [
+    "What must be strong before an idea becomes part of a theory?",
+    "evidence",
+    "“Only when the evidence is strong”"
+   ],
+   [
+    "Which medicines are given as an example of an important discovery?",
+    "antibiotics",
+    "“The discovery of antibiotics”"
+   ],
+   [
+    "What does progress depend on? Steady ____.",
+    "funding",
+    "“progress depends on steady funding”"
+   ]
+  ]
+ }
+]

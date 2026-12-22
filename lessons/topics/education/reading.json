@@ -1,0 +1,87 @@
+[
+ {
+  "type": "mcq",
+  "items": [
+   [
+    "According to the passage, the curriculum for young children begins with",
+    "literacy and numeracy",
+    [
+     "critical thinking and exams",
+     "vocational training",
+     "tuition and scholarships"
+    ],
+    "“the curriculum begins with literacy and numeracy”"
+   ],
+   [
+    "A learner who often misses lessons may",
+    "fall behind and leave school",
+    [
+     "win a scholarship",
+     "gain more attention",
+     "enter higher education early"
+    ],
+    "“may fall behind and finally drop out of school”"
+   ],
+   [
+    "Smaller classes help teachers to",
+    "notice difficulties early",
+    [
+     "set more exams",
+     "reduce tuition fees",
+     "teach a wider curriculum"
+    ],
+    "“notice difficulties early”"
+   ],
+   [
+    "Many employers think highly of",
+    "apprenticeships",
+    [
+     "scholarships",
+     "tuition fees",
+     "written exams"
+    ],
+    "“an apprenticeship, which many employers value highly”"
+   ],
+   [
+    "The main purpose of lifelong learning mentioned in the passage is to",
+    "update skills as work changes",
+    [
+     "replace secondary school",
+     "lower the cost of university",
+     "make exams easier"
+    ],
+    "“update their skills as technology changes the workplace”"
+   ]
+  ]
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "Regular ____ is important for making progress at school.",
+    "attendance",
+    "“Regular attendance matters”"
+   ],
+   [
+    "Useful feedback and fair ____ encourage students to take pride in their work.",
+    "assessment",
+    "“Useful feedback and fair assessment”"
+   ],
+   [
+    "Studying at university can be expensive, and a ____ is difficult to obtain.",
+    "scholarship",
+    "“a scholarship is not easy to win”"
+   ],
+   [
+    "A university graduate may lack the ____ skills needed for a job.",
+    "practical",
+    "“does not always have the practical skills”"
+   ],
+   [
+    "Governments need to give enough ____ to both academic and vocational routes.",
+    "funding",
+    "“provide enough funding for both routes”"
+   ]
+  ]
+ }
+]

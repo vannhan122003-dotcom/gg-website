@@ -1,0 +1,82 @@
+{
+ "poverty": [
+  "Nhiều gia đình sống trong cảnh nghèo.",
+  "Giáo dục có thể giúp giảm nghèo."
+ ],
+ "inequality": [
+  "Bất bình đẳng thu nhập đã gia tăng.",
+  "Báo cáo nghiên cứu sự bất bình đẳng trong trường học."
+ ],
+ "income": [
+  "Gia đình có thu nhập thấp.",
+  "Nghề nông là nguồn thu nhập chính ở đây."
+ ],
+ "unemployment": [
+  "Tỷ lệ thất nghiệp cao ở học sinh mới ra trường.",
+  "Việc nhà máy đóng cửa đã gây ra thất nghiệp."
+ ],
+ "hardship": [
+  "Trận lụt gây ra muôn vàn khó khăn.",
+  "Nhiều người đã trải qua cảnh thiếu thốn trong mùa đông."
+ ],
+ "charity": [
+  "Tổ chức từ thiện phát suất ăn.",
+  "Phòng khám do một tổ chức từ thiện y tế điều hành."
+ ],
+ "donate": [
+  "Nhiều người quyên góp quần áo cũ.",
+  "Các công ty tặng máy tính cho trường học."
+ ],
+ "homeless": [
+  "Nhà tạm trú giúp đỡ người vô gia cư.",
+  "Cơn bão khiến hàng trăm người mất nhà cửa."
+ ],
+ "malnutrition": [
+  "Suy dinh dưỡng ảnh hưởng đến sự phát triển của trẻ.",
+  "Các phòng khám điều trị suy dinh dưỡng."
+ ],
+ "slum": [
+  "Khu ổ chuột không có nước sạch.",
+  "Trẻ em ở khu ổ chuột nay đã được đi học."
+ ],
+ "opportunity": [
+  "Khóa học mang đến một cơ hội mới.",
+  "Mọi trẻ em đều xứng đáng có cơ hội học tập."
+ ],
+ "wealthy": [
+  "Khu vực này được các gia đình giàu có ưa chuộng.",
+  "Một nhà tài trợ giàu có đã chi tiền xây thư viện."
+ ],
+ "disadvantaged": [
+  "Quỹ hỗ trợ học sinh có hoàn cảnh khó khăn.",
+  "Các vùng khó khăn cần phòng khám tốt hơn."
+ ],
+ "alleviate": [
+  "Viện trợ lương thực có thể làm vơi bớt đau khổ.",
+  "Việc làm mới giúp giảm bớt nghèo đói."
+ ],
+ "empower": [
+  "Đào tạo có thể trao thêm sức mạnh cho phụ nữ nông thôn.",
+  "Các chương trình xóa mù chữ giúp người lớn tự chủ hơn."
+ ],
+ "living conditions": [
+  "Điều kiện sống đã được cải thiện.",
+  "Điều kiện sống tồi tàn gây ra bệnh tật."
+ ],
+ "make ends meet": [
+  "Nhiều công nhân chật vật kiếm đủ sống.",
+  "Làm hai công việc giúp trang trải cuộc sống."
+ ],
+ "vicious circle": [
+  "Nợ có thể trở thành một vòng luẩn quẩn.",
+  "Giáo dục phá vỡ vòng luẩn quẩn."
+ ],
+ "social welfare": [
+  "Phúc lợi xã hội bảo vệ người đau ốm.",
+  "Ngân sách cho phúc lợi xã hội đã tăng."
+ ],
+ "gap between rich and poor": [
+  "Khoảng cách giàu nghèo đang ngày càng lớn.",
+  "Thuế có thể thu hẹp khoảng cách giàu nghèo."
+ ]
+}

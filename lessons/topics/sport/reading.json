@@ -1,0 +1,43 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "Exercise can lower the risk of ____.",
+    "obesity",
+    "“lowers the risk of obesity”"
+   ],
+   [
+    "In team games, players learn ____ and discipline.",
+    "teamwork",
+    "“Players learn teamwork, discipline”"
+   ]
+  ]
+ },
+ {
+  "type": "endings",
+  "items": [
+   [
+    "Many modern hobbies",
+    "involve a great deal of sitting.",
+    "“are sedentary”"
+   ],
+   [
+    "Famous teams",
+    "receive money from companies.",
+    "“Companies sponsor famous teams”"
+   ],
+   [
+    "A successful athlete",
+    "may have to deal with injuries.",
+    "“must often cope with injuries”"
+   ]
+  ],
+  "extra": [
+   "should stop supporting champions"
+  ]
+ }
+]

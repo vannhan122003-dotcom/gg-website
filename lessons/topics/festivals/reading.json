@@ -1,0 +1,35 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "Before Tet, families clean and decorate their ____.",
+    "houses",
+    "“clean and decorate their houses”"
+   ],
+   [
+    "Ancestors are honoured when families burn ____.",
+    "incense",
+    "“by burning incense”"
+   ],
+   [
+    "Rituals express old beliefs about ____, respect and gratitude.",
+    "luck",
+    "“about luck, respect and gratitude”"
+   ],
+   [
+    "Festivals give people a sense of ____.",
+    "belonging",
+    "“a sense of belonging”"
+   ],
+   [
+    "Some celebrations now pay more attention to ____ than to meaning.",
+    "shopping",
+    "“more attention paid to shopping than to meaning”"
+   ]
+  ]
+ }
+]

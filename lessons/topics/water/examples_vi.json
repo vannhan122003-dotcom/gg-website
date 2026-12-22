@@ -1,0 +1,82 @@
+{
+ "reservoir": [
+  "Thành phố lấy nước uống từ một hồ chứa lớn.",
+  "Hồ chứa gần như cạn khô vào tháng Tư."
+ ],
+ "groundwater": [
+  "Nhiều ngôi làng dựa vào nước ngầm trong mùa khô.",
+  "Chất thải nhà máy có thể làm ô nhiễm nước ngầm."
+ ],
+ "rainfall": [
+  "Lượng mưa hằng năm ở sa mạc rất thấp.",
+  "Mưa lớn đã làm các con sông đầy nước."
+ ],
+ "supply": [
+  "Cơn bão làm gián đoạn nguồn cấp nước.",
+  "Hòn đảo có nguồn nước ngọt hạn chế."
+ ],
+ "demand": [
+  "Nhu cầu dùng nước tăng khi trời nóng.",
+  "Các trang trại mới làm tăng nhu cầu nước."
+ ],
+ "drought": [
+  "Đợt hạn hán kéo dài gần một năm.",
+  "Nông dân mất mùa vì hạn hán."
+ ],
+ "leak": [
+  "Một chỗ rò nhỏ có thể làm phí nhiều lít nước mỗi ngày.",
+  "Công nhân đã sửa chỗ rò ở đường ống chính."
+ ],
+ "purify": [
+  "Bộ lọc đặc biệt làm sạch nước để uống.",
+  "Nhà máy có thể lọc sạch nước sông trong vài giờ."
+ ],
+ "contaminate": [
+  "Hoá chất từ trang trại có thể làm ô nhiễm giếng.",
+  "Nước lũ bẩn có thể làm thực phẩm nhiễm bẩn."
+ ],
+ "conserve": [
+  "Tắm nhanh giúp tiết kiệm nước.",
+  "Trường học dạy học sinh gìn giữ tài nguyên thiên nhiên."
+ ],
+ "irrigation": [
+  "Tưới tiêu giúp lúa phát triển trong những tháng khô.",
+  "Công nghệ tưới hiện đại dùng ít nước hơn nhiều."
+ ],
+ "sewage": [
+  "Nước thải chưa xử lý đang chảy ra sông.",
+  "Thị trấn đã xây nhà máy xử lý nước thải."
+ ],
+ "scarce": [
+  "Nước sạch khan hiếm ở một số vùng.",
+  "Rau tươi trở nên khan hiếm sau lũ."
+ ],
+ "access": [
+  "Hàng triệu người không được tiếp cận nước sạch.",
+  "Đường ống giúp ngôi làng có nước sạch để dùng."
+ ],
+ "sanitation": [
+  "Vệ sinh kém làm lây lan bệnh tật.",
+  "Dự án cải thiện hệ thống vệ sinh ở các trường nông thôn."
+ ],
+ "fresh water": [
+  "Chỉ một phần nhỏ nước trên Trái Đất là nước ngọt.",
+  "Loài cá này chỉ sống được ở nước ngọt."
+ ],
+ "drinking water": [
+  "Trường học nào cũng nên có nước uống.",
+  "Lũ khiến khu vực không còn nước uống."
+ ],
+ "water shortage": [
+  "Khu vực đang đối mặt với tình trạng thiếu nước nghiêm trọng.",
+  "Thiếu nước buộc các trang trại phải đóng cửa."
+ ],
+ "run out of": [
+  "Một số thành phố có thể cạn kiệt nước.",
+  "Giếng có thể cạn nước vào mùa hè."
+ ],
+ "climate change": [
+  "Biến đổi khí hậu ảnh hưởng đến lượng mưa trên toàn thế giới.",
+  "Các nhà khoa học nghiên cứu tác động của biến đổi khí hậu."
+ ]
+}

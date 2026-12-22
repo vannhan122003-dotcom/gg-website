@@ -1,0 +1,101 @@
+37|books|Books and Reading|Sách và Việc đọc|A Habit Worth Keeping|Một thói quen đáng giữ|A small pile of books on a shelf
+[W]
+author|n|a person who writes a book|tác giả|The author wrote the novel in two years.|Readers can meet the author at the book fair.|The person who writes a book is its ____.
+novel|n|a long story about imagined people and events|tiểu thuyết|The novel is set in a small fishing village.|The film is based on a popular novel.|A long made-up story in book form is a ____.
+fiction|n|stories about imagined events|truyện hư cấu|Many teenagers enjoy science fiction.|The library keeps fiction on the ground floor.|Writing about events that are not real is ____.
+biography|n|the story of a person's life written by another person|tiểu sử|The biography describes the scientist's early life.|A good biography is based on careful research.|A book about the life of a real person is a ____.
+library|n|a place where books are kept for people to read or borrow|thư viện|The school library opens at seven.|Students borrow books from the public library.|A building where people can borrow books is a ____.
+publisher|n|a company that produces and sells books|nhà xuất bản|The publisher printed ten thousand copies.|A small publisher accepted the young writer's work.|A company that prepares and sells books is a ____.
+chapter|n|one of the main parts of a book|chương|Each chapter ends with a short summary.|The final chapter explains the mystery.|A book is often divided into parts, each called a ____.
+character|n|a person in a story|nhân vật|The main character is a brave young girl.|Each character in the story has a secret.|A person who appears in a story is a ____.
+plot|n|the series of events in a story|cốt truyện|The plot is full of surprises.|A simple plot is easy for children to follow.|What happens in a story from start to end is the ____.
+imagination|n|the ability to form pictures in the mind|trí tưởng tượng|Stories help to develop a child's imagination.|The writer has a rich imagination.|The power to picture things that are not there is ____.
+concentration|n|the ability to give full attention to something|sự tập trung|Reading requires quiet and concentration.|Noise can break a student's concentration.|Keeping the mind fully on one task is ____.
+borrow|v|to take something and return it later|mượn|Members can borrow up to five books.|Pupils borrow storybooks every Friday.|To take a library book home for a short time is to ____ it.
+recommend|v|to say that something is good or suitable|giới thiệu, đề xuất|Teachers often recommend books to their pupils.|Librarians can recommend a suitable title.|To tell someone that a book is worth reading is to ____ it.
+electronic|adj|used or read on a computer or similar device|điện tử|Electronic books are light and easy to carry.|The library also lends electronic magazines.|A book that is read on a screen is an ____ book.
+literacy|n|the ability to read and write|khả năng đọc viết|The programme improves literacy among adults.|Literacy is the basis of further learning.|Being able to read and write is called ____.
+[C]
+for pleasure|for enjoyment rather than for work or study|để giải trí|Fewer young people now read for pleasure.|Some adults paint for pleasure.|Doing something only because it is enjoyable is doing it ____.
+reading habit|the regular practice of reading|thói quen đọc sách|A reading habit is best formed early.|Parents can encourage a reading habit at home.|The regular practice of picking up a book is a ____.
+broaden knowledge|to learn about more things|mở rộng kiến thức|Books broaden knowledge of other cultures.|Travel and reading broaden knowledge.|To learn about many new subjects is to ____.
+page-turner|a book so exciting that it is hard to stop reading|cuốn sách hấp dẫn khó rời|The detective story is a real page-turner.|Readers called the new novel a page-turner.|A book that is too exciting to put down is a ____.
+screen time|time spent looking at a screen|thời gian dùng thiết bị|Too much screen time leaves little time for books.|The family limits screen time in the evening.|Hours spent on phones and computers are called ____.
+[X]
+benefits|những lợi ích
+smartphones|điện thoại thông minh
+bedtime|giờ đi ngủ
+format|định dạng
+[P]
+In an age of ~smartphones~, many young people rarely read for pleasure.|Trong thời đại ~điện thoại thông minh~, nhiều người trẻ hiếm khi đọc sách để giải trí.
+Screen time often takes the place of books, yet reading offers clear ~benefits~.|Thời gian dùng thiết bị thường chiếm chỗ của sách, nhưng đọc sách mang lại ~những lợi ích~ rõ rệt.
+A good *novel* invites readers to follow a *plot*, understand each *character* and use their *imagination*.|Một cuốn *tiểu thuyết* hay mời người đọc theo dõi *cốt truyện*, hiểu từng *nhân vật* và dùng *trí tưởng tượng*.
+Non-fiction, such as a *biography*, can broaden knowledge of real people and events, while *fiction* helps readers to understand feelings.|Sách phi hư cấu, như *tiểu sử*, có thể mở rộng kiến thức về người thật việc thật, còn *truyện hư cấu* giúp người đọc hiểu cảm xúc.
+Long reading also trains *concentration*, which short videos seldom do.|Đọc lâu còn rèn *sự tập trung*, điều mà video ngắn hiếm khi làm được.
+A reading habit usually begins at home and school.|Thói quen đọc sách thường bắt đầu từ gia đình và nhà trường.
+Parents can read one *chapter* at ~bedtime~, and teachers can *recommend* titles by a favourite *author*.|Cha mẹ có thể đọc một *chương* vào ~giờ đi ngủ~, còn thầy cô có thể *giới thiệu* sách của một *tác giả* được yêu thích.
+A public *library* allows everyone to *borrow* books free of charge, which supports *literacy* in poorer areas.|*Thư viện* công cộng cho phép mọi người *mượn* sách miễn phí, góp phần nâng cao *khả năng đọc viết* ở những vùng khó khăn.
+Technology is not always an enemy.|Công nghệ không phải lúc nào cũng là kẻ thù.
+Many a *publisher* now sells *electronic* editions, a ~format~ that is cheap and easy to carry.|Nhiều *nhà xuất bản* nay bán bản *điện tử*, một ~định dạng~ vừa rẻ vừa dễ mang theo.
+What matters most is finding a page-turner that makes a person want to continue.|Điều quan trọng nhất là tìm được một cuốn sách hấp dẫn khiến người ta muốn đọc tiếp.
+Readers do not need to finish a long work in one day.|Người đọc không cần đọc xong một tác phẩm dài trong một ngày.
+Twenty quiet minutes each evening can add up to many books in a year, and a simple list of finished titles shows how far a person has come.|Hai mươi phút yên tĩnh mỗi tối có thể cộng lại thành rất nhiều cuốn sách trong một năm, và một danh sách đơn giản các cuốn đã đọc cho thấy mình đã tiến xa đến đâu.
+Talking about a story with friends also makes it easier to remember.|Trò chuyện với bạn bè về một câu chuyện cũng giúp nhớ lâu hơn.
+[TF]
+Many young people do not often read for enjoyment.|TRUE|“many young people rarely read for pleasure”
+Short videos are very good at training concentration.|FALSE|“trains concentration, which short videos seldom do”
+Girls read more books than boys.|NOT GIVEN|Bài không so sánh nam và nữ.
+Borrowing books from a public library costs nothing.|TRUE|“borrow books free of charge”
+Electronic editions are more popular than printed books.|NOT GIVEN|Bài không so sánh mức độ phổ biến.
+[R]
+{"type":"mcq","items":[["What often takes the place of books today?","Screen time",["Housework","Outdoor sport","Part-time jobs"],"“Screen time often takes the place of books”"],["What can a biography do?","Broaden knowledge of real people",["Improve physical health","Teach a musical skill","Replace school lessons"],"“can broaden knowledge of real people and events”"],["Where does a reading habit usually begin?","At home and school",["At work","In a bookshop","On the internet"],"“usually begins at home and school”"],["What can parents do at bedtime?","Read one chapter",["Buy a new phone","Write a novel","Visit a publisher"],"“Parents can read one chapter at bedtime”"],["What matters most, according to the passage?","Finding a book that is hard to stop reading",["Owning many books","Reading very fast","Choosing only printed books"],"“finding a page-turner”"]]}
+[MC]
+author|publisher;character;reader
+biography|novel;chapter;library
+library|publisher;chapter;novel
+publisher|author;library;character
+chapter|plot;novel;library
+character|author;publisher;chapter
+concentration|imagination;literacy;fiction
+recommend|borrow;return;print
+broaden knowledge|save money;kill time;lose interest
+page-turner|reading habit;library card;school report
+[F]
+A regular {reading habit} brings many benefits. Readers can {borrow} books from a {library} without paying. A {novel} with an exciting {plot} improves {concentration} and feeds the {imagination}. A {biography} can {broaden knowledge} of real lives. Even a few pages a day, read {for pleasure}, can make a difference.
+[WR]
+author / write|The author writes books for young readers.
+novel / film|Many films are based on a famous novel.
+fiction / enjoy|Many people enjoy fiction after work.
+biography / life|A biography tells the story of a real life.
+library / student|The library gives students a quiet place to study.
+publisher / print|A publisher prints thousands of books every year.
+character / story|Each character makes the story more interesting.
+imagination / child|Stories develop the imagination of a child.
+concentration / noise|Loud noise destroys concentration.
+borrow / free|Members can borrow books for free.
+recommend / teacher|A teacher can recommend suitable books.
+electronic / carry|Electronic books are easy to carry.
+literacy / improve|Daily reading can improve literacy.
+reading habit / early|A reading habit should begin at an early age.
+screen time / reduce|Children should reduce screen time before bed.
+[EV]
+Tác giả viết cuốn tiểu thuyết trong hai năm.|Độc giả có thể gặp tác giả tại hội sách.
+Cuốn tiểu thuyết lấy bối cảnh một làng chài nhỏ.|Bộ phim dựa trên một tiểu thuyết nổi tiếng.
+Nhiều thiếu niên thích truyện khoa học viễn tưởng.|Thư viện để sách hư cấu ở tầng trệt.
+Cuốn tiểu sử kể về thời trẻ của nhà khoa học.|Một cuốn tiểu sử hay dựa trên nghiên cứu cẩn thận.
+Thư viện trường mở cửa lúc bảy giờ.|Học sinh mượn sách ở thư viện công cộng.
+Nhà xuất bản đã in mười nghìn bản.|Một nhà xuất bản nhỏ đã nhận tác phẩm của cây bút trẻ.
+Mỗi chương kết thúc bằng một phần tóm tắt ngắn.|Chương cuối giải đáp bí ẩn.
+Nhân vật chính là một cô bé dũng cảm.|Mỗi nhân vật trong truyện đều có một bí mật.
+Cốt truyện đầy bất ngờ.|Cốt truyện đơn giản giúp trẻ dễ theo dõi.
+Truyện kể giúp phát triển trí tưởng tượng của trẻ.|Nhà văn có trí tưởng tượng phong phú.
+Đọc sách cần sự yên tĩnh và tập trung.|Tiếng ồn có thể làm học sinh mất tập trung.
+Thành viên được mượn tối đa năm cuốn sách.|Học sinh mượn truyện vào thứ Sáu hằng tuần.
+Giáo viên thường giới thiệu sách cho học sinh.|Thủ thư có thể gợi ý một cuốn phù hợp.
+Sách điện tử nhẹ và dễ mang theo.|Thư viện cũng cho mượn tạp chí điện tử.
+Chương trình giúp người lớn đọc viết tốt hơn.|Biết đọc biết viết là nền tảng để học lên.
+Ngày nay ít người trẻ đọc sách để giải trí.|Một số người lớn vẽ tranh để thư giãn.
+Thói quen đọc sách nên được hình thành từ sớm.|Cha mẹ có thể khuyến khích thói quen đọc tại nhà.
+Sách giúp mở rộng hiểu biết về các nền văn hoá khác.|Du lịch và đọc sách giúp mở mang kiến thức.
+Truyện trinh thám đó đúng là đã đọc thì khó dừng.|Độc giả nhận xét cuốn tiểu thuyết mới cực kỳ cuốn hút.
+Dùng thiết bị quá nhiều làm còn ít thời gian đọc sách.|Gia đình giới hạn thời gian dùng thiết bị vào buổi tối.

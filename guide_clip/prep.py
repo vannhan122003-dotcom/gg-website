@@ -22,7 +22,7 @@ ans="var put=(i,v)=>{var els=[...document.querySelectorAll('[name=\"'+i+'\"]')];
 some="[['q1','TRUE'],['q2','FALSE'],['q3','TRUE'],['q4','NOT GIVEN'],['q5','NOT GIVEN'],['q6','FALSE'],['q7','TRUE'],['q8','cattle'],['q9','wind']].forEach(x=>put(x[0],x[1]));"
 # a believable student: everything right except every 4th question
 allq="Object.keys(ANSWERS).forEach((k,i)=>{ if(i%4!==2) put(k,ANSWERS[k][0]); });"
-IS=B+'on-bai-cu/ielts-structures/'
+IS=B+'kien-thuc-quan-trong/ielts-structures/'
 C=[
  dict(name='home',url=B,wait=9,js=frz,rects={'ielts':f"({L})('THỰC HÀNH IELTS READING')",'toeic':f"({L})('THỰC HÀNH TOEIC READING')",'kt':f"({L})('KIẾN THỨC QUAN TRỌNG')"}),
  dict(name='login',url=P+'levels.html',wait=5,js=frz+"if(window.ggShowForm)ggShowForm();",rects={'phone':"document.getElementById('ggPhone')",'pass':"document.getElementById('ggPass')",'btn':"document.getElementById('ggBtn')"}),
@@ -32,7 +32,7 @@ C=[
  dict(name='run0',url=P+'test.html',wait=6,js=frz+"startTest('timed');",rects={'q1':"document.querySelector('[name=q1]')",'btn':"document.getElementById('btnSubmit')",'clock':"document.getElementById('clock')"}),
  dict(name='run1',url=P+'test.html',wait=6,js=frz+"startTest('timed');"+ans+some,rects={'btn':"document.getElementById('btnSubmit')"}),
  dict(name='score',url=P+'test.html',wait=6,js=frz+"startTest('timed');"+ans+allq+"submitAnswers(false);",rects={'score':"document.getElementById('scoreBox')",'exp':"document.getElementById('btnExplain')",'warn':"document.querySelector('.gg-bandwarn')"}),
- dict(name='hub',url=B+'on-bai-cu/',wait=9,js=frz,rects={'is':f"({L})('CẤU TRÚC IELTS')"}),
+ dict(name='hub',url=B+'kien-thuc-quan-trong/',wait=9,js=frz,rects={'is':f"({L})('CẤU TRÚC IELTS')"}),
  dict(name='sect',url=IS,h=1250,wait=9,js=frz,rects={'l1':f"({L})('FOUR TYPES')",'last':f"({L})('TASK 1: MAP')"}),
  dict(name='lesson',url=IS+'four-types-of-sentences/',h=3000,wait=9,js=frz,rects={}),
  dict(name='quiz0',url=IS+'four-types-of-sentences/',wait=9,js=frz+"var q=document.querySelectorAll('.q')[0];window.scrollTo(0,q.getBoundingClientRect().top+scrollY-260);",rects={'ok':"(()=>{var q=document.querySelectorAll('.q')[0];return q.querySelector('.opts').children[+q.dataset.a]})()"}),

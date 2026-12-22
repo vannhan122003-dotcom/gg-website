@@ -1,0 +1,35 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "Intelligent software can predict the ____.",
+    "weather",
+    "“predict the weather”"
+   ],
+   [
+    "A robot does not ask for rest or a ____.",
+    "salary",
+    "“rest or a salary”"
+   ],
+   [
+    "The job market will reward digital skills and ____.",
+    "creativity",
+    "“digital skills and creativity”"
+   ],
+   [
+    "Collecting personal details may threaten ____.",
+    "privacy",
+    "“may threaten privacy”"
+   ],
+   [
+    "A machine cannot be held responsible for its ____.",
+    "choices",
+    "“responsible for its choices”"
+   ]
+  ]
+ }
+]

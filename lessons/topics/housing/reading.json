@@ -1,0 +1,66 @@
+[
+ {
+  "type": "endings",
+  "items": [
+   [
+    "When many people move to cities,",
+    "there are not enough homes for everyone.",
+    "“a housing shortage develops”"
+   ],
+   [
+    "Young adults with few savings",
+    "often need a large loan to buy a home.",
+    "“without a large mortgage”"
+   ],
+   [
+    "Tall buildings",
+    "can hold many people on little land.",
+    "“on a small piece of land”"
+   ],
+   [
+    "Growing suburbs",
+    "require convenient transport to the city.",
+    "“provided that public transport makes the daily commute easy”"
+   ],
+   [
+    "Fresh air moving through a house",
+    "helps to stop damp.",
+    "“ventilation to prevent damp”"
+   ]
+  ],
+  "extra": [
+   "is no longer needed in modern cities",
+   "is only a matter for landlords"
+  ]
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "Many people remain a tenant and pay high rent to a ____.",
+    "landlord",
+    "“paying high rent to a landlord”"
+   ],
+   [
+    "One way to deal with the shortage is to build ____.",
+    "upwards",
+    "“build upwards”"
+   ],
+   [
+    "Good design is as important as ____.",
+    "quantity",
+    "“as much as quantity”"
+   ],
+   [
+    "An architect should make sure that rooms receive natural ____.",
+    "light",
+    "“natural light”"
+   ],
+   [
+    "City planners decide whether to pull down old buildings or to ____ them.",
+    "renovate",
+    "“demolish old buildings or renovate them”"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,75 @@
+18|sport|Sport and Leisure|Thể thao và Giải trí|The Value of Play|Giá trị của việc vui chơi|Players in a rugby match
+[W]
+athlete|n|a person who is trained in sport|vận động viên|The athlete trains six days a week.|Every athlete needs rest.|A person who competes in running or swimming is an ____.
+competition|n|an event in which people try to win|cuộc thi|The school holds a swimming competition.|The team won first prize in the competition.|Many teams entered the football ____.
+teamwork|n|working well together as a group|tinh thần đồng đội|Football teaches teamwork.|Good teamwork won the match.|Players who help one another show ____.
+fitness|n|the state of being healthy and strong|thể lực|Cycling improves fitness.|The test measures physical fitness.|Regular running builds ____.
+leisure|n|free time when a person is not working or studying|thời gian rảnh|Reading is a popular leisure activity.|Longer hours leave less leisure.|Time spent away from work and study is ____.
+facility|n|a building or equipment provided for an activity|cơ sở, tiện ích|The town has a new sports facility.|The pool is a public facility.|A gym or a tennis court is a sports ____.
+participate|v|to take part in an activity|tham gia|All pupils participate in the games.|Older residents participate in morning exercises.|Everyone is welcome to ____ in the fun run.
+spectator|n|a person who watches an event|khán giả (thể thao)|Each spectator paid for a seat.|The match drew thousands of spectators.|A person who watches a race from the stand is a ____.
+coach|n|a person who trains players|huấn luyện viên|The coach explained the plan.|A patient coach builds confidence.|The person who trains a team is its ____.
+sedentary|adj|involving much sitting and little exercise|ít vận động|Office staff often lead a sedentary life.|A sedentary job can harm the back.|A lifestyle with hours of sitting is ____.
+obesity|n|the state of being very overweight|béo phì|Childhood obesity is a concern.|Exercise helps to prevent obesity.|Having a dangerous amount of body fat is called ____.
+professional|adj|doing a sport as a paid job|chuyên nghiệp|The young man became a professional player.|Professional sport is big business.|An athlete who is paid to compete is ____.
+amateur|adj|doing something for pleasure, not for money|nghiệp dư|The club welcomes amateur players.|The doctor is a keen amateur photographer.|A runner who competes only for enjoyment is ____.
+sponsor|v|to pay for an event or person, often for publicity|tài trợ|Local firms sponsor the youth team.|A bank may sponsor the race.|A drinks company agreed to ____ the tournament.
+stamina|n|the strength to keep going for a long time|sức bền|Swimming builds stamina.|The last lap requires great stamina.|The ability to run for a long time without tiring is ____.
+[C]
+physical activity|any movement of the body that uses energy|hoạt động thể chất|Daily physical activity is recommended.|Gardening is a kind of physical activity.|Walking to school is a simple form of ____.
+team sport|a game played by groups against each other|môn thể thao đồng đội|Volleyball is a popular team sport.|A team sport helps shy pupils make friends.|Basketball is a ____.
+take up|to start a hobby or sport|bắt đầu chơi (một môn)|Many retired people take up cycling.|It is never too late to take up a sport.|Beginners can ____ badminton at any age.
+keep fit|to stay healthy and strong|giữ dáng, giữ sức khoẻ|Many people swim to keep fit.|There are many ways to keep fit.|Adults jog in the park to ____.
+role model|a person whom others try to copy|tấm gương|A champion can be a role model.|Young fans need a good role model.|An honest and hard-working player is a ____ for children.
+[X]
+pitches|sân bãi
+screens|màn hình
+injuries|chấn thương
+pressure|áp lực
+affordable|giá phải chăng
+respect|sự tôn trọng
+[P]
+Sport is far more than a way to fill spare time.|Thể thao không chỉ là cách lấp thời gian rảnh.
+Regular physical activity improves *fitness* and *stamina*, lowers the risk of *obesity* and relieves stress.|Hoạt động thể chất đều đặn cải thiện *thể lực* và *sức bền*, giảm nguy cơ *béo phì* và giải toả căng thẳng.
+This is especially important today, when many jobs and hobbies are *sedentary* and people spend long hours in front of ~screens~.|Điều này đặc biệt quan trọng ngày nay, khi nhiều công việc và thú vui *ít vận động* và con người ngồi hàng giờ trước ~màn hình~.
+A team sport also develops social skills.|Môn thể thao đồng đội còn phát triển kỹ năng xã hội.
+Players learn *teamwork*, discipline and ~respect~ for rules, while a good *coach* helps them to accept both victory and defeat.|Người chơi học được *tinh thần đồng đội*, kỷ luật và ~sự tôn trọng~ luật lệ, còn một *huấn luyện viên* giỏi giúp họ đón nhận cả thắng lẫn thua.
+However, not everyone wishes to enter a *competition*.|Tuy nhiên, không phải ai cũng muốn dự *thi đấu*.
+An *amateur* may simply take up dancing, swimming or cycling to keep fit and enjoy some *leisure*.|Người chơi *nghiệp dư* có thể chỉ học nhảy, bơi hay đạp xe để giữ sức khoẻ và tận hưởng *thời gian rảnh*.
+At the *professional* level, sport has become a huge business.|Ở trình độ *chuyên nghiệp*, thể thao đã trở thành một ngành kinh doanh khổng lồ.
+Companies *sponsor* famous teams, and each *spectator* buys tickets or watches at home.|Các công ty *tài trợ* đội nổi tiếng, và mỗi *khán giả* mua vé hoặc xem ở nhà.
+A successful *athlete* can become a role model, but must often cope with ~injuries~ and ~pressure~.|Một *vận động viên* thành công có thể thành tấm gương, nhưng thường phải đối mặt với ~chấn thương~ và ~áp lực~.
+Governments should therefore not only reward champions.|Vì vậy chính phủ không nên chỉ khen thưởng nhà vô địch.
+They ought to provide an ~affordable~ sports *facility* in every area, with safe ~pitches~ and pools, so that ordinary people can *participate*.|Họ nên cung cấp *cơ sở* thể thao ~giá phải chăng~ ở mọi khu vực, với ~sân bãi~ và hồ bơi an toàn, để người bình thường có thể *tham gia*.
+Schools can help as well by offering a range of activities, not only those that suit the strongest players.|Trường học cũng có thể giúp bằng cách tổ chức nhiều hoạt động đa dạng, không chỉ những môn hợp với người chơi giỏi nhất.
+When children discover an activity that they truly enjoy, they are far more likely to continue it as adults and to stay healthy for life.|Khi trẻ tìm được một hoạt động mình thật sự thích, các em dễ duy trì nó khi trưởng thành và giữ được sức khoẻ suốt đời.
+[TF]
+Exercise can reduce stress.|TRUE|“relieves stress”
+A coach can help players to deal with losing.|TRUE|“accept both victory and defeat”
+All people who play sport want to compete.|FALSE|Bài nói không phải ai cũng muốn thi đấu.
+Professional athletes earn more than doctors.|NOT GIVEN|Bài không so sánh thu nhập.
+Most spectators prefer football to other sports.|NOT GIVEN|Bài không nói môn nào được thích hơn.
+[MC]
+athlete|spectator;sponsor;facility
+teamwork|obesity;leisure;pressure
+leisure|fitness;competition;stamina
+spectator|coach;athlete;amateur
+sedentary|professional;bilingual;sustainable
+obesity|stamina;teamwork;fitness
+amateur|professional;sedentary;compulsory
+sponsor|ban;neglect;translate
+take up|drop out;cut down;bring up
+keep fit|fall behind;sit an exam;get a message across
+[F]
+Anyone can {take up} a sport. A {team sport} such as volleyball encourages {teamwork}, and a friendly coach can guide an {amateur} group. Regular {physical activity} helps people to {keep fit} and builds {stamina}. It is easier to {participate} when there is a cheap sports {facility} nearby. A well-known {athlete} can also inspire beginners to try.
+[WR]
+athlete / train|An athlete has to train very hard.
+teamwork / learn|Children learn teamwork through games.
+fitness / improve|Swimming is an excellent way to improve fitness.
+leisure / spend|Many people spend their leisure online.
+participate / encourage|Schools should encourage every pupil to participate.
+sedentary / health|A sedentary lifestyle is bad for health.
+obesity / prevent|Daily exercise can help to prevent obesity.
+professional / pressure|Professional players face a great deal of pressure.
+physical activity / daily|Children need daily physical activity.
+keep fit / walk|Walking is a cheap way to keep fit.

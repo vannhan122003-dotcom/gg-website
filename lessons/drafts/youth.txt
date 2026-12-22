@@ -1,0 +1,102 @@
+40|youth|Young People and Teenagers|Giới trẻ và Tuổi thiếu niên|The Years of Change|Những năm tháng đổi thay|Students with backpacks standing together
+[W]
+adolescence|n|the period between childhood and adult life|tuổi vị thành niên|Adolescence is a time of rapid growth.|Many habits are formed during adolescence.|The stage between being a child and an adult is ____.
+adult|n|a fully grown person|người trưởng thành|An adult is responsible for personal choices.|Every child needs a trusted adult.|A person who is fully grown is an ____.
+peer|n|a person of the same age or group|bạn cùng trang lứa|A teenager often copies a popular peer.|Pupils can learn a lot from a peer.|A person who is the same age as another is a ____.
+behaviour|n|the way a person acts|hành vi|Sleep affects mood and behaviour.|The school rewards good behaviour.|The way in which someone acts is their ____.
+emotion|n|a strong feeling such as joy or anger|cảm xúc|Music can express every emotion.|Fear is a natural emotion.|A feeling such as anger or joy is an ____.
+rebellion|n|refusal to obey rules or authority|sự nổi loạn|Dyeing hair can be a small act of rebellion.|Strict rules sometimes lead to rebellion.|Refusing to obey those in charge is ____.
+guidance|n|help and advice|sự hướng dẫn|Young workers need careful guidance.|The school offers guidance on careers.|Advice that helps someone decide what to do is ____.
+freedom|n|the right to act or choose as one wishes|sự tự do|Students enjoy more freedom at university.|Freedom brings new duties.|The right to make one's own choices is ____.
+independent|adj|able to manage without help from others|tự lập|A part-time job makes a student more independent.|Young people want to become independent.|A person who does not need others to manage daily life is ____.
+responsible|adj|able to be trusted to act sensibly|có trách nhiệm|A responsible pupil arrives on time.|Older children can be responsible for simple chores.|Someone who can be trusted to do what is right is ____.
+mature|adj|behaving in a sensible adult way|chín chắn|The girl is very mature for a ten-year-old.|A mature person listens before answering.|A young person who thinks and acts like a sensible adult is ____.
+anxious|adj|worried or nervous|lo lắng|Many students feel anxious before exams.|Parents become anxious when a child is late.|A person who is very worried is ____.
+self-esteem|n|a person's opinion of their own value|lòng tự trọng|Praise for effort can raise self-esteem.|Cruel comments can damage self-esteem.|The good opinion that a person has of themselves is ____.
+identity|n|the sense of who a person is|bản sắc cá nhân|Teenagers try different styles to find an identity.|Work can become part of a person's identity.|A person's sense of who they are is their ____.
+influence|v|to have an effect on someone|ảnh hưởng|Friends can influence a person's choices.|Online videos influence what teenagers buy.|To change the way someone thinks or acts is to ____ them.
+[C]
+peer pressure|pressure to do what others of the same age do|áp lực bạn bè|Peer pressure may lead to smoking.|Strong self-belief helps to resist peer pressure.|The push to copy friends in order to fit in is ____.
+role model|a person whom others try to copy|tấm gương|A good teacher can be a role model.|Children look for a role model at home.|Someone whose behaviour others wish to copy is a ____.
+make decisions|to choose what to do|đưa ra quyết định|Teenagers need practice to make decisions.|Managers must make decisions quickly.|To choose between different actions is to ____.
+generation gap|the difference in ideas between young and old people|khoảng cách thế hệ|Music tastes often show the generation gap.|Open talk can narrow the generation gap.|The difference in views between parents and children is the ____.
+stand on one's own feet|to live without depending on others|tự đứng trên đôi chân của mình|At eighteen, many are eager to stand on one's own feet.|A salary helps a graduate to stand on one's own feet.|To support oneself without help is to ____.
+[X]
+brain|bộ não
+risks|những rủi ro
+confidence|sự tự tin
+chores|việc nhà
+[P]
+*Adolescence* is the bridge between childhood and life as an *adult*.|*Tuổi vị thành niên* là chiếc cầu nối giữa tuổi thơ và cuộc sống của *người trưởng thành*.
+The body grows quickly, the ~brain~ is still developing, and each *emotion* can feel unusually strong.|Cơ thể lớn nhanh, ~bộ não~ vẫn đang phát triển, và mỗi *cảm xúc* có thể mãnh liệt khác thường.
+Teenagers also begin to search for an *identity*.|Thiếu niên cũng bắt đầu đi tìm *bản sắc* của mình.
+They want more *freedom* to make decisions, and some show a degree of *rebellion* against family rules.|Các em muốn được *tự do* hơn khi đưa ra quyết định, và một số tỏ ra *nổi loạn* ở mức nào đó trước nội quy gia đình.
+This can widen the generation gap.|Điều này có thể làm khoảng cách thế hệ rộng thêm.
+Friends become very important.|Bạn bè trở nên rất quan trọng.
+A *peer* can *influence* clothes, music and *behaviour*, and peer pressure may push young people to take ~risks~.|Một *người bạn cùng lứa* có thể *ảnh hưởng* đến quần áo, âm nhạc và *hành vi*, và áp lực bạn bè có thể đẩy người trẻ đến chỗ mạo hiểm với ~rủi ro~.
+Some feel *anxious* about their appearance or marks, and their *self-esteem* suffers.|Một số em *lo lắng* về ngoại hình hay điểm số, và *lòng tự trọng* bị tổn thương.
+Adults should not simply give orders.|Người lớn không nên chỉ ra lệnh.
+Patient listening and calm *guidance* are far more useful, and a good role model teaches more than long speeches.|Lắng nghe kiên nhẫn và *chỉ dẫn* ôn tồn hữu ích hơn nhiều, và một tấm gương tốt dạy được nhiều hơn những bài diễn văn dài.
+Small duties, such as cooking or other ~chores~, help young people to become *responsible* and *independent*.|Những bổn phận nhỏ, như nấu ăn hay các ~việc nhà~ khác, giúp người trẻ trở nên *có trách nhiệm* và *tự lập*.
+With ~confidence~ and support, they gradually grow *mature* enough to stand on one's own feet.|Khi có ~sự tự tin~ và được hỗ trợ, các em dần *chín chắn* đủ để tự đứng trên đôi chân của mình.
+Schools can help by offering clubs, sports and volunteer work, where students meet different people and discover new strengths.|Nhà trường có thể hỗ trợ bằng các câu lạc bộ, thể thao và hoạt động tình nguyện, nơi học sinh gặp nhiều người khác nhau và khám phá thế mạnh mới.
+Mistakes are a normal part of growing up.|Mắc lỗi là một phần bình thường của quá trình trưởng thành.
+When young people feel trusted and respected, they are more willing to ask for advice and to learn from what goes wrong.|Khi được tin tưởng và tôn trọng, người trẻ sẵn lòng xin lời khuyên và học từ những sai sót hơn.
+[TF]
+The brain stops developing before the teenage years.|FALSE|“the brain is still developing”
+Friends can affect the music that teenagers like.|TRUE|“influence clothes, music and behaviour”
+Long speeches are the best way to guide teenagers.|FALSE|“a good role model teaches more than long speeches”
+Girls feel more anxious than boys.|NOT GIVEN|Bài không so sánh nam và nữ.
+Doing chores can help young people to become responsible.|TRUE|“chores, help young people to become responsible”
+[R]
+{"type":"completion","items":[["During adolescence, each emotion can feel unusually ____.","strong","“can feel unusually strong”"],["Some teenagers show rebellion against family ____.","rules","“rebellion against family rules”"],["Peer pressure may push young people to take ____.","risks","“take risks”"],["Patient ____ and calm guidance are useful.","listening","“Patient listening and calm guidance”"],["Small duties such as ____ help teenagers to grow up.","cooking","“such as cooking or other chores”"]]}
+[MC]
+adolescence|freedom;identity;guidance
+peer|adult;parent;teacher
+rebellion|guidance;freedom;confidence
+anxious|mature;independent;responsible
+independent|anxious;obedient;impulsive
+mature|impulsive;anxious;childish
+self-esteem|behaviour;rebellion;adolescence
+role model|generation gap;peer pressure;comfort zone
+generation gap|role model;family reunion;public holiday
+make decisions|take risks;make friends;make excuses
+[F]
+During {adolescence}, young people want more {freedom} to {make decisions}. A {peer} can strongly {influence} them, and {peer pressure} is hard to resist. Parents should offer {guidance} instead of anger. A kind {role model} can build {self-esteem}. In time, the teenager becomes a {responsible} person.
+[WR]
+adolescence / change|Adolescence brings many physical changes.
+adult / advice|A trusted adult can give useful advice.
+peer / copy|A teenager may copy the style of a peer.
+behaviour / parent|Parents often worry about risky behaviour.
+emotion / control|It is not easy to control a strong emotion.
+rebellion / rule|Very strict rules may cause rebellion.
+guidance / career|Students need guidance about a future career.
+freedom / responsibility|Freedom always comes with responsibility.
+independent / job|A part-time job helps students to be independent.
+anxious / exam|Many pupils feel anxious before an exam.
+self-esteem / praise|Honest praise can raise self-esteem.
+influence / social media|Social media can influence young people.
+peer pressure / resist|Some teenagers find it hard to resist peer pressure.
+role model / follow|Young fans often follow a role model.
+generation gap / understanding|Understanding can reduce the generation gap.
+[EV]
+Tuổi vị thành niên là giai đoạn phát triển rất nhanh.|Nhiều thói quen được hình thành ở tuổi vị thành niên.
+Người trưởng thành phải chịu trách nhiệm về lựa chọn cá nhân.|Đứa trẻ nào cũng cần một người lớn đáng tin cậy.
+Thiếu niên thường bắt chước một người bạn cùng lứa nổi bật.|Học sinh có thể học được nhiều điều từ bạn bè cùng lứa.
+Giấc ngủ ảnh hưởng đến tâm trạng và hành vi.|Nhà trường khen thưởng hành vi tốt.
+Âm nhạc có thể diễn tả mọi cảm xúc.|Sợ hãi là một cảm xúc tự nhiên.
+Nhuộm tóc có thể là một hành động nổi loạn nho nhỏ.|Quy tắc hà khắc đôi khi dẫn đến chống đối.
+Người lao động trẻ cần được chỉ dẫn cẩn thận.|Nhà trường có tư vấn hướng nghiệp.
+Sinh viên được tự do hơn khi vào đại học.|Tự do đi kèm những bổn phận mới.
+Việc làm thêm giúp sinh viên tự lập hơn.|Người trẻ muốn được tự lập.
+Học sinh có trách nhiệm luôn đến đúng giờ.|Trẻ lớn có thể đảm nhận những việc nhà đơn giản.
+Cô bé rất chín chắn so với một đứa trẻ mười tuổi.|Người chín chắn biết lắng nghe trước khi trả lời.
+Nhiều học sinh thấy lo lắng trước kỳ thi.|Cha mẹ lo lắng khi con về muộn.
+Khen ngợi sự cố gắng có thể nâng cao lòng tự trọng.|Lời nói ác ý có thể làm tổn thương lòng tự trọng.
+Thiếu niên thử nhiều phong cách để tìm ra bản thân.|Công việc có thể trở thành một phần con người ta.
+Bạn bè có thể ảnh hưởng đến lựa chọn của một người.|Video trên mạng ảnh hưởng đến việc thiếu niên mua gì.
+Áp lực bạn bè có thể dẫn đến việc hút thuốc.|Tự tin vững vàng giúp chống lại áp lực bạn bè.
+Một thầy cô tốt có thể là tấm gương.|Trẻ em tìm kiếm tấm gương ngay trong gia đình.
+Thiếu niên cần được tập đưa ra quyết định.|Người quản lý phải quyết định nhanh.
+Gu âm nhạc thường cho thấy khoảng cách thế hệ.|Trò chuyện cởi mở có thể thu hẹp khoảng cách thế hệ.
+Mười tám tuổi, nhiều người háo hức được tự lập.|Đồng lương giúp người mới tốt nghiệp tự nuôi sống mình.

@@ -87,6 +87,15 @@ HTML = f"""<div class="wotd" id="gg-wotd" aria-live="polite">
 </div>"""
 
 
+def recording():
+    """the natural-voice recording made by wotd_audio.py"""
+    f = os.path.join(HERE, "word_audio.json")
+    r = json.load(open(f, encoding="utf-8")) if os.path.isfile(f) else {"url": "", "clips": {}}
+    missing = [w[0] for w in words() if w[0] not in r["clips"]]
+    assert not missing, "record these words first (./wotd_audio.py): " + ", ".join(missing[:5])
+    return json.dumps(r, ensure_ascii=False)
+
+
 def _utc_args():
     y, m, d = (int(x) for x in EPOCH.split("-"))
     return f"{y},{m - 1},{d}"
@@ -114,10 +123,14 @@ function show(i){var w=W[i];
   var b=q('.wo-today'); if(b) b.onclick=function(){cur=t;show(cur);};}
 q('.wo-prev').onclick=function(){cur=(cur-1+N)%%N;show(cur);};
 q('.wo-next').onclick=function(){cur=(cur+1)%%N;show(cur);};
-var say=q('.wo-say');
-if(!('speechSynthesis' in window)){say.style.display='none';}
-else say.onclick=function(){var u=new SpeechSynthesisUtterance(W[cur][0]);u.lang='en-GB';u.rate=.85;
-  var v=speechSynthesis.getVoices().filter(function(x){return /^en(-|_)GB/i.test(x.lang);})[0]; if(v)u.voice=v;
-  u.onend=u.onerror=function(){say.classList.remove('on');}; speechSynthesis.cancel(); say.classList.add('on'); speechSynthesis.speak(u);};
+var say=q('.wo-say'), REC=%s, au=null, timer=0;   // one recording holds every word: {url, clips:{word:[start,length]}}
+function quiet(){clearTimeout(timer);say.classList.remove('on');if(au)au.pause();}
+if(!REC.url){say.style.display='none';}
+else say.onclick=function(){var c=REC.clips[W[cur][0]];if(!c)return;quiet();
+  if(!au){au=new Audio(REC.url);au.preload='auto';}
+  say.classList.add('on');au.currentTime=c[0];
+  au.onplaying=function(){clearTimeout(timer);timer=setTimeout(quiet,Math.max(300,(c[0]+c[1]-au.currentTime)*1000-60));};
+  var p=au.play();if(p&&p.catch)p.catch(quiet);};
+q('.wo-prev').addEventListener('click',quiet);q('.wo-next').addEventListener('click',quiet);
 show(cur);
-})();</script>""" % (data, _utc_args())
+})();</script>""" % (data, _utc_args(), recording())

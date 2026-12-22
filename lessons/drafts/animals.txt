@@ -1,0 +1,75 @@
+20|animals|Animals and Wildlife|Động vật và Đời sống hoang dã|Sharing the Planet|Cùng chung một hành tinh|An elephant in its natural habitat
+[W]
+wildlife|n|animals and plants living in natural conditions|động vật hoang dã|The park is home to rich wildlife.|Pollution threatens wildlife.|Animals that live freely in forests are part of the ____.
+species|n|a group of living things of the same kind|loài|This species lives only here.|Several frog species are in danger.|The tiger is one ____ of big cat.
+habitat|n|the natural home of an animal or plant|môi trường sống|The wetland is an important habitat.|Fires destroy the habitat of birds.|The forest is the natural ____ of the gibbon.
+conservation|n|the protection of nature|công tác bảo tồn|The charity works in conservation.|Conservation needs local support.|Planned efforts to protect rare animals are called ____.
+extinction|n|the state when a species no longer exists|sự tuyệt chủng|The rhino faces extinction.|Hunting led to the extinction of the bird.|When the last member of a species dies, this is ____.
+predator|n|an animal that hunts other animals for food|động vật săn mồi|The eagle is a skilled predator.|A predator keeps the number of deer down.|A lion that hunts zebra is a ____.
+poaching|n|illegal hunting of animals|săn trộm|Poaching has reduced elephant numbers.|Rangers try to stop poaching.|Killing protected animals against the law is ____.
+endangered|adj|in danger of disappearing|có nguy cơ tuyệt chủng|The turtle is an endangered animal.|The law protects endangered plants.|A species with very few members left is ____.
+ecosystem|n|all the living things in an area and the way they interact|hệ sinh thái|A coral reef is a rich ecosystem.|One lost animal can upset an ecosystem.|A pond with its fish, insects and plants forms an ____.
+captivity|n|the state of being kept in a zoo or cage|sự nuôi nhốt|The panda was born in captivity.|Some animals suffer in captivity.|An animal kept in a zoo lives in ____.
+breed|v|to produce young, or to keep animals for this purpose|sinh sản, nhân giống|The centre helps rare birds breed.|Turtles return to the beach to breed.|Scientists try to ____ endangered animals safely.
+reserve|n|an area of land where animals and plants are protected|khu bảo tồn|The reserve is closed to hunters.|The government created a new reserve.|A protected area set aside for wildlife is a nature ____.
+survival|n|the state of continuing to live|sự sống còn|Clean water is vital for survival.|The survival of the forest is at risk.|Animals need food and shelter for ____.
+cruelty|n|behaviour that causes pain on purpose|sự tàn ác|The law forbids cruelty to animals.|The film exposes cruelty on farms.|Beating a dog is an act of ____.
+livestock|n|farm animals such as cows and pigs|gia súc|The farmer keeps livestock.|Disease can spread among livestock.|Cattle, sheep and goats raised on farms are ____.
+[C]
+endangered species|a kind of living thing that may disappear|loài có nguy cơ tuyệt chủng|The saola is an endangered species.|Trade in an endangered species is illegal.|An animal with very small numbers left is an ____.
+die out|to disappear completely|chết dần, biến mất|Many kinds of insect may die out.|Old breeds can die out.|Without protection, the animal could ____.
+food chain|the order in which living things eat one another|chuỗi thức ăn|Small fish are low in the food chain.|Poison can move up the food chain.|Grass, rabbit and fox form a simple ____.
+animal testing|the use of animals to test products or medicines|thử nghiệm trên động vật|Animal testing is widely debated.|Some firms have ended animal testing.|Trying a new drug on mice is a form of ____.
+wipe out|to destroy completely|xoá sổ|A disease could wipe out the herd.|Floods can wipe out nests.|Uncontrolled hunting may ____ a whole population.
+[X]
+rangers|kiểm lâm
+tusks|ngà
+zoos|vườn thú
+farmland|đất nông nghiệp
+balance|sự cân bằng
+penalties|hình phạt
+[P]
+Human beings share the planet with millions of other living things, many of which are under threat.|Con người sống chung trên hành tinh với hàng triệu sinh vật khác, nhiều loài đang bị đe doạ.
+When forests are turned into ~farmland~ or roads, *wildlife* loses its *habitat*.|Khi rừng bị biến thành ~đất nông nghiệp~ hay đường sá, *động vật hoang dã* mất *môi trường sống*.
+*Poaching* for ~tusks~, skins or meat adds to the damage, and an *endangered* *species* may be close to *extinction*.|*Săn trộm* lấy ~ngà~, da hay thịt khiến thiệt hại thêm nặng, và một *loài* *nguy cấp* có thể đang cận kề *tuyệt chủng*.
+The loss of one animal can affect many others.|Mất đi một loài có thể ảnh hưởng đến nhiều loài khác.
+Every *ecosystem* depends on a food chain.|Mỗi *hệ sinh thái* đều dựa vào một chuỗi thức ăn.
+If a top *predator* disappears, the number of plant-eating animals can grow too quickly and upset the natural ~balance~.|Nếu một *động vật săn mồi* đầu bảng biến mất, số động vật ăn cỏ có thể tăng quá nhanh và làm rối ~sự cân bằng~ tự nhiên.
+*Conservation* offers hope.|*Công tác bảo tồn* đem lại hy vọng.
+In a protected *reserve*, ~rangers~ guard animals so that they can *breed* safely.|Trong *khu bảo tồn* được bảo vệ, ~kiểm lâm~ canh giữ để động vật *sinh sản* an toàn.
+Well-managed ~zoos~ can also help the *survival* of rare animals, although some people argue that *captivity* is a form of *cruelty*.|Các ~vườn thú~ được quản lý tốt cũng giúp loài hiếm *sống còn*, dù một số người cho rằng *nuôi nhốt* là một dạng *tàn ác*.
+Similar debates surround animal testing and the way *livestock* are kept.|Những tranh luận tương tự xoay quanh thử nghiệm trên động vật và cách nuôi *gia súc*.
+Stronger laws with serious ~penalties~, together with education, can ensure that fewer creatures die out.|Luật mạnh hơn với ~hình phạt~ nghiêm khắc, cùng với giáo dục, có thể bảo đảm ít sinh vật biến mất hơn.
+Without such action, hunting and pollution could wipe out animals that took millions of years to develop.|Nếu không hành động như vậy, săn bắn và ô nhiễm có thể xoá sổ những loài vật đã mất hàng triệu năm để hình thành.
+Ordinary people can also help, for example by refusing to buy products made from rare animals and by keeping rivers and beaches clean.|Người bình thường cũng có thể góp sức, chẳng hạn từ chối mua sản phẩm làm từ động vật quý hiếm và giữ sạch sông, biển.
+Protecting nature is, after all, a way of protecting the future of human beings as well.|Xét cho cùng, bảo vệ thiên nhiên cũng là cách bảo vệ tương lai của chính con người.
+[TF]
+Building roads can destroy the homes of animals.|TRUE|“wildlife loses its habitat”
+The disappearance of a predator has no effect on other animals.|FALSE|Bài nói số động vật ăn cỏ có thể tăng quá nhanh.
+Rangers are paid by zoos.|NOT GIVEN|Bài không nói ai trả lương cho kiểm lâm.
+Everyone agrees that zoos are good for animals.|FALSE|“some people argue that captivity is a form of cruelty”
+Elephants are the most endangered animals in the world.|NOT GIVEN|Bài không xếp hạng loài nào.
+[MC]
+habitat|predator;penalty;balance
+extinction|conservation;survival;captivity
+predator|livestock;reserve;ranger
+poaching|breeding;conservation;tourism
+endangered|domestic;efficient;renewable
+captivity|cruelty;survival;wildlife
+reserve|food chain;power station;gallery
+die out|run out of ideas;keep fit;take up
+food chain|supply chain;animal testing;generation gap
+wipe out|bring up;carry out;draw a conclusion
+[F]
+A nature {reserve} can protect the {habitat} of an {endangered species}. There, rare animals are able to {breed}, and the whole {ecosystem} slowly recovers. Without such {conservation}, hunting and {poaching} could {wipe out} local wildlife. Each link in the {food chain} matters, because the {survival} of one creature often depends on another.
+[WR]
+wildlife / protect|Laws are needed to protect wildlife.
+habitat / destroy|Logging destroys the habitat of many birds.
+extinction / face|The tiger faces extinction in some countries.
+poaching / stop|Heavier fines may help to stop poaching.
+endangered / species|Endangered species should not be traded.
+captivity / suffer|Large animals often suffer in captivity.
+cruelty / punish|People should be punished for cruelty to animals.
+survival / depend|The survival of bees depends on flowers.
+die out / many|Many species may die out this century.
+animal testing / alternative|Scientists are looking for an alternative to animal testing.

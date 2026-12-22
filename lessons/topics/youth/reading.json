@@ -1,0 +1,35 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "During adolescence, each emotion can feel unusually ____.",
+    "strong",
+    "“can feel unusually strong”"
+   ],
+   [
+    "Some teenagers show rebellion against family ____.",
+    "rules",
+    "“rebellion against family rules”"
+   ],
+   [
+    "Peer pressure may push young people to take ____.",
+    "risks",
+    "“take risks”"
+   ],
+   [
+    "Patient ____ and calm guidance are useful.",
+    "listening",
+    "“Patient listening and calm guidance”"
+   ],
+   [
+    "Small duties such as ____ help teenagers to grow up.",
+    "cooking",
+    "“such as cooking or other chores”"
+   ]
+  ]
+ }
+]

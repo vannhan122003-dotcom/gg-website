@@ -1,0 +1,101 @@
+42|disasters|Natural Disasters|Thiên tai|Ready for the Worst|Sẵn sàng cho điều xấu nhất|Heavy storm clouds over the countryside
+[W]
+earthquake|n|a sudden violent shaking of the ground|động đất|The earthquake destroyed hundreds of houses.|A small earthquake was felt at night.|A sudden shaking of the ground is an ____.
+flood|n|a large amount of water covering dry land|lũ lụt|The flood cut off several villages.|Heavy rain may cause a flood.|Water covering land that is usually dry is a ____.
+storm|n|very bad weather with strong wind and rain|cơn bão|The storm brought down many trees.|Ships returned to port before the storm.|Violent weather with strong winds is a ____.
+drought|n|a long period with little or no rain|hạn hán|The drought dried up the wells.|Crops fail during a long drought.|A long period without rain is a ____.
+landslide|n|a mass of earth and rock sliding down a slope|sạt lở đất|A landslide blocked the mountain road.|Cutting down trees increases the risk of a landslide.|Soil and rock sliding down a hill is a ____.
+volcano|n|a mountain through which hot rock and gas escape|núi lửa|The volcano erupted last year.|Farmers grow crops near the old volcano.|A mountain that can throw out hot melted rock is a ____.
+damage|n|physical harm that reduces value or use|thiệt hại|The wind caused serious damage to roofs.|The cost of the damage was very high.|Harm done to buildings or property is ____.
+victim|n|a person who suffers because of a harmful event|nạn nhân|Doctors treated every victim at the school.|The charity sends food to each flood victim.|A person harmed by a disaster is a ____.
+warning|n|a message that something dangerous may happen|cảnh báo|The radio broadcast a storm warning.|Early warning saves lives.|A notice that danger is coming is a ____.
+evacuate|v|to move people from a dangerous place|sơ tán|Officials decided to evacuate the coastal area.|Teachers practise how to evacuate the building.|To move people away from danger is to ____ them.
+rescue|v|to save someone from danger|giải cứu|Soldiers used boats to rescue families.|Firefighters rescue people from fires.|To save a person from a dangerous situation is to ____ them.
+destroy|v|to damage something so badly that it cannot be used|phá huỷ|Fire can destroy a forest in hours.|The waves destroy the sea wall every few years.|To damage something beyond repair is to ____ it.
+predict|v|to say what will happen in the future|dự báo|Scientists cannot yet predict every earthquake.|Computers help experts predict the path of a storm.|To say in advance that something will happen is to ____ it.
+shelter|n|a place that gives protection from danger or weather|nơi trú ẩn|The school was used as a shelter.|Families stayed in a shelter for three nights.|A safe place that protects people from danger is a ____.
+severe|adj|very serious or very bad|nghiêm trọng|The region suffered severe flooding.|A severe storm is expected tonight.|Something extremely bad or serious is ____.
+[C]
+natural disaster|a harmful event caused by nature|thiên tai|A flood is a common natural disaster.|The country prepares for every kind of natural disaster.|A great harm caused by the forces of nature is a ____.
+emergency kit|a set of items kept ready for a crisis|bộ đồ khẩn cấp|Each family should keep an emergency kit.|The emergency kit contains a torch and medicine.|A bag of essential things kept ready for danger is an ____.
+relief supplies|food and goods sent to people in trouble|hàng cứu trợ|Trucks carried relief supplies to the village.|Helicopters dropped relief supplies.|Food, water and medicine sent after a disaster are ____.
+death toll|the number of people killed|số người thiệt mạng|The death toll rose to fifty.|Good planning can reduce the death toll.|The total number of people who died in an event is the ____.
+break out|to start suddenly|bùng phát|Disease may break out after a flood.|Fires often break out in dry weather.|When something unpleasant starts suddenly, it is said to ____.
+[X]
+torch|đèn pin
+authorities|chính quyền
+routes|các tuyến đường
+recovery|sự phục hồi
+[P]
+No country is completely safe from a natural disaster.|Không quốc gia nào hoàn toàn an toàn trước thiên tai.
+An *earthquake* or a *volcano* can strike with little notice, while a *storm*, a *flood* or a *drought* is often linked to the weather.|*Động đất* hay *núi lửa* có thể ập đến mà hầu như không báo trước, còn *bão*, *lũ* hay *hạn hán* thường gắn với thời tiết.
+In mountain areas, heavy rain may also set off a *landslide*.|Ở miền núi, mưa lớn còn có thể gây *sạt lở đất*.
+Such events *destroy* homes, roads and crops, and the *damage* may take years to repair.|Những sự kiện như vậy *phá huỷ* nhà cửa, đường sá và mùa màng, và *thiệt hại* có thể mất nhiều năm mới khắc phục được.
+Preparation reduces the death toll.|Chuẩn bị trước giúp giảm số người thiệt mạng.
+Experts cannot *predict* everything, but an early *warning* gives ~authorities~ time to *evacuate* people to a safe *shelter*.|Chuyên gia không thể *dự báo* mọi thứ, nhưng một *cảnh báo* sớm cho ~chính quyền~ thời gian *sơ tán* người dân đến *nơi trú ẩn* an toàn.
+Families can keep an emergency kit containing water, medicine and a ~torch~, and children can learn the escape ~routes~ at school.|Mỗi gia đình có thể chuẩn bị bộ đồ khẩn cấp gồm nước, thuốc và ~đèn pin~, còn trẻ em có thể học các ~tuyến đường~ thoát hiểm ở trường.
+After a *severe* event, teams work quickly to *rescue* each *victim* and deliver relief supplies.|Sau một biến cố *nghiêm trọng*, các đội nhanh chóng *giải cứu* từng *nạn nhân* và chuyển hàng cứu trợ.
+Clean water is vital because disease can break out in crowded camps.|Nước sạch rất quan trọng vì dịch bệnh có thể bùng phát trong các khu tạm cư đông đúc.
+Long-term ~recovery~ also matters.|~Sự phục hồi~ lâu dài cũng quan trọng.
+Stronger buildings, protected forests and careful planning can make the next disaster far less harmful.|Công trình vững chắc hơn, rừng được bảo vệ và quy hoạch cẩn thận có thể khiến thiên tai lần sau bớt tàn khốc hơn nhiều.
+Communities also need to trust official information.|Cộng đồng cũng cần tin vào thông tin chính thức.
+Rumours can cause panic or make people ignore real danger, so clear messages by radio, phone and loudspeaker are essential.|Tin đồn có thể gây hoảng loạn hoặc khiến người ta phớt lờ nguy hiểm thật, vì vậy thông điệp rõ ràng qua đài, điện thoại và loa phát thanh là thiết yếu.
+Regular practice helps everyone to stay calm and act quickly when every minute counts.|Diễn tập thường xuyên giúp mọi người bình tĩnh và hành động nhanh khi từng phút đều quý giá.
+[TF]
+Heavy rain can cause land to slide in the mountains.|TRUE|“heavy rain may also set off a landslide”
+Experts are able to predict every disaster.|FALSE|“Experts cannot predict everything”
+Children can be taught escape routes at school.|TRUE|“children can learn the escape routes at school”
+Earthquakes kill more people than floods.|NOT GIVEN|Bài không so sánh số người chết.
+Most families already own an emergency kit.|NOT GIVEN|Bài không nói bao nhiêu gia đình đã có.
+[R]
+{"type":"completion","items":[["The damage caused by disasters may take years to ____.","repair","“may take years to repair”"],["An early warning gives the authorities ____ to move people.","time","“gives authorities time to evacuate people”"],["An emergency kit can contain water, ____ and a torch.","medicine","“containing water, medicine and a torch”"],["Disease can spread in crowded ____.","camps","“disease can break out in crowded camps”"],["Protected ____ can make the next disaster less harmful.","forests","“protected forests”"]]}
+[MC]
+earthquake|drought;storm;flood
+drought|storm;flood;landslide
+landslide|volcano;drought;warning
+volcano|storm;reservoir;shelter
+evacuate|predict;destroy;rescue
+predict|rescue;evacuate;destroy
+shelter|warning;victim;damage
+emergency kit|death toll;relief effort;escape route
+death toll|emergency kit;sea level;relief effort
+break out|die out;wash up;run out
+[F]
+A {severe} {storm} can {destroy} many houses and cause a {flood}. When a {warning} is given, people should go to a {shelter} and take an {emergency kit}. Later, teams {rescue} each {victim} and hand out {relief supplies}.
+[WR]
+earthquake / building|A strong earthquake can bring down a building.
+flood / farmland|A flood may cover farmland for weeks.
+storm / fishermen|Fishermen stay at home during a storm.
+drought / water|A drought leaves many villages without water.
+landslide / road|A landslide can block a mountain road.
+volcano / danger|Living near a volcano involves some danger.
+damage / repair|It costs a lot to repair storm damage.
+victim / help|Volunteers bring help to every victim.
+warning / early|An early warning can save many lives.
+evacuate / area|Police may evacuate the whole area.
+rescue / boat|Small boats are used to rescue people.
+predict / scientist|Scientists try to predict dangerous weather.
+shelter / family|The shelter provides beds for each family.
+natural disaster / prepare|Communities should prepare for a natural disaster.
+relief supplies / send|Many cities send relief supplies after a flood.
+[EV]
+Trận động đất phá huỷ hàng trăm ngôi nhà.|Ban đêm người ta cảm nhận được một trận động đất nhỏ.
+Lũ đã cô lập nhiều ngôi làng.|Mưa lớn có thể gây lũ.
+Cơn bão làm đổ nhiều cây.|Tàu thuyền quay về cảng trước khi bão đến.
+Hạn hán làm cạn các giếng nước.|Mùa màng thất bát khi hạn hán kéo dài.
+Một vụ sạt lở đã chặn đường núi.|Chặt cây làm tăng nguy cơ sạt lở.
+Núi lửa đã phun trào vào năm ngoái.|Nông dân trồng trọt gần ngọn núi lửa cũ.
+Gió làm mái nhà hư hại nặng.|Chi phí khắc phục thiệt hại rất cao.
+Bác sĩ chữa trị cho từng nạn nhân tại trường học.|Tổ chức từ thiện gửi thức ăn đến từng nạn nhân vùng lũ.
+Đài phát thanh phát cảnh báo bão.|Cảnh báo sớm cứu được nhiều mạng người.
+Chính quyền quyết định sơ tán khu vực ven biển.|Giáo viên tập cách sơ tán khỏi toà nhà.
+Bộ đội dùng thuyền cứu các gia đình.|Lính cứu hoả cứu người khỏi đám cháy.
+Lửa có thể thiêu rụi một khu rừng trong vài giờ.|Cứ vài năm sóng lại phá hỏng kè biển.
+Các nhà khoa học chưa thể dự báo mọi trận động đất.|Máy tính giúp chuyên gia dự báo đường đi của bão.
+Trường học được dùng làm nơi trú ẩn.|Các gia đình ở nơi trú tạm ba đêm.
+Khu vực bị ngập lụt nghiêm trọng.|Tối nay dự báo có bão lớn.
+Lũ lụt là loại thiên tai thường gặp.|Đất nước chuẩn bị ứng phó với mọi loại thiên tai.
+Mỗi gia đình nên chuẩn bị một bộ đồ khẩn cấp.|Bộ đồ khẩn cấp gồm đèn pin và thuốc men.
+Xe tải chở hàng cứu trợ về làng.|Trực thăng thả hàng cứu trợ.
+Số người thiệt mạng tăng lên năm mươi.|Lập kế hoạch tốt có thể giảm số người chết.
+Dịch bệnh có thể bùng phát sau lũ.|Hoả hoạn thường xảy ra khi trời hanh khô.

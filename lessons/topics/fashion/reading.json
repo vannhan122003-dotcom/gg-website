@@ -1,0 +1,35 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "The right clothes depend on the ____.",
+    "occasion",
+    "“depends on the occasion”"
+   ],
+   [
+    "Manufacturers copy new trends at a low ____.",
+    "price",
+    "“copies it at a low price”"
+   ],
+   [
+    "A lot of cheap clothing finally goes to ____.",
+    "landfill",
+    "“ends up in landfill”"
+   ],
+   [
+    "Some factories pay very low ____.",
+    "wages",
+    "“pay very low wages”"
+   ],
+   [
+    "Well-made clothes cause less harm to the ____.",
+    "environment",
+    "“harm to the environment”"
+   ]
+  ]
+ }
+]

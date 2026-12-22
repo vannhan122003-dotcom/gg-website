@@ -1,0 +1,61 @@
+[
+ {
+  "type": "tf",
+  "use": 4
+ },
+ {
+  "type": "mcq",
+  "items": [
+   [
+    "To deal with misleading news, readers are advised to",
+    "compare several reliable sources",
+    [
+     "read only the headline",
+     "stop using the internet",
+     "trust the most popular story"
+    ],
+    "“compare several reliable sources”"
+   ],
+   [
+    "Companies pay celebrities in order to",
+    "promote their products",
+    [
+     "check their facts",
+     "reduce censorship",
+     "report the news"
+    ],
+    "“pay celebrities to endorse products”"
+   ],
+   [
+    "What does the passage suggest for paid content?",
+    "clear labels",
+    [
+     "a complete ban",
+     "higher subscriptions",
+     "government broadcasts"
+    ],
+    "“Clear labels on paid content”"
+   ]
+  ]
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "Some governments use ____ to control harmful material.",
+    "censorship",
+    "“use censorship to control harmful content”"
+   ],
+   [
+    "Some websites depend on a paid ____ rather than promotions.",
+    "subscription",
+    "“depend on a paid subscription”"
+   ],
+   [
+    "Learning to question what appears on a screen is an essential ____.",
+    "skill",
+    "“an essential skill”"
+   ]
+  ]
+ }
+]

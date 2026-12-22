@@ -1,0 +1,35 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "The damage caused by disasters may take years to ____.",
+    "repair",
+    "“may take years to repair”"
+   ],
+   [
+    "An early warning gives the authorities ____ to move people.",
+    "time",
+    "“gives authorities time to evacuate people”"
+   ],
+   [
+    "An emergency kit can contain water, ____ and a torch.",
+    "medicine",
+    "“containing water, medicine and a torch”"
+   ],
+   [
+    "Disease can spread in crowded ____.",
+    "camps",
+    "“disease can break out in crowded camps”"
+   ],
+   [
+    "Protected ____ can make the next disaster less harmful.",
+    "forests",
+    "“protected forests”"
+   ]
+  ]
+ }
+]

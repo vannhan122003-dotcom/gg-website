@@ -1,0 +1,82 @@
+{
+ "wildlife": [
+  "Công viên là nơi sinh sống của nhiều động vật hoang dã.",
+  "Ô nhiễm đe dọa động vật hoang dã."
+ ],
+ "species": [
+  "Loài này chỉ sống ở đây.",
+  "Nhiều loài ếch đang gặp nguy hiểm."
+ ],
+ "habitat": [
+  "Vùng đất ngập nước là môi trường sống quan trọng.",
+  "Cháy rừng phá hủy nơi ở của chim."
+ ],
+ "conservation": [
+  "Tổ chức từ thiện hoạt động trong lĩnh vực bảo tồn.",
+  "Công tác bảo tồn cần sự ủng hộ của địa phương."
+ ],
+ "extinction": [
+  "Tê giác đang đối mặt với nguy cơ tuyệt chủng.",
+  "Săn bắn đã khiến loài chim này tuyệt chủng."
+ ],
+ "predator": [
+  "Đại bàng là loài săn mồi giỏi.",
+  "Động vật ăn thịt giúp kìm số lượng hươu."
+ ],
+ "poaching": [
+  "Săn trộm đã làm giảm số lượng voi.",
+  "Kiểm lâm cố gắng ngăn chặn săn trộm."
+ ],
+ "endangered": [
+  "Rùa là loài động vật đang có nguy cơ tuyệt chủng.",
+  "Pháp luật bảo vệ các loài thực vật bị đe dọa."
+ ],
+ "ecosystem": [
+  "Rạn san hô là một hệ sinh thái phong phú.",
+  "Mất đi một loài có thể làm đảo lộn hệ sinh thái."
+ ],
+ "captivity": [
+  "Chú gấu trúc được sinh ra trong môi trường nuôi nhốt.",
+  "Một số loài vật bị khổ sở khi bị nuôi nhốt."
+ ],
+ "breed": [
+  "Trung tâm giúp các loài chim quý sinh sản.",
+  "Rùa trở lại bãi biển để sinh sản."
+ ],
+ "reserve": [
+  "Khu bảo tồn cấm người săn bắn.",
+  "Chính phủ đã lập một khu bảo tồn mới."
+ ],
+ "survival": [
+  "Nước sạch là điều thiết yếu cho sự sống còn.",
+  "Sự tồn tại của khu rừng đang bị đe dọa."
+ ],
+ "cruelty": [
+  "Pháp luật nghiêm cấm ngược đãi động vật.",
+  "Bộ phim phơi bày sự tàn nhẫn ở các trang trại."
+ ],
+ "livestock": [
+  "Người nông dân nuôi gia súc.",
+  "Dịch bệnh có thể lây lan trong đàn gia súc."
+ ],
+ "endangered species": [
+  "Sao la là loài đang có nguy cơ tuyệt chủng.",
+  "Buôn bán loài có nguy cơ tuyệt chủng là phạm pháp."
+ ],
+ "die out": [
+  "Nhiều loại côn trùng có thể biến mất hoàn toàn.",
+  "Những giống vật nuôi cổ có thể mất đi."
+ ],
+ "food chain": [
+  "Cá nhỏ nằm ở bậc thấp trong chuỗi thức ăn.",
+  "Chất độc có thể truyền lên theo chuỗi thức ăn."
+ ],
+ "animal testing": [
+  "Thử nghiệm trên động vật gây nhiều tranh cãi.",
+  "Một số công ty đã chấm dứt thử nghiệm trên động vật."
+ ],
+ "wipe out": [
+  "Dịch bệnh có thể xóa sổ cả đàn.",
+  "Lũ lụt có thể cuốn trôi sạch các tổ."
+ ]
+}

@@ -1,0 +1,40 @@
+[
+ {
+  "type": "tf",
+  "use": 5
+ },
+ {
+  "type": "endings",
+  "items": [
+   [
+    "The burning of fossil fuels",
+    "releases a gas that traps heat.",
+    "“releases carbon dioxide, which traps heat”"
+   ],
+   [
+    "The melting of glaciers",
+    "adds water to the oceans.",
+    "“adds water to the oceans”"
+   ],
+   [
+    "Unreliable seasons",
+    "make planting harder to plan.",
+    "“Farmers find it harder to decide when to plant”"
+   ],
+   [
+    "Traffic fumes and plastic",
+    "make the damage to nature worse.",
+    "“makes the situation worse”"
+   ],
+   [
+    "Many small household choices",
+    "can together make a real difference.",
+    "“millions of small decisions together can make a real difference”"
+   ]
+  ],
+  "extra": [
+   "has no effect on harvests",
+   "can be solved by one person alone"
+  ]
+ }
+]

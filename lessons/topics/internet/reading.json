@@ -1,0 +1,35 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "short",
+  "items": [
+   [
+    "What may a clever video become overnight? ____.",
+    "viral",
+    "“may become viral overnight”"
+   ],
+   [
+    "What may an addiction to the internet harm? ____.",
+    "sleep",
+    "“harms sleep”"
+   ],
+   [
+    "What should young users do to a claim before sharing it? ____ it.",
+    "verify",
+    "“verify a claim before sharing it”"
+   ],
+   [
+    "What should families set? Sensible ____.",
+    "limits",
+    "“set sensible limits”"
+   ],
+   [
+    "What can the internet not replace? Real ____.",
+    "life",
+    "“cannot replace real life”"
+   ]
+  ]
+ }
+]

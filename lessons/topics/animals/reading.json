@@ -1,0 +1,35 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "Animals lose their homes when forests become farmland or ____.",
+    "roads",
+    "“farmland or roads”"
+   ],
+   [
+    "Some animals are hunted illegally for tusks, skins or ____.",
+    "meat",
+    "“tusks, skins or meat”"
+   ],
+   [
+    "Every ecosystem depends on a food ____.",
+    "chain",
+    "“depends on a food chain”"
+   ],
+   [
+    "In a reserve, animals are guarded by ____.",
+    "rangers",
+    "“rangers guard animals”"
+   ],
+   [
+    "Education and stronger ____ can help to save creatures.",
+    "laws",
+    "“Stronger laws”"
+   ]
+  ]
+ }
+]

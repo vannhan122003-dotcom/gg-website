@@ -1,0 +1,39 @@
+[
+ {
+  "type": "endings",
+  "items": [
+   [
+    "Migration from rural areas",
+    "makes cities larger.",
+    "“drives the expansion of cities”"
+   ],
+   [
+    "A shortage of housing",
+    "pushes up the cost of living.",
+    "“rents rise and so does the cost of living”"
+   ],
+   [
+    "Life in a slum",
+    "often lacks clean water and proper sanitation.",
+    "“a slum without clean water or proper sanitation”"
+   ],
+   [
+    "Careful urban planning",
+    "can prevent much of the damage.",
+    "“can prevent much of the harm”"
+   ],
+   [
+    "Creating jobs in smaller towns",
+    "would mean fewer people have to move.",
+    "“fewer people will have to move”"
+   ]
+  ],
+  "extra": [
+   "has no effect on rents",
+   "is found only in villages"
+  ]
+ },
+ {
+  "type": "summary"
+ }
+]

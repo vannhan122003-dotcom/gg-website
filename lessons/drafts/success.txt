@@ -1,0 +1,77 @@
+35|success|Success and Personal Development|Thành công và Phát triển bản thân|Reaching the Goal|Chạm tới mục tiêu|A hiker walking across high ground above a wide valley
+[W]
+success|n|the achieving of what one hoped for|sự thành công|Hard work led to success.|The festival was a great success.|Getting the result that was wanted is ____.
+achievement|n|something done successfully with effort|thành tích, thành tựu|Passing the exam is a real achievement.|The prize honours a lifetime achievement.|A difficult thing completed successfully is an ____.
+talent|n|a natural ability|tài năng|The boy has a talent for music.|Talent needs practice.|A natural gift for doing something well is a ____.
+ambition|n|a strong wish to achieve something|hoài bão, tham vọng|The coach praised the ambition of the team.|The student’s ambition is to be a surgeon.|A strong desire to reach a high aim is ____.
+motivation|n|the reason or wish to do something|động lực|A clear reward increases motivation.|Some learners lack motivation.|The inner drive that makes a person act is ____.
+self-discipline|n|the ability to make oneself do what is needed|tính tự giác|Daily exercise requires self-discipline.|Working from home demands self-discipline.|Forcing oneself to keep working without being told shows ____.
+strategy|n|a plan for reaching an aim|chiến lược|The company has a new strategy.|A good study strategy saves time.|A careful plan for achieving a goal is a ____.
+setback|n|a problem that delays progress|trở ngại, bước lùi|The injury was a serious setback.|The project suffered a setback.|Something that stops or reverses progress for a time is a ____.
+failure|n|lack of success|sự thất bại|Failure can be a good teacher.|The plan ended in failure.|Not managing to do what was intended is ____.
+perseverance|n|continuing to try despite difficulty|sự kiên trì|Perseverance brought the reward.|Learning a language takes perseverance.|Refusing to give up when things are hard shows ____.
+overcome|v|to deal successfully with a difficulty|vượt qua|Many people overcome shyness.|The team managed to overcome every obstacle.|To succeed in spite of a problem is to ____ it.
+feedback|n|comments that help someone do better|nhận xét, phản hồi|The tutor gives written feedback.|Honest feedback is valuable.|Comments on how well a task was done are ____.
+improve|v|to become or make better|cải thiện|Practice will improve pronunciation.|The school aims to improve results.|To make something better is to ____ it.
+pursue|v|to follow or try to achieve something|theo đuổi|Many graduates pursue further study.|It takes courage to pursue a dream.|To work hard to reach a dream is to ____ it.
+potential|n|abilities that may be developed in the future|tiềm năng|Every child has potential.|The coach saw great potential.|What a person could become with effort is their ____.
+[C]
+set a goal|to decide what one wants to achieve|đặt mục tiêu|It helps to set a goal each week.|Good students set a goal before studying.|To decide clearly what to aim for is to ____.
+time management|the skill of using time well|quản lý thời gian|Time management reduces stress.|The course teaches time management.|Planning the day so that tasks are finished is good ____.
+comfort zone|the situations in which a person feels safe|vùng an toàn|Travel pushes people out of the comfort zone.|It is hard to leave the comfort zone.|Familiar activities that cause no worry are a person’s ____.
+lifelong learning|continuing to learn throughout life|học tập suốt đời|Lifelong learning keeps the mind active.|The library supports lifelong learning.|Studying new things at every age is ____.
+personal growth|development of character and abilities|sự trưởng thành của bản thân|Volunteering leads to personal growth.|The report describes the pupils’ personal growth.|Becoming a wiser and more capable person is ____.
+[X]
+fame|danh tiếng
+enthusiasm|sự hăng hái
+progress|sự tiến bộ
+colleagues|đồng nghiệp
+comparison|sự so sánh
+status|địa vị
+[P]
+*Success* is often measured by money or ~fame~, but it can mean different things to different people.|*Thành công* thường được đo bằng tiền bạc hay ~danh tiếng~, nhưng với mỗi người nó có thể mang ý nghĩa khác nhau.
+For some, a great *achievement* is winning a prize; for others, it is supporting a family or learning a new skill.|Với người này, *thành tích* lớn là đoạt giải; với người khác, đó là chu cấp cho gia đình hay học được một kỹ năng mới.
+Whatever the aim, *talent* alone is rarely enough.|Dù mục tiêu là gì, chỉ *tài năng* thôi hiếm khi đủ.
+The first step is to set a goal that is clear and realistic.|Bước đầu tiên là đặt mục tiêu rõ ràng và thực tế.
+*Ambition* provides direction, while *motivation* supplies the energy to begin.|*Hoài bão* cho phương hướng, còn *động lực* cho năng lượng để bắt đầu.
+Because ~enthusiasm~ can fade, *self-discipline* is just as important.|Vì ~sự hăng hái~ có thể phai dần, *tính tự giác* cũng quan trọng không kém.
+Good time management and a simple *strategy* help people to make steady ~progress~.|Quản lý thời gian tốt và một *chiến lược* đơn giản giúp người ta ~tiến bộ~ đều đặn.
+Obstacles are normal.|Trở ngại là chuyện bình thường.
+A *setback* or even complete *failure* can feel discouraging, yet it also offers useful lessons.|Một *bước lùi* hay thậm chí *thất bại* hoàn toàn có thể làm nản lòng, nhưng cũng cho những bài học bổ ích.
+With *perseverance*, many difficulties can be *overcome*.|Với *sự kiên trì*, nhiều khó khăn có thể được *vượt qua*.
+Honest *feedback* from teachers or ~colleagues~ shows what should change and how to *improve*.|*Nhận xét* thẳng thắn từ thầy cô hay ~đồng nghiệp~ cho thấy cần thay đổi gì và *cải thiện* ra sao.
+Personal growth usually happens outside the comfort zone, where new tasks test a person’s abilities.|Sự trưởng thành thường diễn ra ngoài vùng an toàn, nơi những nhiệm vụ mới thử thách năng lực của con người.
+Those who *pursue* lifelong learning are more likely to reach their *potential*.|Người *theo đuổi* việc học tập suốt đời có nhiều khả năng phát huy hết *tiềm năng*.
+Nevertheless, rest and health should not be sacrificed.|Tuy vậy, không nên hy sinh sự nghỉ ngơi và sức khoẻ.
+A career that brings high ~status~ but constant stress may not feel like success at all.|Một sự nghiệp đem lại ~địa vị~ cao nhưng căng thẳng triền miên có thể chẳng hề cho cảm giác thành công.
+Each person needs to decide what matters most and to judge progress by that standard rather than by ~comparison~ with others.|Mỗi người cần xác định điều gì quan trọng nhất và đánh giá tiến bộ theo chuẩn đó, thay vì ~so sánh~ với người khác.
+[TF]
+People do not all understand success in the same way.|TRUE|“it can mean different things to different people”
+Natural ability is usually all that is needed.|FALSE|Bài nói chỉ tài năng thì hiếm khi đủ.
+Successful people get up earlier than others.|NOT GIVEN|Bài không nói về giờ dậy.
+Failing can teach something valuable.|TRUE|“it also offers useful lessons”
+Most employees ask colleagues for advice every week.|NOT GIVEN|Bài không nói tần suất.
+[MC]
+achievement|ambition;talent;setback
+ambition|failure;feedback;talent
+self-discipline|talent;success;feedback
+setback|achievement;strategy;potential
+perseverance|motivation;failure;enthusiasm
+feedback|strategy;motivation;penalty
+pursue|overcome;discard;violate
+time management|screen time;waste management;personal growth
+comfort zone|role model;life expectancy;historic site
+lifelong learning|outdoor play;community service;time management
+[F]
+The road to {success} begins when a person decides to {set a goal}. Strong {ambition} helps, but {perseverance} matters more after a {setback}. Careful {time management} and regular {feedback} allow steady development. Leaving the {comfort zone} leads to {personal growth}, and {lifelong learning} keeps skills fresh.
+[WR]
+success / depend|Success depends on effort as well as ability.
+achievement / proud|Parents are proud of every achievement.
+motivation / study|Without motivation, it is hard to study.
+failure / learn|People can learn a great deal from failure.
+overcome / difficulty|Patience helps to overcome difficulty.
+improve / skill|Regular practice will improve speaking skills.
+potential / develop|Education helps young people develop their potential.
+set a goal / realistic|It is wise to set a goal that is realistic.
+time management / important|Time management is important for busy workers.
+comfort zone / leave|Learners should leave their comfort zone.

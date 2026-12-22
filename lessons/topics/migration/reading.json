@@ -1,0 +1,35 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "A refugee leaves a country to escape ____.",
+    "danger",
+    "“to escape danger”"
+   ],
+   [
+    "Becoming a citizen may take many ____.",
+    "years",
+    "“may take many years”"
+   ],
+   [
+    "Some workers send money home to support their ____.",
+    "relatives",
+    "“to support relatives”"
+   ],
+   [
+    "Newcomers need to learn the local language and ____.",
+    "laws",
+    "“the local language and laws”"
+   ],
+   [
+    "Employers need to be tolerant and ____.",
+    "fair",
+    "“tolerant and fair”"
+   ]
+  ]
+ }
+]

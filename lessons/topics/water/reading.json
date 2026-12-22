@@ -1,0 +1,35 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "As cities and farms grow, the ____ for water increases.",
+    "demand",
+    "“the demand for water is rising”"
+   ],
+   [
+    "Droughts in many areas last longer because of climate ____.",
+    "change",
+    "“climate change makes each drought longer”"
+   ],
+   [
+    "Rivers are polluted by untreated sewage and farm ____.",
+    "chemicals",
+    "“sewage and farm chemicals contaminate rivers”"
+   ],
+   [
+    "Much water is lost through old ____ that leak.",
+    "pipes",
+    "“Old pipes often have a leak”"
+   ],
+   [
+    "Communities can save water by changing daily ____.",
+    "habits",
+    "“changing daily habits”"
+   ]
+  ]
+ }
+]

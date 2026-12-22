@@ -1,0 +1,76 @@
+15|science|Science and Research|Khoa học và Nghiên cứu|How Knowledge Grows|Tri thức lớn lên ra sao|A scientist using a microscope
+[W]
+research|n|careful study to discover new facts|nghiên cứu|Medical research saves lives.|The team’s research took five years.|Scientists carry out ____ to answer difficult questions.
+experiment|n|a test done to find out whether something is true|thí nghiệm|The experiment was repeated three times.|Children enjoy a simple experiment with water.|To test the idea, the students designed an ____.
+hypothesis|n|an idea that can be tested|giả thuyết|The results support the hypothesis.|A good hypothesis is clear and testable.|A suggested explanation that still needs testing is a ____.
+theory|n|a set of ideas that explains something and is supported by facts|lý thuyết|Darwin’s theory explains how species change.|The theory has been tested many times.|A well-supported explanation of why something happens is a ____.
+laboratory|n|a room used for scientific work|phòng thí nghiệm|The samples were sent to a laboratory.|Safety rules apply in every laboratory.|Chemicals should be handled carefully in the ____.
+data|n|facts and figures collected for study|dữ liệu|The data was collected over a year.|Reliable data is essential.|The numbers recorded during a study are called ____.
+evidence|n|facts that show whether something is true|bằng chứng|There is strong evidence that exercise helps memory.|A claim without evidence should be questioned.|Scientists change their minds when new ____ appears.
+discovery|n|finding something for the first time|sự khám phá, phát hiện|The discovery of penicillin changed medicine.|A new discovery may take years to use.|Finding a new species of frog is an exciting ____.
+breakthrough|n|an important discovery or success after much effort|bước đột phá|Doctors report a breakthrough in cancer care.|The vaccine was a major breakthrough.|After ten years of failure, the team finally made a ____.
+analyse|v|to study something in detail|phân tích|Computers help to analyse results.|The students analyse water from the river.|Experts will ____ the soil to find out what it contains.
+observation|n|watching something carefully to learn about it|sự quan sát|Observation is the first step in science.|The nurse kept the patient under observation.|Watching birds every morning is a form of ____.
+funding|n|money provided for a particular purpose|kinh phí|The project lost its funding.|Universities compete for funding.|Without ____, the laboratory could not buy new equipment.
+ethical|adj|connected with what is right and wrong|thuộc về đạo đức|Gene editing raises ethical questions.|Doctors must behave in an ethical way.|A study that may harm people is not ____.
+accurate|adj|correct in every detail|chính xác|The instrument gives accurate readings.|Reports must be accurate.|A clock that shows exactly the right time is ____.
+innovation|n|a new idea, method or product|sự đổi mới|Innovation drives economic growth.|The prize rewards innovation in farming.|The new filter is an ____ that provides clean water cheaply.
+[C]
+carry out|to do a piece of work such as a study|tiến hành|Scientists carry out tests on new drugs.|The school will carry out a survey.|The team plans to ____ a study of river pollution.
+scientific method|the careful process of testing ideas with evidence|phương pháp khoa học|The scientific method relies on testing.|Pupils learn the scientific method early.|Asking a question, testing it and checking results are stages of the ____.
+peer review|the checking of work by other experts|bình duyệt|The paper passed peer review.|Peer review can take several months.|Before publication, other specialists examine the article in ____.
+medical research|study aimed at understanding and treating illness|nghiên cứu y học|Charities support medical research.|Medical research has lengthened lives.|The search for a new cure is part of ____.
+draw a conclusion|to decide what something means after considering facts|rút ra kết luận|It is too early to draw a conclusion.|Students learn to draw a conclusion from results.|After studying the figures, readers can ____.
+[X]
+researchers|nhà nghiên cứu
+repeat|lặp lại
+samples|mẫu vật
+curiosity|sự tò mò
+journals|tạp chí khoa học
+volunteers|người tình nguyện
+[P]
+Much of what people know about the world has come from patient *research*.|Phần lớn những gì con người biết về thế giới đến từ *nghiên cứu* kiên trì.
+The process often begins with ~curiosity~ and careful *observation*.|Quá trình này thường bắt đầu bằng sự ~tò mò~ và *quan sát* cẩn thận.
+~Researchers~ then form a *hypothesis* and carry out an *experiment* to test it, either in a *laboratory* or in the natural world.|Sau đó ~nhà nghiên cứu~ đặt *giả thuyết* và tiến hành *thí nghiệm* để kiểm chứng, trong *phòng thí nghiệm* hoặc ngoài tự nhiên.
+They collect *data*, *analyse* it and draw a conclusion.|Họ thu thập *dữ liệu*, *phân tích* rồi rút ra kết luận.
+This is known as the scientific method.|Đó là phương pháp khoa học.
+A single result, however, is rarely enough.|Tuy nhiên, một kết quả đơn lẻ hiếm khi là đủ.
+Other scientists must ~repeat~ the work, and articles in serious ~journals~ pass through peer review.|Các nhà khoa học khác phải ~lặp lại~ công việc, và bài trên ~tạp chí~ nghiêm túc phải qua bình duyệt.
+Only when the *evidence* is strong does an idea become part of an accepted *theory*.|Chỉ khi *bằng chứng* vững chắc, một ý tưởng mới trở thành một phần của *lý thuyết* được công nhận.
+Science has achieved one *breakthrough* after another.|Khoa học đã đạt được hết *bước đột phá* này đến bước đột phá khác.
+The *discovery* of antibiotics, for instance, transformed medical research, and each new *innovation* can improve farming, transport or communication.|Chẳng hạn, việc *phát hiện* thuốc kháng sinh đã làm thay đổi nghiên cứu y học, và mỗi *đổi mới* có thể cải thiện nông nghiệp, giao thông hay liên lạc.
+Yet progress depends on steady *funding*, and it can raise difficult *ethical* questions, particularly when tests involve human ~volunteers~ or animals.|Nhưng tiến bộ phụ thuộc vào *kinh phí* ổn định, và có thể đặt ra những câu hỏi *đạo đức* khó, nhất là khi thử nghiệm trên ~tình nguyện viên~ hoặc động vật.
+Members of the public also have a responsibility to check whether a surprising claim is *accurate* before they share it.|Công chúng cũng có trách nhiệm kiểm tra xem một thông tin gây bất ngờ có *chính xác* không trước khi chia sẻ.
+Good science also requires honesty, because researchers must report results that disappoint them as well as those that please them.|Khoa học tốt cũng đòi hỏi sự trung thực, vì nhà nghiên cứu phải công bố cả kết quả khiến họ thất vọng lẫn kết quả làm họ hài lòng.
+Schools can encourage this habit by allowing students to ask questions, make mistakes and try again.|Trường học có thể khuyến khích thói quen này bằng cách cho học sinh đặt câu hỏi, mắc lỗi và thử lại.
+In this way, knowledge grows slowly but reliably.|Bằng cách đó, tri thức lớn lên chậm mà chắc.
+[TF]
+Scientific study often starts with watching things carefully.|TRUE|“begins with curiosity and careful observation”
+One successful experiment is usually enough to prove an idea.|FALSE|Bài nói một kết quả đơn lẻ hiếm khi đủ.
+Peer review is paid for by governments.|NOT GIVEN|Bài không nói ai trả tiền cho bình duyệt.
+The discovery of antibiotics changed medical research.|TRUE|“transformed medical research”
+Most volunteers in scientific tests are students.|NOT GIVEN|Bài không nói tình nguyện viên là ai.
+[MC]
+hypothesis|laboratory;funding;journey
+experiment|theory;funding;discovery
+laboratory|journal;theory;hypothesis
+breakthrough|hypothesis;laboratory;funding
+analyse|endorse;subsidise;reoffend
+observation|funding;innovation;theory
+accurate|misleading;ethical;seasonal
+peer review|scientific method;medical research;free trade
+carry out|bring up;drop out;cut down
+draw a conclusion|make a living;sit an exam;take precautions
+[F]
+Students can follow the {scientific method} in a school {laboratory}. First they suggest a {hypothesis}, then they {carry out} a simple {experiment}. During the test they record the results by close {observation}. Later they {analyse} the figures and {draw a conclusion}. If the results are not {accurate}, the work must be done again. Real {medical research} follows the same steps, although it needs far more money.
+[WR]
+research / improve|Research can improve the quality of life.
+experiment / prove|The experiment proves that plants need light.
+evidence / support|There is little evidence to support the claim.
+discovery / change|A single discovery can change history.
+funding / need|Scientists need funding to continue their work.
+ethical / question|Cloning raises serious ethical questions.
+innovation / farming|Innovation has made farming more productive.
+carry out / study|Universities carry out many studies every year.
+medical research / cure|Medical research may find a cure for the disease.
+draw a conclusion / data|It is possible to draw a conclusion from the data.

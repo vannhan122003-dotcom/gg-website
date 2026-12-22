@@ -1,0 +1,82 @@
+{
+ "population": [
+  "Dân số thành phố đang tăng.",
+  "Đất nước có dân số trẻ."
+ ],
+ "life expectancy": [
+  "Tuổi thọ trung bình đã tăng.",
+  "Nước sạch làm tăng tuổi thọ."
+ ],
+ "birth rate": [
+  "Tỷ lệ sinh đã giảm.",
+  "Tỷ lệ sinh thấp khiến các nhà hoạch định lo ngại."
+ ],
+ "retirement": [
+  "Giáo viên ấy bắt đầu học vẽ sau khi nghỉ hưu.",
+  "Nhiều người tiết kiệm cho lúc về hưu."
+ ],
+ "pension": [
+  "Lương hưu được trả hằng tháng.",
+  "Lương hưu ít ỏi thì khó đủ sống."
+ ],
+ "elderly": [
+  "Viện dưỡng lão chăm sóc các cụ cao tuổi.",
+  "Tài xế cao tuổi cần kiểm tra mắt định kỳ."
+ ],
+ "workforce": [
+  "Lực lượng lao động được đào tạo tốt.",
+  "Phụ nữ chiếm một nửa lực lượng lao động."
+ ],
+ "dependant": [
+  "Mỗi người phụ thuộc làm tăng chi tiêu của gia đình.",
+  "Tờ khai yêu cầu kê khai mọi người phụ thuộc."
+ ],
+ "longevity": [
+  "Chế độ ăn lành mạnh có thể giúp sống thọ.",
+  "Ngôi làng nổi tiếng vì người dân sống thọ."
+ ],
+ "migration": [
+  "Di cư ra thành phố là chuyện phổ biến.",
+  "Người nhập cư có thể lấp vào chỗ thiếu lao động."
+ ],
+ "decline": [
+  "Doanh số có thể sụt giảm vào năm tới.",
+  "Trí nhớ có thể suy giảm theo tuổi tác."
+ ],
+ "burden": [
+  "Nợ nần là một gánh nặng lớn.",
+  "Chi phí chăm sóc có thể là một gánh nặng."
+ ],
+ "fertility": [
+  "Mức sinh đã giảm ở nhiều nước.",
+  "Các bác sĩ nghiên cứu khả năng sinh sản của con người."
+ ],
+ "isolation": [
+  "Sự cô lập có thể gây hại cho sức khỏe tinh thần.",
+  "Các câu lạc bộ giúp giảm sự cô lập."
+ ],
+ "caregiver": [
+  "Người chăm sóc đến thăm hai lần mỗi ngày.",
+  "Làm người chăm sóc là công việc vất vả."
+ ],
+ "ageing population": [
+  "Nhật Bản có dân số già.",
+  "Dân số già hóa làm thay đổi cách chi tiêu."
+ ],
+ "working age": [
+  "Hầu hết người trong độ tuổi lao động đều có việc làm.",
+  "Số người trong độ tuổi lao động đang giảm."
+ ],
+ "care home": [
+  "Viện dưỡng lão có một khu vườn.",
+  "Phí ở viện dưỡng lão có thể rất cao."
+ ],
+ "health care system": [
+  "Hệ thống y tế đang chịu áp lực.",
+  "Hệ thống y tế vững mạnh cứu sống nhiều người."
+ ],
+ "family planning": [
+  "Kế hoạch hóa gia đình được hướng dẫn tại các phòng khám.",
+  "Kế hoạch hóa gia đình ảnh hưởng đến tỷ lệ sinh."
+ ]
+}

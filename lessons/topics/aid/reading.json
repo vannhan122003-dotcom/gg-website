@@ -1,0 +1,35 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "Countries may sign a treaty to protect ____.",
+    "peace",
+    "“to protect peace”"
+   ],
+   [
+    "A donor may pay for schools, clean water or ____.",
+    "roads",
+    "“schools, clean water or roads”"
+   ],
+   [
+    "Money can be wasted through poor planning or ____.",
+    "corruption",
+    "“poor planning or corruption”"
+   ],
+   [
+    "The best programmes listen to local ____.",
+    "people",
+    "“listen to local people”"
+   ],
+   [
+    "Rich and poor countries should work together as ____.",
+    "partners",
+    "“join forces as partners”"
+   ]
+  ]
+ }
+]

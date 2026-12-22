@@ -1,0 +1,91 @@
+[
+ {
+  "type": "mcq",
+  "items": [
+   [
+    "Government revenue comes mainly from",
+    "taxation",
+    [
+     "borrowing from other countries",
+     "selling public buildings",
+     "charging pupils"
+    ],
+    "“comes mainly from taxation”"
+   ],
+   [
+    "The annual budget shows how ministers",
+    "plan to divide the money",
+    [
+     "are elected",
+     "collect evidence",
+     "train officials"
+    ],
+    "“plan to allocate these funds”"
+   ],
+   [
+    "When income is too low, governments",
+    "borrow money",
+    [
+     "close all services",
+     "stop collecting tax",
+     "end defence spending"
+    ],
+    "“governments borrow”"
+   ],
+   [
+    "Supporters of spending on schools and clinics say that it",
+    "helps society for many years",
+    [
+     "costs nothing",
+     "only helps private firms",
+     "reduces tax at once"
+    ],
+    "“offers a long-term benefit to the whole society”"
+   ]
+  ]
+ },
+ {
+  "type": "endings",
+  "items": [
+   [
+    "Sudden disasters",
+    "can push spending up.",
+    "“disasters can suddenly increase expenditure”"
+   ],
+   [
+    "Helping one age group",
+    "may leave less money for another.",
+    "“may leave less for young families”"
+   ],
+   [
+    "Openness about spending",
+    "makes corruption easier to discover.",
+    "“corruption and wasteful projects are easier to expose”"
+   ]
+  ],
+  "extra": [
+   "should never be published",
+   "is paid only by the private sector"
+  ]
+ },
+ {
+  "type": "short",
+  "items": [
+   [
+    "Which tax do workers pay? ____ tax.",
+    "income",
+    "“income tax paid by workers”"
+   ],
+   [
+    "What grows when governments borrow?",
+    "debt",
+    "“the national debt grows”"
+   ],
+   [
+    "What is essential whatever choice is made?",
+    "transparency",
+    "“transparency is essential”"
+   ]
+  ]
+ }
+]

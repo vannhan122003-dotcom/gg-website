@@ -1,0 +1,70 @@
+27|space|Space Exploration|Khám phá vũ trụ|Beyond the Sky|Bên kia bầu trời|A space shuttle lifting off in clouds of smoke
+[W]
+exploration|n|travelling through a place to find out about it|sự thám hiểm, khám phá|Space exploration costs a great deal.|The exploration of the ocean continues.|A journey made to learn about unknown places is ____.
+astronaut|n|a person who travels into space|phi hành gia|The astronaut spent six months in orbit.|An astronaut must be very fit.|A person trained to fly in a spacecraft is an ____.
+spacecraft|n|a vehicle that travels in space|tàu vũ trụ|The spacecraft reached Mars.|Each spacecraft carries cameras.|A vehicle designed to fly beyond the air around Earth is a ____.
+satellite|n|an object sent into space to circle the Earth|vệ tinh|The satellite sends television signals.|A weather satellite tracks storms.|A machine that circles the Earth and sends back data is a ____.
+orbit|n|the curved path of one object around another|quỹ đạo|The station is in orbit.|The Moon follows an orbit around the Earth.|The path a planet takes around the Sun is its ____.
+planet|n|a large round object that moves around a star|hành tinh|Mars is the fourth planet from the Sun.|Scientists search for a planet like Earth.|Jupiter is the largest ____ that moves around the Sun.
+universe|n|everything that exists, including all stars and space|vũ trụ|The universe is very old.|Nobody knows the size of the universe.|All space, stars and planets together form the ____.
+telescope|n|an instrument that makes distant things look larger|kính thiên văn|The telescope shows Saturn’s rings.|A large telescope stands on the mountain.|To see faraway stars more clearly, astronomers use a ____.
+launch|v|to send something into the air or into space|phóng|The country will launch a new rocket.|Engineers launch the probe next year.|To send a rocket up from the ground is to ____ it.
+explore|v|to travel around a place to learn about it|thám hiểm, khám phá|Robots can explore distant worlds.|Children love to explore nature.|Scientists send machines to ____ places too dangerous for people.
+colonise|v|to settle in and control a new place|định cư, chiếm làm thuộc địa|Some dream to colonise Mars.|Plants quickly colonise bare ground.|To send people to live permanently on another world is to ____ it.
+gravity|n|the force that pulls things towards each other|trọng lực|Gravity keeps the Moon near the Earth.|Weak gravity affects the bones.|The force that makes a dropped ball fall is ____.
+rocket|n|a vehicle pushed into space by burning fuel|tên lửa|The rocket carried three people.|Fuel makes up most of a rocket.|A powerful vehicle used to lift objects into space is a ____.
+resource|n|something useful that a country or person has|tài nguyên|Water is a vital resource.|The Moon may hold a useful resource.|Anything valuable that can be used, such as water or metal, is a ____.
+astronomy|n|the scientific study of stars, planets and space|thiên văn học|The student loves astronomy.|Astronomy is an ancient science.|The science that studies stars and planets is ____.
+[C]
+outer space|the area beyond the air around the Earth|không gian ngoài Trái Đất|Signals travel through outer space.|No sound can be heard in outer space.|The region far above the air of the Earth is ____.
+space station|a large craft where people live in orbit|trạm vũ trụ|The crew lives on a space station.|Experiments are done on the space station.|A home in orbit where scientists work is a ____.
+natural disaster|a sudden event in nature that causes damage|thiên tai|A flood is a natural disaster.|Early warnings reduce harm from a natural disaster.|An earthquake is a ____.
+private company|a business not owned by the state|công ty tư nhân|A private company built the rocket.|The work was given to a private company.|A firm owned by individuals is a ____.
+solar system|the Sun and everything that moves around it|hệ Mặt Trời|The solar system has eight planets.|Probes study the solar system.|The Sun and its planets make up the ____.
+[X]
+critics|người phản đối
+forecasts|dự báo
+navigation|định vị
+billions|hàng tỷ
+inventions|phát minh
+humanity|nhân loại
+[P]
+People have always looked at the night sky with wonder, and *astronomy* is one of the oldest sciences.|Con người luôn ngước nhìn trời đêm đầy kinh ngạc, và *thiên văn học* là một trong những ngành khoa học lâu đời nhất.
+Today a powerful *telescope* can study the distant *universe*, while a *spacecraft* can visit a *planet* in the solar system.|Ngày nay một *kính thiên văn* mạnh có thể quan sát *vũ trụ* xa xôi, còn một *tàu vũ trụ* có thể đến một *hành tinh* trong hệ Mặt Trời.
+Human *exploration* began when engineers learned to *launch* a *rocket* strong enough to overcome *gravity*.|Công cuộc *khám phá* của con người bắt đầu khi các kỹ sư biết cách *phóng* một *tên lửa* đủ mạnh để thắng *trọng lực*.
+Since then, many an *astronaut* has lived on a space station in *orbit* around the Earth.|Từ đó, nhiều *phi hành gia* đã sống trên trạm vũ trụ trong *quỹ đạo* quanh Trái Đất.
+The benefits are felt in daily life.|Lợi ích được cảm nhận trong đời sống hằng ngày.
+A *satellite* supports telephone links, ~navigation~ and weather ~forecasts~ that give warning of a natural disaster.|Một *vệ tinh* hỗ trợ liên lạc điện thoại, ~định vị~ và ~dự báo~ thời tiết giúp cảnh báo thiên tai.
+Research in outer space has also led to useful ~inventions~.|Nghiên cứu ngoài không gian cũng dẫn đến nhiều ~phát minh~ hữu ích.
+However, ~critics~ argue that the ~billions~ spent would do more good if used for hospitals and schools.|Tuy nhiên, ~người phản đối~ cho rằng khoản tiền ~hàng tỷ~ chi ra sẽ có ích hơn nếu dành cho bệnh viện và trường học.
+Supporters reply that ~humanity~ must continue to *explore*, and may one day find a new *resource* or even *colonise* Mars.|Người ủng hộ đáp rằng ~nhân loại~ phải tiếp tục *thám hiểm*, và một ngày nào đó có thể tìm ra *tài nguyên* mới hay thậm chí *định cư* trên sao Hỏa.
+A private company can now share the cost.|Một công ty tư nhân nay có thể chia sẻ chi phí.
+Perhaps the wisest course is to pursue space research without forgetting the urgent problems at home.|Có lẽ con đường khôn ngoan nhất là theo đuổi nghiên cứu vũ trụ mà không quên những vấn đề cấp bách trên mặt đất.
+International teamwork is another advantage, since countries that compete on Earth are able to work side by side in orbit.|Hợp tác quốc tế là một lợi ích khác, vì những nước cạnh tranh nhau trên mặt đất vẫn có thể sát cánh làm việc trên quỹ đạo.
+Young people are also inspired to study science and engineering.|Người trẻ cũng được truyền cảm hứng học khoa học và kỹ thuật.
+[S]
+Astronomy is a very old science. Modern instruments allow people to study distant parts of space, and rockets must be powerful enough to overcome [gravity=trọng lực]. Satellites help with telephones and [weather=thời tiết] forecasts. Some people believe the money should go to [hospitals=bệnh viện] and [schools=trường học] instead. Others hope that people may one day live on [Mars=sao Hỏa].
+[MC]
+astronaut|architect;tenant;employee
+satellite|telescope;astronaut;universe
+telescope|satellite;rocket;orbit
+launch|colonise;demolish;persuade
+colonise|launch;renovate;donate
+gravity|astronomy;exploration;orbit
+astronomy|architecture;gravity;universe
+space station|solar system;private company;power station
+natural disaster|outer space;solar system;housing shortage
+solar system|outer space;space station;food chain
+[F]
+Studying {outer space} is no longer only for governments, since a {private company} can now build a rocket. Such firms {launch} a {satellite} for a fee and even carry an {astronaut} to the {space station}. Some wish to {colonise} another {planet} in the {solar system}, but {gravity}, distance and cost make this very difficult.
+[WR]
+exploration / expensive|Space exploration is extremely expensive.
+astronaut / train|An astronaut has to train for years.
+satellite / provide|A satellite provides information about the weather.
+planet / protect|People should protect the planet they live on.
+universe / understand|Scientists hope to understand the universe.
+launch / country|The country plans to launch its own satellite.
+explore / robot|A robot can explore places that are unsafe for humans.
+resource / find|Future missions may find a valuable resource.
+natural disaster / warn|Satellites help to warn people of a natural disaster.
+private company / invest|A private company may invest in space travel.

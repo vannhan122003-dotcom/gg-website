@@ -1,0 +1,75 @@
+21|business|Business and Economy|Kinh doanh và Kinh tế|What Keeps a Business Alive|Điều giúp một doanh nghiệp tồn tại|A fruit stall piled with boxes of oranges
+[W]
+enterprise|n|a business, especially a new or small one|doanh nghiệp|The family runs a small enterprise.|Each enterprise must keep clear accounts.|A new bakery started by two friends is a small ____.
+entrepreneur|n|a person who starts a business and accepts the risk|doanh nhân khởi nghiệp|The young entrepreneur sells bamboo products.|A good entrepreneur learns from failure.|Someone who sets up a new company is an ____.
+profit|n|money left after all costs are paid|lợi nhuận|The shop made a good profit.|Profit is shared among the owners.|Sales minus costs gives the ____.
+capital|n|money used to start or expand a business|vốn|The firm needs more capital.|Banks may lend capital to new companies.|To buy machines and rent space, a new firm needs ____.
+employee|n|a person who is paid to work for someone|nhân viên|Every employee receives training.|The company has fifty employees.|A person who works for a salary is an ____.
+productivity|n|the amount produced for the time or money used|năng suất|New tools raised productivity.|Tired workers have low productivity.|Making more goods in the same number of hours means higher ____.
+inflation|n|a general rise in prices|lạm phát|High inflation reduces savings.|The bank tries to control inflation.|When prices rise everywhere and money buys less, this is ____.
+recession|n|a period when economic activity falls|suy thoái kinh tế|Many shops closed during the recession.|The country entered a recession.|A long fall in business and jobs is called a ____.
+invest|v|to put money into something to make more later|đầu tư|Many families invest in land.|Firms should invest in training.|People who ____ money hope to receive more in the future.
+expand|v|to become larger|mở rộng|The company plans to expand abroad.|Cities expand every year.|A successful café may ____ by opening a second branch.
+bankrupt|adj|unable to pay debts|phá sản|The airline went bankrupt.|A bankrupt firm must close or be sold.|A business that cannot pay what it owes may be declared ____.
+consumer|n|a person who buys goods or services|người tiêu dùng|The consumer expects good quality.|Low prices attract every consumer.|A person who buys and uses a product is a ____.
+industry|n|all the businesses that make the same kind of product or service|ngành công nghiệp, ngành|The textile industry employs many people.|Tourism is a growing industry.|All the companies that build cars form the car ____.
+wage|n|money paid for work, usually by the hour or week|tiền công|The wage is paid every Friday.|A fair wage keeps staff loyal.|The money a worker earns each week is a ____.
+prosperity|n|the state of being successful and having enough money|sự thịnh vượng|Trade brought prosperity to the town.|Education is a path to prosperity.|A time of wealth and success is a time of ____.
+[C]
+small business|a company with few workers|doanh nghiệp nhỏ|A small business can react quickly.|The loan is for a small business.|A shop with only three staff is a ____.
+set up|to start a business or organisation|thành lập|It costs money to set up a factory.|Two graduates set up a company.|The brothers plan to ____ a repair shop.
+market research|the study of what buyers want|nghiên cứu thị trường|Market research guides new products.|The firm carried out market research.|Asking people what they would buy is part of ____.
+make a profit|to earn more than is spent|có lãi|The café did not make a profit at first.|Every firm must make a profit to survive.|A company that sells below cost cannot ____.
+job creation|the making of new jobs|tạo việc làm|The plan supports job creation.|Job creation is a government priority.|Opening new factories leads to ____.
+[X]
+suppliers|nhà cung cấp
+loans|khoản vay
+customers|khách hàng
+skills|kỹ năng
+rivals|đối thủ
+cautious|thận trọng
+[P]
+Behind every successful company there is usually an idea and a person willing to take a risk.|Đằng sau mỗi công ty thành công thường là một ý tưởng và một người dám chấp nhận rủi ro.
+An *entrepreneur* who plans to set up a small business first needs *capital*, which may come from savings or bank ~loans~.|Một *doanh nhân khởi nghiệp* muốn thành lập doanh nghiệp nhỏ trước hết cần *vốn*, có thể từ tiền tiết kiệm hoặc ~khoản vay~ ngân hàng.
+Careful market research shows what each *consumer* wants and how strong the ~rivals~ are.|Nghiên cứu thị trường kỹ lưỡng cho thấy mỗi *người tiêu dùng* muốn gì và ~đối thủ~ mạnh đến đâu.
+To make a profit, an *enterprise* must sell at a price that covers rent, materials and every worker’s *wage*.|Để có lãi, một *doanh nghiệp* phải bán ở mức giá đủ trả tiền thuê, nguyên liệu và mọi khoản *tiền công*.
+Part of the *profit* is often used to *invest* in better equipment or in the ~skills~ of each *employee*.|Một phần *lợi nhuận* thường được dùng để *đầu tư* vào thiết bị tốt hơn hoặc ~kỹ năng~ của mỗi *nhân viên*.
+This can raise *productivity* and allow the firm to *expand*.|Điều này có thể tăng *năng suất* và giúp công ty *mở rộng*.
+However, business conditions are not always favourable.|Tuy nhiên, điều kiện kinh doanh không phải lúc nào cũng thuận lợi.
+*Inflation* makes supplies more expensive, and during a *recession* ~customers~ spend less.|*Lạm phát* khiến vật tư đắt hơn, và trong thời kỳ *suy thoái* ~khách hàng~ chi tiêu ít đi.
+A company that borrows too much may even go *bankrupt*.|Một công ty vay quá nhiều thậm chí có thể *phá sản*.
+Governments therefore try to keep prices stable and to support each *industry* that helps with job creation.|Vì vậy chính phủ cố giữ giá ổn định và hỗ trợ mỗi *ngành* góp phần tạo việc làm.
+A healthy private sector brings *prosperity*, as workers earn money and pay taxes.|Một khu vực tư nhân lành mạnh đem lại *sự thịnh vượng*, vì người lao động kiếm tiền và đóng thuế.
+Sensible owners remain ~cautious~, treat ~suppliers~ fairly and keep some money aside for difficult times.|Người chủ khôn ngoan luôn ~thận trọng~, đối xử công bằng với ~nhà cung cấp~ và dành dụm một khoản cho lúc khó khăn.
+Planning also matters, since even a popular product can fail if costs are not watched closely.|Lập kế hoạch cũng quan trọng, vì ngay cả sản phẩm được ưa chuộng vẫn có thể thất bại nếu chi phí không được theo dõi sát sao.
+Many successful founders begin modestly, listen to complaints and improve their service before seeking to grow.|Nhiều người sáng lập thành công bắt đầu khiêm tốn, lắng nghe phàn nàn và cải thiện dịch vụ trước khi tìm cách phát triển.
+[TF]
+New businesses may be financed by borrowing from banks.|TRUE|“savings or bank loans”
+A company never spends its profit on staff training.|FALSE|Bài nói lợi nhuận có thể dùng để đầu tư vào kỹ năng nhân viên.
+Most new businesses close within a year.|NOT GIVEN|Bài không nói bao nhiêu doanh nghiệp đóng cửa.
+People usually spend less when the economy is in recession.|TRUE|“during a recession customers spend less”
+Large companies pay higher wages than small ones.|NOT GIVEN|Bài không so sánh tiền công.
+[MC]
+entrepreneur|consumer;employee;supplier
+capital|inflation;wage;industry
+productivity|prosperity;recession;inflation
+inflation|recession;profit;capital
+recession|inflation;expansion;investment
+bankrupt|sedentary;renewable;fluent
+consumer|entrepreneur;employee;patron
+set up|run out;die out;drop out
+market research|medical research;peer review;job creation
+job creation|market research;supply chain;free trade
+[F]
+To {set up} a {small business}, an {entrepreneur} needs money and a clear idea. The first step is {market research}. If buyers like the product, the firm may {make a profit} and later {expand}. New shops also help with {job creation}, because each needs at least one {employee}. A {recession} or rapid {inflation}, however, can make life hard.
+[WR]
+entrepreneur / risk|An entrepreneur must be willing to take a risk.
+profit / invest|Part of the profit can be invested in new machines.
+employee / training|Every employee should receive regular training.
+productivity / technology|Technology can greatly improve productivity.
+inflation / price|Inflation causes the price of food to rise.
+recession / unemployment|A recession often leads to unemployment.
+expand / company|The company hopes to expand into new markets.
+consumer / quality|Consumers care about quality as well as price.
+small business / support|The government should support small businesses.
+job creation / local|New factories encourage job creation in local areas.

@@ -1,0 +1,82 @@
+{
+ "cinema": [
+  "Rạp chiếu phim mới có sáu phòng chiếu.",
+  "Vé xem phim rẻ hơn vào thứ Ba."
+ ],
+ "director": [
+  "Đạo diễn đã dành một năm cho bộ phim.",
+  "Đạo diễn giỏi biết khai thác tốt nhất khả năng của diễn viên."
+ ],
+ "actor": [
+  "Diễn viên đã tập cưỡi ngựa cho vai diễn.",
+  "Một diễn viên nổi tiếng đã đến thăm trường."
+ ],
+ "script": [
+  "Kịch bản dựa trên một câu chuyện có thật.",
+  "Mỗi diễn viên nhận được một bản kịch bản."
+ ],
+ "scene": [
+  "Cảnh cuối rất xúc động.",
+  "Cảnh mưa phải quay mất hai ngày."
+ ],
+ "documentary": [
+  "Phim tài liệu cho thấy đời sống trong rừng mưa.",
+  "Học sinh đã xem một phim tài liệu về vũ trụ."
+ ],
+ "series": [
+  "Bộ phim có mười tập.",
+  "Hàng triệu khán giả theo dõi bộ phim này."
+ ],
+ "episode": [
+  "Tập tiếp theo sẽ chiếu vào Chủ nhật.",
+  "Mỗi tập dài bốn mươi phút."
+ ],
+ "viewer": [
+  "Mọi người xem đều có thể bình chọn qua điện thoại.",
+  "Người xem nhỏ tuổi có thể bắt chước những gì thấy trên màn hình."
+ ],
+ "animation": [
+  "Trẻ em thích hoạt hình nhiều màu sắc.",
+  "Hãng phim nổi tiếng về hoạt hình máy tính."
+ ],
+ "subtitles": [
+  "Phụ đề tiếng Anh giúp người học theo dõi câu chuyện.",
+  "Phim được chiếu kèm phụ đề tiếng Việt."
+ ],
+ "broadcast": [
+  "Đài sẽ truyền hình trực tiếp trận đấu.",
+  "Nhiều kênh phát bản tin lúc bảy giờ."
+ ],
+ "entertain": [
+  "Phim hài đem lại tiếng cười cho mọi lứa tuổi.",
+  "Chú hề được thuê để làm trò cho trẻ em."
+ ],
+ "violent": [
+  "Một số phim bạo lực không phù hợp với trẻ em.",
+  "Cảnh bạo lực đã bị cắt."
+ ],
+ "educational": [
+  "Kênh này chiếu các chương trình giáo dục.",
+  "Chuyến thăm trường quay rất bổ ích."
+ ],
+ "box office": [
+  "Bộ phim đã phá kỷ lục phòng vé.",
+  "Phim hài này thành công về doanh thu."
+ ],
+ "special effects": [
+  "Phần kỹ xảo tốn hàng triệu đô la.",
+  "Kỹ xảo hiện đại trông rất chân thực."
+ ],
+ "reality show": [
+  "Chương trình thực tế theo chân mười đầu bếp trẻ.",
+  "Truyền hình thực tế có thể khiến người bình thường trở nên nổi tiếng."
+ ],
+ "prime time": [
+  "Quảng cáo vào giờ vàng đắt hơn.",
+  "Bộ phim được chiếu vào giờ vàng."
+ ],
+ "streaming service": [
+  "Gia đình trả phí hằng tháng cho một dịch vụ xem phim trực tuyến.",
+  "Dịch vụ trực tuyến cung cấp hàng nghìn bộ phim."
+ ]
+}

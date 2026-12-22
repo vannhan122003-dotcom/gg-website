@@ -1,0 +1,80 @@
+9|crime|Crime and Punishment|Tội phạm và Hình phạt|Beyond Punishment|Không chỉ là trừng phạt|A judge’s gavel
+[W]
+offender|n|a person who has broken the law|người phạm tội|A young offender may be given a second chance.|The offender was ordered to pay for the damage.|An ____ is someone who has committed a crime.
+victim|n|a person harmed by a crime or other event|nạn nhân|The victim reported the theft to the police.|Support is offered to every victim of violence.|The ____ of the robbery lost a large sum of money.
+sentence|n|the punishment given by a court|bản án|The judge passed a five-year sentence.|A short sentence may be served in a local prison.|The thief received a ____ of six months.
+prison|n|a building where criminals are kept as punishment|nhà tù|The man spent two years in prison.|The new prison offers job training.|A serious crime may send a person to ____.
+deterrent|n|something that discourages people from doing wrong|sự răn đe|Cameras act as a deterrent to thieves.|A heavy fine can be a strong deterrent.|Bright lighting is a simple ____ against night-time theft.
+rehabilitation|n|helping a criminal to return to normal life|sự cải tạo, phục hồi|Education is central to rehabilitation.|The rehabilitation programme teaches useful skills.|The aim of ____ is to prepare prisoners for life outside.
+reoffend|v|to commit a crime again|tái phạm|Many people reoffend within a year.|Those with jobs are less likely to reoffend.|Without help, a released prisoner may ____.
+juvenile|adj|connected with young people who are not yet adults|vị thành niên|Juvenile crime has fallen in the district.|The case was heard in a juvenile court.|Offences by children under 18 are called ____ offences.
+poverty|n|the state of being very poor|sự nghèo đói|Poverty can push people towards theft.|The programme aims to reduce poverty.|Families living in ____ cannot afford basic food.
+enforcement|n|making sure that laws are obeyed|việc thực thi|Strict enforcement of speed limits saves lives.|The enforcement of the law is the job of the police.|A rule without ____ is often ignored.
+fine|n|money paid as a punishment|tiền phạt|The driver paid a heavy fine.|Parking here may result in a fine.|The shop was given a ____ of five million dong.
+theft|n|the crime of stealing|tội trộm cắp|Bicycle theft is common near the station.|The police arrested a man for theft.|Taking goods without paying is a form of ____.
+violence|n|behaviour meant to hurt people|bạo lực|The film was criticised for its violence.|The police are trying to reduce violence in the streets.|Fighting and attacks are examples of ____.
+evidence|n|facts or objects that show whether something is true|bằng chứng|The police are collecting evidence.|There was not enough evidence to convict him.|Fingerprints can be important ____ in court.
+community|n|the people living in one area|cộng đồng|The whole community helped to clean the park.|A safe community benefits everyone.|Neighbours who watch out for one another form a strong ____.
+[C]
+commit a crime|to do something illegal|phạm tội|Most people would never commit a crime.|Some young people commit a crime because of peer pressure.|Anyone who steals a car has chosen to ____.
+law-abiding|obeying the law|tuân thủ pháp luật|The majority of citizens are law-abiding.|The scheme helps prisoners to become law-abiding.|A ____ citizen pays taxes and follows the rules.
+community service|unpaid work done as a punishment|lao động công ích|The court ordered 100 hours of community service.|Community service allows offenders to repay society.|Instead of going to jail, the young man cleaned streets as ____.
+capital punishment|punishment by death|án tử hình|Many countries have abolished capital punishment.|Capital punishment remains a controversial issue.|The death penalty is also known as ____.
+tackle crime|to take action to reduce crime|phòng chống tội phạm|More street lighting can help to tackle crime.|Police and schools work together to tackle crime.|The city has a new plan to ____.
+[X]
+judges|thẩm phán
+offences|hành vi phạm tội
+unemployment|thất nghiệp
+released|được trả tự do
+controversial|gây tranh cãi
+patrols|tuần tra
+[P]
+Every society needs ways to tackle crime, but punishment alone is rarely enough.|Xã hội nào cũng cần cách phòng chống tội phạm, nhưng chỉ trừng phạt thì hiếm khi đủ.
+People commit a crime for many reasons, including *poverty*, ~unemployment~ and pressure from friends.|Người ta phạm tội vì nhiều lý do, gồm *nghèo đói*, ~thất nghiệp~ và áp lực từ bạn bè.
+When there is clear *evidence*, ~judges~ can choose from several types of *sentence*.|Khi có *bằng chứng* rõ ràng, ~thẩm phán~ có thể chọn trong nhiều loại *bản án*.
+Serious ~offences~ such as *violence* often lead to *prison*.|Những ~hành vi~ nghiêm trọng như *bạo lực* thường dẫn đến *tù giam*.
+For minor *theft*, a *fine* or community service may be more suitable.|Với tội *trộm cắp* nhẹ, *tiền phạt* hoặc lao động công ích có thể phù hợp hơn.
+Supporters of harsh penalties argue that fear is a powerful *deterrent*.|Người ủng hộ hình phạt nặng cho rằng nỗi sợ là sự *răn đe* mạnh mẽ.
+However, a ~released~ prisoner who has no job may soon *reoffend*.|Tuy nhiên, người tù ~mãn hạn~ không có việc làm có thể sớm *tái phạm*.
+*Rehabilitation* is therefore important, especially for *juvenile* offenders.|Vì vậy, *cải tạo phục hồi* rất quan trọng, nhất là với người phạm tội *vị thành niên*.
+Education and job training can help an *offender* to become a law-abiding member of the *community*.|Giáo dục và dạy nghề có thể giúp *người phạm tội* trở thành thành viên tuân thủ pháp luật của *cộng đồng*.
+The needs of each *victim* must not be forgotten either.|Nhu cầu của mỗi *nạn nhân* cũng không được bỏ quên.
+Prevention matters as well.|Phòng ngừa cũng quan trọng.
+Good lighting, police ~patrols~ and fair *enforcement* make crime more difficult.|Đèn đường tốt, lực lượng ~tuần tra~ và *thực thi* công bằng khiến tội phạm khó ra tay hơn.
+Capital punishment, meanwhile, remains a highly ~controversial~ issue around the world.|Trong khi đó, án tử hình vẫn là vấn đề gây ~tranh cãi~ gay gắt trên thế giới.
+Schools and families also have a role, since children who feel supported are less likely to break the law.|Trường học và gia đình cũng có vai trò, vì trẻ cảm thấy được hỗ trợ thì ít có khả năng vi phạm pháp luật hơn.
+Clear information about the consequences of crime can guide young people towards better choices.|Thông tin rõ ràng về hậu quả của tội phạm có thể giúp người trẻ lựa chọn đúng hơn.
+A fair system should protect the public while still offering people the chance to change.|Một hệ thống công bằng nên bảo vệ cộng đồng mà vẫn cho con người cơ hội thay đổi.
+When punishment and support work together, streets can become safer for everyone in the long term.|Khi trừng phạt và hỗ trợ đi cùng nhau, đường phố về lâu dài có thể an toàn hơn cho tất cả mọi người.
+[TF]
+Poverty is one possible reason for committing crimes.|TRUE|“People commit a crime for many reasons, including poverty”
+Every minor theft leads to a prison sentence.|FALSE|Bài nói trộm nhẹ có thể phạt tiền hoặc lao động công ích.
+Judges prefer fines to community service.|NOT GIVEN|Bài không nói thẩm phán thích hình thức nào hơn.
+Unemployed former prisoners may commit crimes again.|TRUE|“a released prisoner who has no job may soon reoffend”
+Most countries still use capital punishment.|NOT GIVEN|Bài không nói có bao nhiêu nước còn dùng.
+[S]
+Crime has several causes, and courts give different punishments. Violent acts may lead to [prison=nhà tù], while small thefts may be dealt with by a fine. Training can help offenders not to return to crime, especially [juvenile=vị thành niên] ones. The needs of each [victim=nạn nhân] also deserve attention. Better [lighting=đèn đường] and police patrols help to prevent [crime=tội phạm].
+[MC]
+victim|offender;judge;police
+deterrent|victim;sentence;poverty
+reoffend|retire;complain;vote
+fine|prison;theft;evidence
+evidence|violence;poverty;community
+juvenile|adult;senior;capital
+rehabilitation|violence;theft;poverty
+community service|capital punishment;enforcement;violence
+capital punishment|community service;rehabilitation;a fine
+law-abiding|violent;criminal;guilty
+[F]
+How should a society deal with a young {offender}? A short time in {prison} may punish {theft}, but it can also bring a teenager into contact with criminals. Unpaid {community service} allows the young person to repay the {community}. Alongside it, {rehabilitation} can teach job skills, so that the teenager is less likely to {reoffend}. Governments should also reduce {poverty}, support every {victim} and {tackle crime} at its roots.
+[WR]
+offender / punish|Offenders should be punished fairly.
+victim / support|Every victim of crime deserves support.
+poverty / cause|Poverty can cause some people to steal.
+prison / job training|Prisons should offer job training to inmates.
+deterrent / fine|A large fine can be an effective deterrent.
+juvenile / education|Juvenile offenders need education more than harsh punishment.
+reoffend / job|People with a stable job rarely reoffend.
+community service / instead of|Community service can be used instead of a short prison sentence.
+law enforcement / improve|Better law enforcement can improve public safety.
+tackle crime / government|The government must work with schools to tackle crime.

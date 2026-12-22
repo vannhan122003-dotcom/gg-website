@@ -1,0 +1,76 @@
+25|poverty|Poverty and Inequality|Đói nghèo và Bất bình đẳng|The Gap That Divides|Khoảng cách chia rẽ|A street vendor weighing limes on a small scale
+[W]
+poverty|n|the state of being very poor|sự nghèo đói|Many families live in poverty.|Education can reduce poverty.|Lacking enough money for food and shelter is ____.
+inequality|n|an unfair difference between groups in society|sự bất bình đẳng|Income inequality has grown.|The report studies inequality in schools.|A large and unfair gap between rich and poor is ____.
+income|n|money received regularly from work or other sources|thu nhập|The family has a low income.|Farming is the main income here.|The money a household earns is its ____.
+unemployment|n|the state of not having a job|tình trạng thất nghiệp|Unemployment is high among school leavers.|The factory closure caused unemployment.|When people want work but cannot find it, there is ____.
+hardship|n|a difficult situation caused by lack of money|cảnh khó khăn|The flood caused great hardship.|Many faced hardship during the winter.|A time of serious difficulty and suffering is one of ____.
+charity|n|an organisation that helps people in need|tổ chức từ thiện|The charity gives out meals.|The clinic is run by a medical charity.|A group that collects money to help the poor is a ____.
+donate|v|to give money or goods to help others|quyên góp|Many people donate old clothes.|Companies donate computers to schools.|Citizens can ____ blood to save lives.
+homeless|adj|having no home|vô gia cư|The shelter helps homeless people.|The storm left hundreds homeless.|A person with nowhere to live is ____.
+malnutrition|n|poor health caused by not eating enough good food|suy dinh dưỡng|Malnutrition affects child growth.|Clinics treat malnutrition.|Illness caused by a very poor diet is ____.
+slum|n|a very poor and crowded area of a city|khu ổ chuột|The slum has no clean water.|Children from the slum now attend school.|A crowded district of badly built homes is a ____.
+opportunity|n|a chance to do something|cơ hội|The course offers a new opportunity.|Every child deserves an opportunity to learn.|A favourable chance to improve one’s life is an ____.
+wealthy|adj|rich|giàu có|The area is popular with wealthy families.|A wealthy donor paid for the library.|A person with a great deal of money is ____.
+disadvantaged|adj|lacking money, education or other chances|thiệt thòi|The fund supports disadvantaged pupils.|Disadvantaged areas need better clinics.|Children with fewer chances than others are ____.
+alleviate|v|to make a problem less severe|xoa dịu, giảm bớt|Food aid can alleviate suffering.|New jobs alleviate poverty.|Measures that reduce hunger help to ____ it.
+empower|v|to give people the power to improve their own lives|trao quyền|Training can empower rural women.|Literacy programmes empower adults.|To give people the skills and confidence to act is to ____ them.
+[C]
+living conditions|the situation in which people live|điều kiện sống|Living conditions have improved.|Poor living conditions cause disease.|Housing, water and hygiene make up a family’s ____.
+make ends meet|to earn just enough to pay for basic things|đủ sống, trang trải|Many workers struggle to make ends meet.|Two jobs help to make ends meet.|A family on a very low wage may find it hard to ____.
+vicious circle|a problem that causes itself again and again|vòng luẩn quẩn|Debt can become a vicious circle.|Education breaks the vicious circle.|When poverty causes poor schooling, which causes more poverty, it is a ____.
+social welfare|help from the state for people in need|phúc lợi xã hội|Social welfare protects the sick.|The budget for social welfare rose.|State payments to the poor are part of ____.
+gap between rich and poor|the difference in wealth between groups|khoảng cách giàu nghèo|The gap between rich and poor is widening.|Taxes can narrow the gap between rich and poor.|The large difference in wealth in society is called the ____.
+[X]
+wages|tiền lương
+loans|khoản vay
+villages|làng quê
+aid|viện trợ
+dignity|phẩm giá
+harvest|mùa màng
+[P]
+Although the world produces great wealth, millions of people still live in *poverty*.|Dù thế giới làm ra của cải khổng lồ, hàng triệu người vẫn sống trong *sự nghèo đói*.
+The gap between rich and poor can be seen between nations, between towns and remote ~villages~, and even within one city, where a *slum* may stand beside *wealthy* districts.|Khoảng cách giàu nghèo có thể thấy giữa các quốc gia, giữa đô thị và những ~làng quê~ xa xôi, và ngay trong một thành phố, nơi *khu ổ chuột* có thể nằm cạnh những khu *giàu có*.
+The causes include *unemployment*, low ~wages~, illness and a failed ~harvest~.|Nguyên nhân gồm *thất nghiệp*, ~tiền lương~ thấp, bệnh tật và ~mùa màng~ thất bát.
+A household with little *income* struggles to make ends meet, and its living conditions suffer.|Một gia đình ít *thu nhập* chật vật trang trải, và điều kiện sống của họ bị ảnh hưởng.
+Children may experience *malnutrition* or leave school early, so that *hardship* passes to the next generation.|Trẻ em có thể bị *suy dinh dưỡng* hoặc nghỉ học sớm, khiến *cảnh khó khăn* truyền sang thế hệ sau.
+This vicious circle deepens *inequality*.|Vòng luẩn quẩn này khiến *bất bình đẳng* thêm sâu sắc.
+Action is possible at several levels.|Có thể hành động ở nhiều cấp độ.
+Social welfare can protect *homeless* and *disadvantaged* people, while a *charity* may collect money from those who *donate* to it.|Phúc lợi xã hội có thể bảo vệ người *vô gia cư* và *thiệt thòi*, còn *tổ chức từ thiện* có thể quyên tiền từ những người muốn *quyên góp*.
+Such ~aid~ helps to *alleviate* suffering quickly.|~Viện trợ~ như vậy giúp *giảm bớt* đau khổ nhanh chóng.
+Lasting progress, however, requires education, small ~loans~ and fair access to work.|Tuy nhiên, tiến bộ lâu dài cần giáo dục, ~khoản vay~ nhỏ và cơ hội việc làm công bằng.
+These measures *empower* families, giving each person an *opportunity* to live with ~dignity~.|Những biện pháp này *trao quyền* cho các gia đình, cho mỗi người một *cơ hội* sống có ~phẩm giá~.
+Governments can also build rural roads, supply clean water and provide free basic health care.|Chính phủ cũng có thể làm đường nông thôn, cung cấp nước sạch và chăm sóc sức khoẻ cơ bản miễn phí.
+When a child from a poor home is able to finish school and find a secure job, the whole family benefits.|Khi một đứa trẻ nhà nghèo học xong và tìm được việc làm ổn định, cả gia đình đều được lợi.
+Reducing the gap is therefore not only an act of kindness but also a wise investment for society as a whole.|Vì vậy, thu hẹp khoảng cách không chỉ là việc làm nhân ái mà còn là sự đầu tư khôn ngoan cho cả xã hội.
+Fair rules and honest officials are needed as well, so that help reaches those for whom it is intended.|Cũng cần luật lệ công bằng và quan chức trung thực, để sự giúp đỡ đến đúng người cần được giúp.
+[TF]
+Rich and poor areas can exist in the same city.|TRUE|“a slum may stand beside wealthy districts”
+Illness can be one reason why people are poor.|TRUE|“The causes include unemployment, low wages, illness”
+Charities give more money than governments do.|NOT GIVEN|Bài không so sánh tổ chức từ thiện với chính phủ.
+Emergency help is enough to end poverty for good.|FALSE|Bài nói tiến bộ lâu dài cần giáo dục, vay vốn và việc làm.
+Most poor families receive small loans.|NOT GIVEN|Bài không nói bao nhiêu gia đình được vay.
+[MC]
+unemployment|opportunity;income;charity
+malnutrition|hardship;inequality;unemployment
+slum|suburb;reserve;gallery
+donate|extract;demolish;persuade
+homeless|wealthy;spacious;bilingual
+alleviate|deepen;deplete;demolish
+empower|donate;decline;neglect
+make ends meet|make a profit;draw a conclusion;sit an exam
+vicious circle|food chain;supply chain;living conditions
+social welfare|family planning;market research;public transport
+[F]
+A family that cannot {make ends meet} is often caught in a {vicious circle}. Long {unemployment} cuts its {income}, {living conditions} become worse and the children have less {opportunity} to study. State help and {charity} can {alleviate} the worst effects. Over time, training can {empower} parents, which narrows the {gap between rich and poor}.
+[WR]
+poverty / reduce|Economic growth can help to reduce poverty.
+inequality / income|Inequality of income is a serious problem.
+unemployment / lead to|Unemployment can lead to crime.
+charity / provide|The charity provides free meals every day.
+donate / clothes|Many residents donate clothes to flood victims.
+homeless / shelter|Homeless people need a safe shelter.
+disadvantaged / support|Schools should support disadvantaged pupils.
+alleviate / suffering|Medical aid can alleviate suffering.
+living conditions / improve|Clean water improves living conditions.
+gap between rich and poor / widen|The gap between rich and poor continues to widen.

@@ -1,0 +1,82 @@
+{
+ "household": [
+  "Mỗi hộ gia đình đóng phí thu gom rác.",
+  "Hộ gia đình trung bình đều lãng phí thức ăn."
+ ],
+ "rubbish": [
+  "Đường phố đầy rác.",
+  "Vui lòng bỏ rác vào thùng."
+ ],
+ "landfill": [
+  "Bãi chôn lấp rác gần như đã đầy.",
+  "Cần bớt lượng nhựa đưa ra bãi chôn lấp."
+ ],
+ "incineration": [
+  "Đốt rác làm giảm thể tích chất thải.",
+  "Một số cư dân phản đối việc đốt rác."
+ ],
+ "pollution": [
+  "Nhà máy gây ô nhiễm nguồn nước.",
+  "Ô nhiễm không khí gây hại cho sức khỏe."
+ ],
+ "packaging": [
+  "Món đồ chơi có quá nhiều bao bì.",
+  "Bao bì giấy dễ tái chế."
+ ],
+ "recycling": [
+  "Thành phố có chương trình tái chế.",
+  "Tái chế giúp tiết kiệm năng lượng."
+ ],
+ "compost": [
+  "Vỏ trái cây làm phân ủ rất tốt.",
+  "Người nông dân bón phân ủ vào đất."
+ ],
+ "discard": [
+  "Người mua hàng vứt bỏ lớp giấy gói.",
+  "Người ta thường vứt bỏ đồ nội thất còn dùng được."
+ ],
+ "reduce": [
+  "Trường đặt mục tiêu giảm rác thải.",
+  "Đạp xe có thể làm giảm lưu lượng giao thông."
+ ],
+ "reuse": [
+  "Nhiều quán cà phê dùng lại lọ thủy tinh.",
+  "Túi vải rất dễ dùng lại."
+ ],
+ "sort": [
+  "Cư dân phân loại rác của mình.",
+  "Công nhân phân loại thư theo từng thị trấn."
+ ],
+ "biodegradable": [
+  "Vỏ chuối có thể phân hủy sinh học.",
+  "Cửa hàng bán túi phân hủy sinh học."
+ ],
+ "hazardous": [
+  "Sơn cũ là chất thải nguy hại.",
+  "Công việc này có tiếp xúc với hóa chất nguy hiểm."
+ ],
+ "sustainable": [
+  "Thị trấn muốn có giao thông bền vững.",
+  "Canh tác bền vững bảo vệ đất."
+ ],
+ "throwaway culture": [
+  "Lối sống dùng rồi bỏ tạo ra hàng núi rác.",
+  "Giới phê bình đổ lỗi cho thói quen dùng rồi vứt."
+ ],
+ "plastic bags": [
+  "Túi nhựa làm tắc cống.",
+  "Một số cửa hàng tính tiền túi nhựa."
+ ],
+ "waste management": [
+  "Thành phố đã cải thiện công tác quản lý rác thải.",
+  "Quản lý rác thải kém làm lây lan bệnh tật."
+ ],
+ "raw materials": [
+  "Nhà máy nhập khẩu nguyên liệu thô.",
+  "Gỗ và sắt là nguyên liệu thô."
+ ],
+ "single-use products": [
+  "Sản phẩm dùng một lần chất đầy thùng rác.",
+  "Quán cà phê đã ngừng mua đồ dùng một lần."
+ ]
+}

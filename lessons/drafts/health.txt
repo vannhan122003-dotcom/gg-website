@@ -1,0 +1,82 @@
+4|health|Health|Sức khoẻ|Staying Well|Giữ gìn sức khoẻ|A runner on a path through a green forest
+[W]
+nutrition|n|the food the body needs to stay well|dinh dưỡng|Good nutrition is vital for growing children.|The course teaches the basics of nutrition.|Babies need proper ____ to grow and develop.
+obesity|n|being so overweight that health is at risk|béo phì|Obesity increases the risk of heart disease.|Childhood obesity is rising in many cities.|Eating too much sugar and fat can lead to ____.
+disease|n|an illness that affects the body|bệnh tật|Heart disease is a leading cause of death.|Clean water helps to stop the spread of disease.|Smoking can cause lung ____.
+prevention|n|stopping something before it happens|sự phòng ngừa|Prevention is usually cheaper than cure.|Washing hands is important for the prevention of illness.|Vaccines play a key role in the ____ of illness.
+treatment|n|medical care given to a sick person|việc điều trị|Early treatment improves the chance of recovery.|The new treatment has few side effects.|The patient is receiving ____ at a local hospital.
+symptom|n|a sign that someone has an illness|triệu chứng|A high temperature is a common symptom of flu.|Tiredness can be a symptom of many conditions.|A dry cough is often the first ____ of the illness.
+vaccination|n|giving a vaccine to protect against a disease|việc tiêm chủng|Vaccination has saved millions of lives.|Free vaccination is offered to young children.|Because of mass ____, smallpox no longer exists.
+infection|n|an illness caused by germs|sự nhiễm trùng|A dirty wound can lead to infection.|The infection spread quickly through the school.|Cleaning a cut carefully helps to avoid ____.
+immunity|n|the body’s ability to fight a disease|khả năng miễn dịch|Enough sleep supports natural immunity.|Vaccines give the body immunity to certain illnesses.|After recovering from measles, a person usually has lifelong ____.
+epidemic|n|a disease spreading quickly among many people|dịch bệnh|The flu epidemic closed many schools.|Doctors acted fast to control the epidemic.|When an illness spreads rapidly through a region, it is called an ____.
+hygiene|n|keeping clean to stay healthy|vệ sinh|Poor hygiene can spread germs.|Food workers must follow strict rules of hygiene.|Brushing teeth twice a day is part of good dental ____.
+sedentary|adj|involving a lot of sitting and little exercise|ít vận động|A sedentary lifestyle can harm the heart.|Office work is often sedentary.|Watching screens all day is a ____ habit.
+stress|n|worry caused by pressure|căng thẳng|Long working hours can cause stress.|Music may help to reduce stress.|Heavy debts and exams are common sources of ____.
+healthcare|n|the services that look after people’s health|chăm sóc y tế|The country provides free healthcare for children.|Healthcare costs rise as people grow older.|Nurses are essential workers in the ____ system.
+longevity|n|living for a long time|sự sống thọ|Japan is famous for the longevity of its people.|A healthy diet is linked to longevity.|Scientists study villages known for the ____ of residents.
+[C]
+a balanced diet|meals with the right amounts of different foods|chế độ ăn cân bằng|A balanced diet includes fruit and vegetables.|Children need a balanced diet to grow well.|Eating a variety of foods in sensible amounts gives ____.
+regular exercise|physical activity done often|tập thể dục đều đặn|Regular exercise strengthens the heart.|Doctors recommend regular exercise for all ages.|A daily walk is an easy form of ____.
+mental health|the condition of the mind and feelings|sức khoẻ tinh thần|Friendships are good for mental health.|The school employs a counsellor to support mental health.|Constant worry can damage a person’s ____.
+life expectancy|the average number of years people live|tuổi thọ trung bình|Life expectancy has risen in most countries.|Clean water has greatly increased life expectancy.|The average ____ in the country is now 75 years.
+take precautions|to act in advance to avoid danger or illness|phòng ngừa, đề phòng|Travellers should take precautions against mosquito bites.|Laboratories take precautions when handling germs.|During the flu season, it is sensible to ____.
+[X]
+chronic|mãn tính
+processed|chế biến sẵn
+check-ups|khám sức khoẻ định kỳ
+clinics|phòng khám
+wellbeing|sự khoẻ mạnh, an lạc
+lifestyle|lối sống
+[P]
+Health depends on much more than doctors and hospitals.|Sức khoẻ phụ thuộc vào nhiều thứ hơn là bác sĩ và bệnh viện.
+Daily habits have a powerful effect on the risk of *disease*.|Thói quen hằng ngày ảnh hưởng mạnh đến nguy cơ mắc *bệnh*.
+A balanced diet provides the *nutrition* that the body needs,|Chế độ ăn cân bằng cung cấp *dinh dưỡng* mà cơ thể cần,
+while too much ~processed~ food may lead to *obesity*.|còn quá nhiều thực phẩm ~chế biến sẵn~ có thể dẫn đến *béo phì*.
+Regular exercise is equally important,|Tập thể dục đều đặn cũng quan trọng không kém,
+especially because modern work is often *sedentary*.|nhất là vì công việc hiện đại thường *ít vận động*.
+It protects the heart, supports mental health and reduces *stress*.|Nó bảo vệ tim, hỗ trợ sức khoẻ tinh thần và giảm *căng thẳng*.
+*Prevention* also matters at the level of the community.|*Phòng ngừa* cũng quan trọng ở cấp độ cộng đồng.
+Good *hygiene* and *vaccination* help people to build *immunity* and can stop an *infection* from becoming an *epidemic*.|*Vệ sinh* tốt và *tiêm chủng* giúp con người có *miễn dịch*, đồng thời có thể ngăn một ca *nhiễm trùng* trở thành *dịch bệnh*.
+Sensible individuals take precautions|Người cẩn trọng biết đề phòng
+and see a doctor when a worrying *symptom* appears,|và đi khám khi xuất hiện *triệu chứng* đáng lo,
+since early *treatment* is usually more effective.|vì *điều trị* sớm thường hiệu quả hơn.
+Regular ~check-ups~ can detect ~chronic~ illnesses before serious damage occurs.|~Khám định kỳ~ có thể phát hiện bệnh ~mãn tính~ trước khi gây tổn hại nghiêm trọng.
+Sufficient sleep and time with friends and family also help the body and the mind to recover.|Ngủ đủ giấc và dành thời gian cho bạn bè, gia đình cũng giúp cơ thể và tinh thần hồi phục.
+Governments have a part to play as well.|Chính phủ cũng có vai trò của mình.
+Affordable *healthcare*, clean water and local ~clinics~ raise life expectancy.|*Chăm sóc y tế* giá phải chăng, nước sạch và ~phòng khám~ địa phương giúp tăng tuổi thọ trung bình.
+However, *longevity* is only valuable if the extra years are healthy ones,|Tuy nhiên, *sống thọ* chỉ có giá trị khi những năm tháng thêm ra được khoẻ mạnh,
+so public policy should aim at ~wellbeing~ and not only at a longer life.|vì vậy chính sách công nên hướng đến ~sự khoẻ mạnh toàn diện~ chứ không chỉ kéo dài tuổi thọ.
+Schools can also help by teaching children about food and encouraging them to be active.|Trường học cũng có thể góp phần bằng cách dạy trẻ về thực phẩm và khuyến khích các em vận động.
+[TF]
+Daily habits can influence the risk of illness.|TRUE|“Daily habits have a powerful effect on the risk of disease”
+Exercise has no effect on mental health.|FALSE|Bài nói tập thể dục hỗ trợ sức khoẻ tinh thần.
+Vaccination is the most expensive method of prevention.|NOT GIVEN|Bài không nói về chi phí tiêm chủng.
+Treatment usually works better when it starts early.|TRUE|“early treatment is usually more effective”
+Private clinics are better than public hospitals.|NOT GIVEN|Bài không so sánh phòng khám tư và bệnh viện công.
+[S]
+A sensible lifestyle lowers the risk of illness. Eating too much processed food may cause [obesity=béo phì], while exercise helps to reduce [stress=căng thẳng]. In the community, cleanliness and vaccines can prevent an [epidemic=dịch bệnh]. Governments can help by providing clean [water=nước] and local [clinics=phòng khám].
+[MC]
+nutrition|symptom;stress;epidemic
+symptom|hygiene;longevity;healthcare
+treatment|obesity;immunity;nutrition
+epidemic|immunity;obesity;effort
+hygiene|obesity;epidemic;symptom
+vaccination|stress;obesity;infection
+sedentary|balanced;mental;chronic
+a balanced diet|regular exercise;life expectancy;mental health
+life expectancy|mental health;a balanced diet;regular exercise
+take precautions|regular exercise;mental health;life expectancy
+[F]
+Staying healthy begins with eating {a balanced diet} and taking {regular exercise}, which help to prevent {obesity}. A person’s {mental health} matters too, and enough rest can lower {stress}. To avoid {infection}, cuts should be washed and covered. If an illness does develop, quick {treatment} from a doctor is wise. A country with good {healthcare} usually has a higher {life expectancy}. The {prevention} of serious illness is therefore a task for individuals and governments alike.
+[WR]
+nutrition / affect|Poor nutrition can affect the growth of children.
+obesity / increase|Childhood obesity has increased in many cities.
+regular exercise / reduce / disease|Regular exercise reduces the risk of heart disease.
+symptom / see a doctor|A person with a serious symptom should see a doctor.
+vaccination / protect|Vaccination protects communities from dangerous illnesses.
+hygiene / prevent|Good hygiene helps to prevent infection.
+sedentary / lifestyle|A sedentary lifestyle is harmful to health.
+stress / mental health|Long-term stress can damage mental health.
+government / healthcare|The government should provide affordable healthcare.
+life expectancy / rise|Life expectancy has risen because of better medicine.

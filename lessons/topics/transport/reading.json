@@ -1,0 +1,87 @@
+[
+ {
+  "type": "mcq",
+  "items": [
+   [
+    "The main cause of congestion is",
+    "more private cars and motorbikes",
+    [
+     "too few pedestrians",
+     "expensive bus fares",
+     "poor road safety lessons"
+    ],
+    "“the rising number of private cars and motorbikes”"
+   ],
+   [
+    "A government subsidy can help to",
+    "keep fares affordable",
+    [
+     "build more car parks",
+     "increase road tolls",
+     "shorten working hours"
+    ],
+    "“can also keep each fare affordable”"
+   ],
+   [
+    "Separate lanes are intended to protect",
+    "cyclists",
+    [
+     "lorry drivers",
+     "car passengers",
+     "metro passengers"
+    ],
+    "“separate lanes make each route safer for the cyclist”"
+   ],
+   [
+    "In the writer’s view, a city that moves well",
+    "offers residents a real choice",
+    [
+     "has the most cars",
+     "charges no tolls",
+     "has no motorbikes"
+    ],
+    "“one that offers its residents a real choice”"
+   ]
+  ]
+ },
+ {
+  "type": "short",
+  "items": [
+   [
+    "What do some cities charge drivers who enter the centre?",
+    "tolls",
+    "“charge tolls to drivers”"
+   ],
+   [
+    "Which people do wide pavements protect? The ____.",
+    "pedestrian",
+    "“Wide pavements protect the pedestrian”"
+   ],
+   [
+    "What does road safety depend on?",
+    "behaviour",
+    "“road safety depends on behaviour”"
+   ]
+  ]
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "During ____ hour, people may face long traffic jams.",
+    "rush",
+    "“During rush hour”"
+   ],
+   [
+    "Passengers are attracted to a bus system that is reliable, convenient and not ____.",
+    "overcrowded",
+    "“not overcrowded”"
+   ],
+   [
+    "Infrastructure such as pavements and lanes is ____, but it can help crowded streets.",
+    "expensive",
+    "“Such infrastructure is expensive”"
+   ]
+  ]
+ }
+]

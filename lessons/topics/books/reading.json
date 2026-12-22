@@ -1,0 +1,60 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "mcq",
+  "items": [
+   [
+    "What often takes the place of books today?",
+    "Screen time",
+    [
+     "Housework",
+     "Outdoor sport",
+     "Part-time jobs"
+    ],
+    "“Screen time often takes the place of books”"
+   ],
+   [
+    "What can a biography do?",
+    "Broaden knowledge of real people",
+    [
+     "Improve physical health",
+     "Teach a musical skill",
+     "Replace school lessons"
+    ],
+    "“can broaden knowledge of real people and events”"
+   ],
+   [
+    "Where does a reading habit usually begin?",
+    "At home and school",
+    [
+     "At work",
+     "In a bookshop",
+     "On the internet"
+    ],
+    "“usually begins at home and school”"
+   ],
+   [
+    "What can parents do at bedtime?",
+    "Read one chapter",
+    [
+     "Buy a new phone",
+     "Write a novel",
+     "Visit a publisher"
+    ],
+    "“Parents can read one chapter at bedtime”"
+   ],
+   [
+    "What matters most, according to the passage?",
+    "Finding a book that is hard to stop reading",
+    [
+     "Owning many books",
+     "Reading very fast",
+     "Choosing only printed books"
+    ],
+    "“finding a page-turner”"
+   ]
+  ]
+ }
+]

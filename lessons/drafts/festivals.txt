@@ -1,0 +1,100 @@
+38|festivals|Festivals and Traditions|Lễ hội và Truyền thống|Keeping Customs Alive|Giữ cho phong tục sống mãi|Rows of pink lanterns hanging over a canal
+[W]
+festival|n|a time of special public celebration|lễ hội|The town holds a flower festival every spring.|Thousands of visitors attend the festival.|A special period of public celebration is a ____.
+custom|n|a usual way of behaving in a society|phong tục|It is a custom to give lucky money at Tet.|Each country has its own wedding custom.|A usual practice among a group of people is a ____.
+ceremony|n|a formal event for a special occasion|nghi lễ, buổi lễ|The opening ceremony begins at nine.|The temple holds a ceremony to honour ancestors.|A formal event held to mark an important occasion is a ____.
+ritual|n|a set of actions always done in the same way|nghi thức|The ritual is performed at dawn.|Cleaning the house is a ritual before the new year.|A series of actions repeated in a fixed way is a ____.
+parade|n|a line of people and vehicles moving as a public show|cuộc diễu hành|The parade moved slowly through the main street.|Children wore bright clothes for the parade.|A public procession along the streets is a ____.
+costume|n|clothes worn for a special event or performance|trang phục|Dancers wear a colourful costume.|Each region has a traditional costume.|Special clothes worn for a performance or festival form a ____.
+ancestor|n|a family member who lived long ago|tổ tiên|Families offer food to each ancestor.|One ancestor of the family built the old house.|A relative from a very long time ago is an ____.
+belief|n|a strong feeling that something is true|niềm tin|The custom is based on an ancient belief.|There is a common belief that red brings luck.|An idea that people accept as true is a ____.
+celebrate|v|to do something special for a happy occasion|ăn mừng, kỷ niệm|Families celebrate Tet with special food.|People celebrate the harvest with music.|To mark a happy day with special activities is to ____ it.
+honour|v|to show great respect to someone|tôn vinh, tưởng nhớ|The festival is held to honour a local hero.|Children bow to honour their elders.|To show deep respect to a person is to ____ them.
+decorate|v|to make something look attractive|trang trí|Families decorate their homes with flowers.|Volunteers decorate the streets with lanterns.|To add flowers and lights to make a place attractive is to ____ it.
+gather|v|to come together in one place|tụ họp|Relatives gather for a large meal.|Crowds gather beside the river to watch the boats.|To come together in one place is to ____.
+identity|n|the qualities that make a group what it is|bản sắc|Traditions are part of national identity.|Language helps to express cultural identity.|The qualities that make a people different from others form their ____.
+ancient|adj|belonging to a time long ago|cổ xưa|The village follows an ancient tradition.|The dance has ancient origins.|Something that has existed for a very long time is ____.
+commercial|adj|connected with making money|mang tính thương mại|Some festivals have become too commercial.|Shops see the holiday as a commercial opportunity.|An event run mainly to make money is ____.
+[C]
+pass down|to give knowledge or customs to younger people|truyền lại|Grandparents pass down old stories.|Many families pass down recipes to their children.|To teach customs to the next generation is to ____ them.
+cultural heritage|the traditions and culture received from the past|di sản văn hoá|Folk songs are part of the cultural heritage.|Museums help to protect cultural heritage.|Customs, art and buildings received from the past are a nation's ____.
+public holiday|a day when most people do not work|ngày nghỉ lễ|National Day is a public holiday.|Shops are crowded before a public holiday.|A day off work for the whole country is a ____.
+family reunion|a meeting of family members who live apart|sum họp gia đình|Tet is a time for family reunion.|Workers travel home for a family reunion.|A gathering of relatives who have been apart is a ____.
+die out|to disappear completely|mai một, biến mất|Some crafts may die out.|Old customs die out when nobody practises them.|To disappear completely over time is to ____.
+[X]
+incense|hương, nhang
+communities|các cộng đồng
+tourists|khách du lịch
+belonging|sự gắn bó
+[P]
+Almost every nation has at least one great *festival*.|Hầu như quốc gia nào cũng có ít nhất một *lễ hội* lớn.
+In Vietnam, Tet is the most important public holiday.|Ở Việt Nam, Tết là ngày nghỉ lễ quan trọng nhất.
+Before it begins, families clean and *decorate* their houses, and workers return home for a family reunion.|Trước Tết, các gia đình dọn dẹp và *trang trí* nhà cửa, người đi làm xa trở về sum họp gia đình.
+They *gather* to *celebrate*, and they *honour* each *ancestor* by burning ~incense~.|Họ *tụ họp* để *ăn mừng*, và *tưởng nhớ* từng vị *tổ tiên* bằng việc thắp ~nhang~.
+Such a *custom* may look simple, but every *ritual* carries an *ancient* *belief* about luck, respect and gratitude.|Một *phong tục* như thế trông đơn giản, nhưng mỗi *nghi thức* đều chứa đựng *niềm tin* *cổ xưa* về may mắn, lòng kính trọng và biết ơn.
+Elsewhere, people watch a street *parade*, wear a traditional *costume* or attend a religious *ceremony*.|Ở nơi khác, người ta xem *diễu hành* trên phố, mặc *trang phục* truyền thống hoặc dự một *buổi lễ* tôn giáo.
+These events strengthen the *identity* of ~communities~ and give people a sense of ~belonging~.|Những sự kiện này củng cố *bản sắc* của ~cộng đồng~ và đem lại cho con người cảm giác ~gắn bó~.
+They also attract ~tourists~, who bring money to local businesses.|Chúng còn thu hút ~khách du lịch~, mang lại nguồn thu cho kinh doanh địa phương.
+However, some celebrations have become very *commercial*, with more attention paid to shopping than to meaning.|Tuy nhiên, một số dịp lễ đã trở nên quá *thương mại*, mua sắm được chú ý hơn ý nghĩa.
+If younger people lose interest, parts of the cultural heritage could die out.|Nếu người trẻ mất hứng thú, một phần di sản văn hoá có thể mai một.
+Families and schools therefore need to explain the stories behind each tradition and pass down the skills that keep it alive.|Vì vậy gia đình và nhà trường cần giải thích câu chuyện đằng sau mỗi truyền thống và truyền lại những kỹ năng giữ cho nó sống mãi.
+Some towns now hold workshops where children learn folk songs, make lanterns or cook special dishes.|Một số thị trấn nay mở các buổi thực hành để trẻ học dân ca, làm đèn lồng hoặc nấu các món đặc biệt.
+Such activities are enjoyable, and they show that old customs can still have a place in modern life without losing their real meaning.|Những hoạt động ấy rất thú vị, và cho thấy phong tục xưa vẫn có chỗ đứng trong đời sống hiện đại mà không mất đi ý nghĩa thật sự.
+[TF]
+Workers often go home before Tet.|TRUE|“workers return home for a family reunion”
+Tourists can help local businesses to earn money.|TRUE|“tourists, who bring money to local businesses”
+All celebrations have kept their original meaning.|FALSE|“some celebrations have become very commercial”
+Most young people dislike traditional costumes.|NOT GIVEN|Bài không nói người trẻ ghét trang phục truyền thống.
+Tet lasts longer than festivals in other countries.|NOT GIVEN|Bài không so sánh độ dài.
+[R]
+{"type":"completion","items":[["Before Tet, families clean and decorate their ____.","houses","“clean and decorate their houses”"],["Ancestors are honoured when families burn ____.","incense","“by burning incense”"],["Rituals express old beliefs about ____, respect and gratitude.","luck","“about luck, respect and gratitude”"],["Festivals give people a sense of ____.","belonging","“a sense of belonging”"],["Some celebrations now pay more attention to ____ than to meaning.","shopping","“more attention paid to shopping than to meaning”"]]}
+[MC]
+custom|costume;parade;ancestor
+ritual|belief;costume;identity
+parade|ritual;reunion;belief
+costume|custom;ceremony;parade
+belief|festival;costume;parade
+decorate|honour;gather;pass down
+commercial|ancient;religious;traditional
+public holiday|family reunion;school day;working week
+die out|pass down;come back;take place
+cultural heritage|public holiday;commercial centre;natural resource
+[F]
+Every spring the village holds a {festival}. Relatives {gather} to {celebrate} and to {honour} each {ancestor}. A long {parade} passes the temple, and every dancer wears a colourful {costume}. The oldest people lead the {ceremony}. In this way they {pass down} the {cultural heritage} to children.
+[WR]
+festival / visitor|A famous festival attracts many visitors.
+custom / follow|Many families still follow this old custom.
+ceremony / attend|Local leaders attend the opening ceremony.
+ritual / perform|Priests perform the ritual every year.
+parade / street|A colourful parade fills the main street.
+costume / traditional|Dancers wear a traditional costume.
+ancestor / respect|Families show respect to each ancestor.
+celebrate / food|People celebrate special days with delicious food.
+honour / hero|The festival is held to honour a national hero.
+decorate / flower|Families decorate their homes with bright flowers.
+identity / tradition|Tradition is an important part of national identity.
+commercial / gift|Gift shopping has made the holiday too commercial.
+pass down / generation|Each generation should pass down old skills.
+family reunion / Tet|Tet is a happy time for family reunion.
+die out / craft|A craft may die out without young workers.
+[EV]
+Thị trấn tổ chức lễ hội hoa vào mỗi mùa xuân.|Hàng nghìn du khách đến dự lễ hội.
+Lì xì ngày Tết là một phong tục.|Mỗi nước có phong tục cưới hỏi riêng.
+Lễ khai mạc bắt đầu lúc chín giờ.|Ngôi đền tổ chức lễ tưởng nhớ tổ tiên.
+Nghi thức được thực hiện vào lúc bình minh.|Dọn nhà là việc làm quen thuộc như một nghi thức trước năm mới.
+Đoàn diễu hành đi chậm qua con phố chính.|Trẻ em mặc quần áo sặc sỡ để đi diễu hành.
+Các vũ công mặc trang phục rực rỡ.|Mỗi vùng có một bộ trang phục truyền thống.
+Các gia đình dâng cỗ cúng tổ tiên.|Một vị tổ của dòng họ đã dựng ngôi nhà cổ.
+Phong tục này dựa trên một niềm tin xa xưa.|Nhiều người tin rằng màu đỏ mang lại may mắn.
+Các gia đình đón Tết với những món ăn đặc biệt.|Người dân ăn mừng mùa gặt bằng âm nhạc.
+Lễ hội được tổ chức để tôn vinh một vị anh hùng địa phương.|Trẻ cúi chào để tỏ lòng kính trọng người lớn.
+Các gia đình trang trí nhà bằng hoa.|Tình nguyện viên trang hoàng đường phố bằng đèn lồng.
+Họ hàng quây quần bên một bữa cơm lớn.|Đám đông tụ tập bên sông để xem đua thuyền.
+Truyền thống là một phần của bản sắc dân tộc.|Ngôn ngữ góp phần thể hiện bản sắc văn hoá.
+Ngôi làng vẫn giữ một truyền thống cổ xưa.|Điệu múa này có nguồn gốc từ xa xưa.
+Một số lễ hội đã bị thương mại hoá quá mức.|Các cửa hàng coi ngày lễ là cơ hội kinh doanh.
+Ông bà kể lại những câu chuyện xưa cho con cháu.|Nhiều gia đình truyền lại công thức nấu ăn cho con cháu.
+Dân ca là một phần di sản văn hoá.|Bảo tàng góp phần gìn giữ di sản văn hoá.
+Quốc khánh là ngày nghỉ lễ.|Cửa hàng đông nghịt trước ngày nghỉ lễ.
+Tết là dịp gia đình sum họp.|Người lao động về quê đoàn tụ với gia đình.
+Một số nghề thủ công có thể mai một.|Phong tục cũ sẽ mất đi khi không còn ai thực hành.

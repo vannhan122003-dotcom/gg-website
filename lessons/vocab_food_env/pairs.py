@@ -1,0 +1,15 @@
+# phrase-by-phrase alignment of the preview passage: (English, Vietnamese). *word* = core word, ~word~ = extra word
+PAIRS = [
+ ("Modern *agriculture*", "Nền *nông nghiệp* hiện đại"), ("feeds billions of people,", "nuôi sống hàng tỷ người,"), ("but it also places heavy pressure", "nhưng cũng gây áp lực nặng nề"), ("on the environment.", "lên môi trường."),
+ ("To raise the *yield*", "Để tăng *năng suất*"), ("of their crops,", "cây trồng,"), ("many farmers depend on", "nhiều nông dân dựa vào"), ("intensive ~cultivation~,", "~canh tác~ thâm canh,"), ("*fertiliser*", "*phân bón*"), ("and *irrigation*.", "và *tưới tiêu*."),
+ ("These methods can cause", "Những cách làm này có thể gây"), ("~soil erosion~,", "~xói mòn đất~,"), ("pollute rivers", "làm ô nhiễm sông ngòi"), ("and lead to water *scarcity*.", "và dẫn đến *khan hiếm* nước."),
+ ("*Livestock* farming is another concern:", "*Chăn nuôi* là một mối lo khác:"), ("it produces large amounts of", "ngành này thải ra lượng lớn"), ("greenhouse gas *emissions*", "*khí* nhà kính"), ("and is a major cause of *deforestation*,", "và là nguyên nhân chính của *nạn phá rừng*,"), ("which destroys the ~habitat~ of wild animals", "vốn phá huỷ ~nơi sinh sống~ của động vật hoang dã"), ("and reduces *biodiversity*.", "và làm suy giảm *đa dạng sinh học*."),
+ ("Further damage occurs", "Thiệt hại còn xảy ra"), ("along the *supply chain*,", "dọc theo *chuỗi cung ứng*,"), ("as food is transported over long distances", "khi thực phẩm được vận chuyển qua những quãng đường dài"), ("and wrapped in *packaging*", "và được gói trong *bao bì*"), ("that is soon thrown away.", "sớm bị vứt đi."),
+ ("~Perishable~ goods,", "Những mặt hàng ~dễ hỏng~,"), ("such as fruit and fish,", "như trái cây và cá,"), ("must also be kept cold.", "còn phải được giữ lạnh."),
+ ("Patterns of *consumption* matter too,", "Thói quen *tiêu dùng* cũng rất quan trọng,"), ("since much food is bought", "vì nhiều thực phẩm được mua về"), ("but never eaten,", "mà không bao giờ được ăn,"), ("while a ~surplus~ in shops", "còn hàng ~dư thừa~ ở cửa hàng"), ("often ends up in landfill.", "thường kết thúc ở bãi rác."),
+ ("A more *sustainable* system is possible.", "Một hệ thống *bền vững* hơn là điều có thể đạt được."),
+ ("Governments can offer an *incentive*", "Chính phủ có thể đưa ra *ưu đãi*"), ("to farmers who support", "cho những nông dân góp phần"), ("the ~conservation~ of soil and water,", "~bảo tồn~ đất và nước,"), ("while stricter *regulation*", "đồng thời dùng *quy định* chặt chẽ hơn"), ("can limit harmful practices.", "để hạn chế những cách làm gây hại."),
+ ("Greater public ~awareness~", "Nâng cao ~ý thức~ cộng đồng"), ("is equally important.", "cũng quan trọng không kém."),
+ ("Households, for their part,", "Về phần mình, các hộ gia đình"), ("can plan meals carefully", "có thể lên kế hoạch bữa ăn cẩn thận"), ("and buy only what they need.", "và chỉ mua những gì cần dùng."),
+ ("None of these steps is sufficient on its own,", "Không biện pháp nào đủ nếu chỉ làm riêng lẻ,"), ("but together", "nhưng khi kết hợp lại,"), ("they can mitigate the damage.", "chúng có thể giảm nhẹ thiệt hại."),
+]

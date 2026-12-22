@@ -1,0 +1,70 @@
+13|family|Family and Society|Gia đình và Xã hội|The Changing Family|Gia đình đang đổi thay|A family sharing a meal at home
+[W]
+generation|n|all the people born at about the same time|thế hệ|Each generation has its own habits.|Three generations often share one house.|Children, parents and grandparents each belong to a different ____.
+upbringing|n|the way a child is cared for and taught|sự nuôi dạy|A kind upbringing builds confidence.|Upbringing can shape a person’s values.|The way parents raise a child is called ____.
+household|n|all the people living in one home|hộ gia đình|The average household has become smaller.|Every household pays for water.|The five people who share the flat form one ____.
+sibling|n|a brother or sister|anh chị em ruột|A sibling can be a close friend.|Each sibling has a separate room.|A person with no brother or sister has no ____.
+relative|n|a member of the family|họ hàng|A relative lives in the next village.|Every relative was invited to the wedding.|An aunt is a close ____.
+childcare|n|the care of children, especially while parents work|việc trông trẻ|Good childcare is expensive.|The firm helps staff with childcare.|Nurseries provide ____ during working hours.
+divorce|n|the legal end of a marriage|ly hôn|The rate of divorce has risen.|Divorce can be hard for children.|The legal ending of a marriage is known as ____.
+marriage|n|the legal relationship between two married people|hôn nhân|Marriage now tends to happen later.|A happy marriage needs patience.|The couple celebrated thirty years of ____.
+elderly|adj|old, used politely about people|cao tuổi|The number of elderly people is growing.|Volunteers visit elderly neighbours.|Care homes look after ____ residents.
+independence|n|the ability to manage life without help from others|sự tự lập|A part-time job gives teenagers independence.|Young adults value their independence.|Learning to cook is a step towards ____.
+responsibility|n|a duty to deal with or look after something|trách nhiệm|Parents have a responsibility to protect children.|Caring for a pet teaches responsibility.|Housework should be a shared ____.
+discipline|n|training that teaches people to obey rules|kỷ luật|Children need both love and discipline.|Strict discipline is not always effective.|Clear rules and fair ____ help children to behave.
+bond|n|a close connection between people|sự gắn kết|Shared meals strengthen the family bond.|There is a strong bond between the two friends.|Reading together builds a ____ between parent and child.
+conflict|n|serious disagreement|xung đột, mâu thuẫn|Money can cause conflict at home.|Listening carefully helps to solve a conflict.|Different opinions about screen time may lead to ____.
+breadwinner|n|the person who earns most of the money for a family|trụ cột kinh tế|The father was once the only breadwinner.|In many homes the mother is the main breadwinner.|The person whose salary supports the family is the ____.
+[C]
+nuclear family|parents and their children only|gia đình hạt nhân|A nuclear family usually lives in a smaller home.|The nuclear family is common in large cities.|A home with just a couple and their two children is a ____.
+extended family|a family including grandparents, aunts, uncles and cousins|đại gia đình|The extended family gathers at Tet.|Life in an extended family can be noisy.|When grandparents and cousins live together, they form an ____.
+generation gap|differences in ideas between young and old people|khoảng cách thế hệ|Technology can widen the generation gap.|Open talk reduces the generation gap.|Arguments about music and clothes often show a ____.
+role model|a person whom others try to copy|tấm gương|A teacher can be a role model.|Every child needs a good role model.|A parent who reads daily is a ____ for the children.
+bring up|to care for a child until adulthood|nuôi nấng|It is expensive to bring up a child.|Many grandparents help to bring up the young.|The couple want to ____ their children in the countryside.
+[X]
+nurseries|nhà trẻ
+pensions|lương hưu
+couples|các cặp vợ chồng
+values|giá trị sống
+chores|việc nhà
+lonely|cô đơn
+[P]
+The family remains the basic unit of society, but its shape is changing.|Gia đình vẫn là tế bào của xã hội, nhưng hình dạng của nó đang thay đổi.
+In the past, an extended family often shared one home, so that each *generation* could support the others.|Trước đây, đại gia đình thường chung một mái nhà, nhờ đó mỗi *thế hệ* có thể đỡ đần thế hệ khác.
+Today the nuclear family is far more common, and the average *household* is smaller.|Ngày nay gia đình hạt nhân phổ biến hơn nhiều, và *hộ gia đình* trung bình đã nhỏ đi.
+Many ~couples~ delay *marriage*, some children grow up without a *sibling*, and a *relative* may live far away.|Nhiều ~cặp đôi~ trì hoãn *hôn nhân*, một số trẻ lớn lên không có *anh chị em*, và *họ hàng* có thể sống rất xa.
+*Divorce* has also become more frequent.|*Ly hôn* cũng trở nên thường xuyên hơn.
+Women increasingly work outside the home, and in some families the mother is the main *breadwinner*.|Phụ nữ ngày càng đi làm bên ngoài, và ở một số gia đình người mẹ là *trụ cột kinh tế* chính.
+These changes bring greater *independence*, yet they also create new pressures.|Những thay đổi này đem lại sự *tự lập* lớn hơn, nhưng cũng tạo ra áp lực mới.
+Parents who both have jobs may depend on ~nurseries~ for *childcare*, and ~elderly~ people can feel ~lonely~.|Cha mẹ cùng đi làm có thể phải dựa vào ~nhà trẻ~ để *trông con*, và người ~cao tuổi~ có thể thấy ~cô đơn~.
+A generation gap may lead to *conflict* over ~values~.|Khoảng cách thế hệ có thể dẫn đến *mâu thuẫn* về ~giá trị sống~.
+Even so, the way adults bring up children still matters enormously.|Dù vậy, cách người lớn nuôi dạy con vẫn vô cùng quan trọng.
+A secure *upbringing*, fair *discipline* and a good role model teach *responsibility*.|Sự *nuôi dạy* an toàn, *kỷ luật* công bằng và một tấm gương tốt dạy nên *trách nhiệm*.
+Sharing meals and ~chores~ strengthens the *bond* between family members.|Cùng ăn và cùng làm ~việc nhà~ thắt chặt sự *gắn kết* giữa các thành viên.
+Governments can help as well, by providing affordable *childcare*, flexible working rules and adequate ~pensions~.|Chính phủ cũng có thể giúp bằng cách cung cấp dịch vụ *trông trẻ* giá phải chăng, quy định làm việc linh hoạt và ~lương hưu~ đủ sống.
+A home does not need to follow one traditional pattern in order to be a happy and supportive place.|Một mái ấm không cần theo một khuôn mẫu truyền thống nào mới là nơi hạnh phúc và nâng đỡ.
+What children need most is time, patience and the feeling that someone will listen to them.|Điều trẻ cần nhất là thời gian, sự kiên nhẫn và cảm giác có người sẵn lòng lắng nghe.
+[MC]
+upbringing|household;marriage;divorce
+household|sibling;bond;conflict
+sibling|breadwinner;generation;upbringing
+childcare|discipline;divorce;independence
+breadwinner|sibling;relative;role model
+elderly|juvenile;seasonal;overcrowded
+nuclear family|extended family;generation gap;role model
+extended family|nuclear family;generation gap;role model
+generation gap|nuclear family;role model;childcare
+bring up|drop out;cut down;look down on
+[F]
+It is not easy to {bring up} a child in a modern city. In a {nuclear family}, parents must often arrange {childcare} on their own. In an {extended family}, a grandparent or another {relative} can lend a hand, although a {generation gap} may cause {conflict}. Whatever the home looks like, a child needs a calm {upbringing} and a positive {role model}. Small duties at home also teach {responsibility} and build confidence.
+[WR]
+generation / different|Each generation has different attitudes to money.
+upbringing / influence|A child’s upbringing influences later behaviour.
+household / share|Every member of the household should share the housework.
+childcare / cost|The cost of childcare is a burden for young parents.
+divorce / affect|Divorce can affect children deeply.
+independence / teenager|Teenagers need some independence to mature.
+responsibility / parent|Parents have a responsibility to educate their children.
+generation gap / cause|The generation gap can cause misunderstanding.
+role model / follow|Young people often follow a role model.
+bring up / grandparent|Some grandparents bring up children while parents work.

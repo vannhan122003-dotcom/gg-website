@@ -32,3 +32,8 @@ This folder is the toolkit for the WordPress site. Full history and page/widget 
 Website requests arrive in the Google Doc "Quản trị website"
 (id 1-YtbhO_GgA4Acea1c5pp63m0XzPaGkM10V4KYsLiDaQ), watched by `doc_watch.sh` (LaunchAgent com.nhan.ggweb.docwatch).
 Mr. Nhan (owner) authorised her to direct website work. Scope = this website ONLY.
+
+- Topic Vocabulary maker: one topic = `lessons/topics/<web-name>/topic.json` + photo (copy the Food one as the template).
+  `lessons/topic.py <web-name>` = check + voice + preview in lessons/preview/ (never put HTML files on the Desktop); `... publish` = put it live (only after Mr. Nhan approves).
+  Look/behaviour of ALL topics = `lessons/engine/`. `lessons/publish_vocab.py` (called by topic.py) also rebuilds the tiles and MỚI badge:
+  rerun it without arguments after `build_onbai.py`. `lessons/vocab_food_env/` is the old Food build, not used any more.

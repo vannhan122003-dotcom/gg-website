@@ -1,0 +1,101 @@
+39|money|Money and Personal Finance|Tiền bạc và Tài chính cá nhân|Spending with Care|Chi tiêu có tính toán|Bundles of banknotes on a table
+[W]
+income|n|money received from work or other sources|thu nhập|The family's monthly income is small.|A second job can add to a person's income.|Money that is received regularly from work is ____.
+expense|n|money that must be spent on something|khoản chi|Rent is the largest expense for many students.|Travel is an unexpected expense.|An amount of money that has to be paid for something is an ____.
+budget|n|a plan for how money will be spent|ngân sách, kế hoạch chi tiêu|The student draws up a weekly budget.|A clear budget shows where money goes.|A written plan for spending money is a ____.
+savings|n|money kept for later use|tiền tiết kiệm|The couple used their savings to buy a car.|Savings are useful in an emergency.|Money that is kept instead of spent is called ____.
+debt|n|money that is owed to someone|món nợ|The man is still paying off a large debt.|Careless spending can lead to debt.|Money that must be paid back is a ____.
+loan|n|money borrowed that must be returned|khoản vay|The bank gave the farmer a loan.|A student loan helps to pay for university.|A sum of money borrowed from a bank is a ____.
+interest|n|extra money paid for borrowing or earned on savings|tiền lãi|The bank pays interest on deposits.|Credit cards often charge high interest.|The extra money charged on borrowed money is ____.
+investment|n|money put into something to gain more|khoản đầu tư|Buying shares is a risky investment.|Education is a valuable investment.|Money used in order to earn more in the future is an ____.
+bill|n|a paper showing money that must be paid|hoá đơn|The electricity bill is higher in summer.|Customers can pay each bill online.|A written statement of money owed for a service is a ____.
+salary|n|fixed money paid to an employee each month|lương|The new job offers a higher salary.|Part of the salary goes into savings.|The fixed amount an employee receives each month is a ____.
+afford|v|to have enough money to pay for something|đủ khả năng chi trả|Many young couples cannot afford a house.|The school cannot afford new computers.|To have enough money to buy something is to be able to ____ it.
+spend|v|to use money to pay for things|chi tiêu|Teenagers often spend money on clothes.|Families spend more during Tet.|To use money to buy things is to ____ it.
+earn|v|to receive money for work|kiếm được|Some students earn money by teaching.|Nurses earn a modest wage.|To get money in return for work is to ____ it.
+impulsive|adj|done suddenly without careful thought|bốc đồng|Impulsive buying wastes money.|An impulsive shopper rarely compares prices.|A person who buys things suddenly without thinking is ____.
+financial|adj|connected with money|thuộc tài chính|The family is having financial problems.|Banks offer financial advice.|Matters that are connected with money are ____ matters.
+[C]
+make ends meet|to have just enough money to live|trang trải cuộc sống|Some workers struggle to make ends meet.|Two jobs help the family to make ends meet.|To have just enough money for basic needs is to ____.
+save up|to keep money for a particular purpose|dành dụm|Children can save up for a bicycle.|The couple save up for a new house.|To keep money little by little for a goal is to ____.
+pocket money|money that parents give to children|tiền tiêu vặt|The boy receives pocket money every week.|Pocket money teaches children to choose.|Small sums that parents give a child to spend are ____.
+cost of living|the money needed for everyday needs|chi phí sinh hoạt|The cost of living is high in big cities.|Wages have not kept up with the cost of living.|The amount needed to pay for food and housing is the ____.
+credit card|a card used to buy now and pay later|thẻ tín dụng|A credit card is convenient but risky.|The hotel accepts every credit card.|A plastic card that allows people to pay later is a ____.
+[X]
+emergencies|những tình huống khẩn cấp
+goals|các mục tiêu
+advertisements|quảng cáo
+habits|các thói quen
+[P]
+Few schools teach pupils how to manage money, yet it is a skill that everyone needs.|Ít trường dạy học sinh cách quản lý tiền, dù đó là kỹ năng ai cũng cần.
+The first step is to make a *budget* that compares *income*, such as a *salary* or pocket money, with each regular *expense*.|Bước đầu tiên là lập *kế hoạch chi tiêu*, so sánh *thu nhập*, như *lương* hay tiền tiêu vặt, với từng *khoản chi* thường xuyên.
+Food, rent and every other *bill* should be paid first.|Ăn uống, tiền nhà và mọi *hoá đơn* khác nên được trả trước.
+When the cost of living rises, some families find it hard to make ends meet, so careful planning is even more important.|Khi chi phí sinh hoạt tăng, một số gia đình khó trang trải cuộc sống, nên việc tính toán cẩn thận càng quan trọng.
+It is also wise to save up for ~goals~ and for ~emergencies~.|Cũng nên dành dụm cho ~các mục tiêu~ và ~tình huống khẩn cấp~.
+*Savings* in a bank earn *interest*, and a sensible *investment* may grow over many years.|*Tiền tiết kiệm* gửi ngân hàng sinh ra *tiền lãi*, và một *khoản đầu tư* khôn ngoan có thể lớn lên qua nhiều năm.
+The danger lies in *impulsive* shopping.|Mối nguy nằm ở việc mua sắm *bốc đồng*.
+Attractive ~advertisements~ encourage people to *spend* more than they *earn*.|~Quảng cáo~ hấp dẫn khuyến khích người ta *chi tiêu* nhiều hơn số họ *kiếm được*.
+A credit card makes this easy because payment comes later.|Thẻ tín dụng khiến việc này thật dễ vì tiền được trả sau.
+Soon a small *debt* can become a serious *financial* problem, especially if a second *loan* is taken to repay the first.|Chẳng bao lâu một *món nợ* nhỏ có thể thành vấn đề *tài chính* nghiêm trọng, nhất là khi vay thêm *khoản* thứ hai để trả khoản đầu.
+Good ~habits~ should start early.|~Thói quen~ tốt nên bắt đầu từ sớm.
+Children who learn to wait before buying are more likely to *afford* what they truly need as adults.|Trẻ học được cách chờ trước khi mua sẽ có nhiều khả năng *đủ tiền mua* những thứ thực sự cần khi trưởng thành.
+Keeping a short record of daily spending for one month is a useful exercise.|Ghi chép ngắn gọn chi tiêu hằng ngày trong một tháng là một bài tập hữu ích.
+It often shows that many small purchases, such as drinks and snacks, take a surprisingly large share of the total.|Nó thường cho thấy nhiều khoản mua nhỏ, như đồ uống và đồ ăn vặt, chiếm phần lớn đến bất ngờ trong tổng chi.
+[TF]
+Most schools give lessons on managing money.|FALSE|“Few schools teach pupils how to manage money”
+Money kept in a bank can produce interest.|TRUE|“Savings in a bank earn interest”
+Advertisements can lead people to overspend.|TRUE|“encourage people to spend more than they earn”
+Adults use credit cards more often than cash.|NOT GIVEN|Bài không so sánh thẻ và tiền mặt.
+Parents should give children more pocket money each year.|NOT GIVEN|Bài không nói nên tăng tiền tiêu vặt.
+[R]
+{"type":"short","items":[["Which written plan compares income with expenses?","budget","“make a budget that compares income … with each regular expense”"],["In addition to emergencies, what should people save up for?","goals","“save up for goals and for emergencies”"],["What kind of shopping is described as a danger?","impulsive","“The danger lies in impulsive shopping”"],["Which card makes overspending easy?","credit","“A credit card makes this easy”"],["What should start early?","habits","“Good habits should start early”"]]}
+[MC]
+income|expense;debt;bill
+budget|salary;loan;bill
+savings|debt;expense;bill
+loan|salary;saving;budget
+interest|income;budget;salary
+bill|loan;salary;budget
+impulsive|careful;financial;generous
+make ends meet|make a fortune;take out a loan;open an account
+save up|pay back;give away;cut down
+pocket money|credit card;student loan;monthly rent
+[F]
+A young worker with a small {salary} needs a {budget}. Each {bill} and other {expense} should be written down. Any money left can go into {savings}, which earn interest. It is safer not to buy on a {credit card}, because a {debt} can grow fast. With patience, a person can {save up} and {afford} a motorbike without a {loan}.
+[WR]
+income / family|A second job can raise the family income.
+expense / reduce|Cooking at home helps to reduce every expense.
+budget / plan|A simple budget helps to plan monthly spending.
+savings / emergency|Savings are very useful in an emergency.
+debt / avoid|Careful shoppers try to avoid debt.
+loan / bank|Many students take a loan from a bank.
+interest / high|The interest on this card is very high.
+investment / future|Education is an investment in the future.
+salary / increase|Hard work may increase a person's salary.
+afford / house|Young workers often cannot afford a house.
+spend / clothes|Some teenagers spend too much on clothes.
+earn / part-time|Students can earn money from a part-time job.
+impulsive / waste|Impulsive shopping is a waste of money.
+pocket money / child|Pocket money teaches a child to save.
+cost of living / city|The cost of living is high in the city.
+[EV]
+Thu nhập hằng tháng của gia đình còn thấp.|Làm thêm một việc có thể tăng thu nhập.
+Tiền nhà là khoản chi lớn nhất của nhiều sinh viên.|Đi lại là một khoản chi bất ngờ.
+Sinh viên lập kế hoạch chi tiêu hằng tuần.|Một kế hoạch rõ ràng cho thấy tiền đi đâu.
+Đôi vợ chồng dùng tiền tiết kiệm để mua ô tô.|Tiền tiết kiệm rất hữu ích khi khẩn cấp.
+Người đàn ông vẫn đang trả một món nợ lớn.|Tiêu xài bất cẩn có thể dẫn đến nợ nần.
+Ngân hàng cho người nông dân vay một khoản.|Khoản vay sinh viên giúp trang trải học đại học.
+Ngân hàng trả lãi cho tiền gửi.|Thẻ tín dụng thường tính lãi cao.
+Mua cổ phiếu là khoản đầu tư rủi ro.|Giáo dục là một khoản đầu tư quý giá.
+Hoá đơn tiền điện cao hơn vào mùa hè.|Khách hàng có thể trả hoá đơn qua mạng.
+Công việc mới trả lương cao hơn.|Một phần tiền lương được đưa vào tiết kiệm.
+Nhiều cặp vợ chồng trẻ không đủ tiền mua nhà.|Trường không đủ kinh phí mua máy tính mới.
+Thiếu niên thường tiêu tiền vào quần áo.|Các gia đình chi tiêu nhiều hơn vào dịp Tết.
+Một số sinh viên kiếm tiền bằng việc dạy kèm.|Y tá nhận mức lương khiêm tốn.
+Mua sắm bốc đồng làm phí tiền.|Người mua bốc đồng hiếm khi so sánh giá.
+Gia đình đang gặp khó khăn tài chính.|Ngân hàng có tư vấn tài chính.
+Một số công nhân chật vật trang trải cuộc sống.|Làm hai việc giúp gia đình đủ sống.
+Trẻ có thể dành dụm để mua xe đạp.|Đôi vợ chồng dành dụm mua nhà mới.
+Cậu bé được cho tiền tiêu vặt mỗi tuần.|Tiền tiêu vặt dạy trẻ biết lựa chọn.
+Chi phí sinh hoạt ở thành phố lớn rất cao.|Lương không tăng kịp chi phí sinh hoạt.
+Thẻ tín dụng tiện lợi nhưng rủi ro.|Khách sạn chấp nhận mọi loại thẻ tín dụng.

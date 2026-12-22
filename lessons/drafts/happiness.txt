@@ -1,0 +1,75 @@
+30|happiness|Happiness and Well-being|Hạnh phúc và Sự an lạc|What Makes Life Good|Điều gì làm cuộc sống tốt đẹp|A young woman smiling as she sits on a quiet road
+[W]
+happiness|n|the feeling of being pleased and satisfied|hạnh phúc|Money does not guarantee happiness.|Small things can bring happiness.|A feeling of joy and contentment is ____.
+well-being|n|the state of being healthy and comfortable|sự an lạc, sức khoẻ toàn diện|Exercise improves well-being.|The school cares about pupils’ well-being.|Good physical and mental condition is called ____.
+satisfaction|n|a pleasant feeling when a wish or need is met|sự hài lòng|Helping others brings satisfaction.|The survey measures job satisfaction.|The pleasure of having done something well is ____.
+wealth|n|a large amount of money and property|sự giàu có|The family’s wealth came from trade.|Health matters more than wealth.|Great riches are also called ____.
+stress|n|worry caused by a difficult situation|căng thẳng|Long hours cause stress.|Music can reduce stress.|The pressure felt before an important exam is ____.
+friendship|n|the relationship between friends|tình bạn|A lasting friendship is precious.|The club helps to build friendship.|A close bond between two people who like each other is ____.
+gratitude|n|the feeling of being thankful|lòng biết ơn|The card expressed gratitude.|Gratitude improves relationships.|A thankful feeling for help received is ____.
+optimism|n|the belief that good things will happen|sự lạc quan|The coach is full of optimism.|Optimism helps people to recover.|Expecting a good result shows ____.
+loneliness|n|the sad feeling of being alone|sự cô đơn|Loneliness affects old and young.|Joining a group can ease loneliness.|The unhappiness of having no company is ____.
+purpose|n|the reason for doing something; an aim|mục đích sống|Work can give a sense of purpose.|The purpose of the visit is clear.|A meaningful aim in life gives a person a ____.
+balance|n|a healthy mix of different things|sự cân bằng|A balance between work and rest is vital.|The diet lacks balance.|Giving suitable time to each part of life creates ____.
+relax|v|to rest and become calm|thư giãn|It is important to relax.|Many people relax by gardening.|To stop worrying and rest is to ____.
+appreciate|v|to understand the value of something|trân trọng, thưởng thức|Children learn to appreciate nature.|It is good to appreciate small kindnesses.|To recognise the worth of something is to ____ it.
+volunteer|v|to offer to do something without pay|làm tình nguyện|Students volunteer at weekends.|Many retired people volunteer.|To work for a good cause without payment is to ____.
+fulfil|v|to achieve what was hoped or needed|thực hiện, đáp ứng|The course helps to fulfil a dream.|It takes effort to fulfil an ambition.|To make a promise or hope come true is to ____ it.
+[C]
+quality of life|how good a person’s daily life is|chất lượng cuộc sống|Parks improve the quality of life.|Pollution lowers the quality of life.|Health, safety and free time all affect the ____.
+mental health|the health of the mind|sức khoẻ tinh thần|Sleep is vital for mental health.|The service supports mental health.|A person’s emotional and psychological condition is ____.
+work-life balance|a good division of time between job and private life|cân bằng công việc và cuộc sống|Flexible hours improve work-life balance.|A long commute harms work-life balance.|Having enough time for both career and family is a good ____.
+sense of belonging|the feeling of being accepted by a group|cảm giác thuộc về|Clubs create a sense of belonging.|A new pupil needs a sense of belonging.|Feeling part of a community gives a ____.
+material possessions|things that a person owns|của cải vật chất|Material possessions soon lose their charm.|The flood destroyed many material possessions.|Cars, clothes and gadgets are ____.
+[X]
+surveys|khảo sát
+relationships|các mối quan hệ
+neighbours|hàng xóm
+hobbies|sở thích
+kindness|lòng tốt
+sleep|giấc ngủ
+[P]
+Almost everyone hopes for *happiness*, yet people disagree about where it can be found.|Hầu như ai cũng mong *hạnh phúc*, nhưng người ta không nhất trí về nơi có thể tìm thấy nó.
+*Wealth* certainly helps, because a secure income pays for food, shelter and health care and reduces *stress*.|*Sự giàu có* chắc chắn có ích, vì thu nhập ổn định trả được cái ăn, chỗ ở, y tế và giảm *căng thẳng*.
+Beyond a comfortable level, however, more material possessions add surprisingly little *satisfaction*.|Tuy nhiên, vượt quá mức đủ sống, thêm của cải vật chất chỉ đem lại rất ít *sự hài lòng*.
+~Surveys~ often suggest that close ~relationships~ matter far more.|Các ~khảo sát~ thường cho thấy những ~mối quan hệ~ thân thiết quan trọng hơn nhiều.
+*Friendship*, family and helpful ~neighbours~ give a sense of belonging and protect against *loneliness*.|*Tình bạn*, gia đình và ~hàng xóm~ tốt bụng đem lại cảm giác thuộc về và che chở khỏi *sự cô đơn*.
+Health is another foundation of *well-being*.|Sức khoẻ là một nền tảng khác của *sự an lạc*.
+Regular exercise and enough ~sleep~ support mental health, while a good work-life balance leaves time to *relax* and enjoy ~hobbies~.|Tập luyện đều đặn và ngủ đủ ~giấc~ hỗ trợ sức khoẻ tinh thần, còn cân bằng công việc và cuộc sống để lại thời gian *thư giãn* và theo đuổi ~sở thích~.
+A sense of *purpose* is important too.|Ý thức về *mục đích sống* cũng quan trọng.
+People who *volunteer* or help others through simple acts of ~kindness~ frequently feel that their lives have value.|Những người *làm tình nguyện* hoặc giúp người khác bằng hành động ~tử tế~ giản dị thường thấy đời mình có giá trị.
+Attitude also plays a part.|Thái độ cũng góp phần.
+*Gratitude* and *optimism* encourage people to *appreciate* what they already have.|*Lòng biết ơn* và *sự lạc quan* khuyến khích con người *trân trọng* những gì mình đang có.
+A good quality of life, therefore, depends on *balance* rather than on any single thing, and no one can *fulfil* every wish.|Vì vậy, chất lượng cuộc sống tốt phụ thuộc vào *sự cân bằng* hơn là một điều riêng lẻ nào, và không ai có thể *thực hiện* mọi ước muốn.
+Nor does a happy life have to be free from difficulty, since overcoming a challenge can make people stronger and more confident.|Cuộc sống hạnh phúc cũng không cần phải không có khó khăn, vì vượt qua thử thách có thể khiến con người mạnh mẽ và tự tin hơn.
+Governments can help by providing safe streets, green parks and accessible health services.|Chính phủ có thể giúp bằng cách bảo đảm đường phố an toàn, công viên xanh và dịch vụ y tế dễ tiếp cận.
+[TF]
+A steady income can lower worry.|TRUE|“a secure income … reduces stress”
+Extra possessions bring great satisfaction to people who already live comfortably.|FALSE|“add surprisingly little satisfaction”
+Older people are happier than young people.|NOT GIVEN|Bài không so sánh độ tuổi.
+Helping others can make life feel worthwhile.|TRUE|“feel that their lives have value”
+Most people take up a hobby after retiring.|NOT GIVEN|Bài không nói về nghỉ hưu.
+[MC]
+wealth|stress;loneliness;gratitude
+stress|optimism;friendship;purpose
+gratitude|loneliness;wealth;balance
+loneliness|optimism;satisfaction;friendship
+relax|volunteer;fulfil;replace
+volunteer|relax;commute;retire
+mental health|material possessions;quality of life;health care system
+work-life balance|sense of belonging;material possessions;labour market
+sense of belonging|work-life balance;value for money;living space
+material possessions|mental health;quality of life;natural resources
+[F]
+Good {mental health} is central to the {quality of life}. A sensible {work-life balance} gives adults time to {relax} and to enjoy {friendship}. Joining a local club creates a {sense of belonging}, and those who {volunteer} often gain real {satisfaction}. In contrast, collecting {material possessions} rarely cures {loneliness} or gives life a purpose.
+[WR]
+happiness / money|Money alone cannot buy happiness.
+well-being / improve|Green spaces improve well-being.
+stress / cause|Heavy workloads cause stress.
+friendship / maintain|It takes effort to maintain a friendship.
+gratitude / show|Children should be taught to show gratitude.
+relax / weekend|Many families relax together at the weekend.
+volunteer / community|Young people can volunteer in the community.
+quality of life / raise|Better public services raise the quality of life.
+mental health / look after|It is essential to look after mental health.
+work-life balance / achieve|It is not easy to achieve a good work-life balance.

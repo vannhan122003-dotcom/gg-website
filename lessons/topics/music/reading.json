@@ -1,0 +1,35 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "Quiet background music may help some people to ____.",
+    "concentrate",
+    "“may help some people to concentrate”"
+   ],
+   [
+    "Learning an instrument trains memory and ____.",
+    "patience",
+    "“practise patience and memory”"
+   ],
+   [
+    "A successful performance builds ____.",
+    "confidence",
+    "“builds confidence”"
+   ],
+   [
+    "The words of old songs describe work, love and local ____.",
+    "customs",
+    "“local customs from long ago”"
+   ],
+   [
+    "Recordings today are ____ and easy to find.",
+    "cheap",
+    "“recordings are cheap and easy to find”"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,77 @@
+28|ai|Artificial Intelligence|Trí tuệ nhân tạo|Thinking Machines|Những cỗ máy biết suy nghĩ|A humanoid robot at a robotics competition
+[W]
+algorithm|n|a set of steps that a computer follows to solve a problem|thuật toán|The algorithm sorts the photos.|A search algorithm ranks websites.|A list of instructions that tells a computer what to do is an ____.
+automation|n|the use of machines to do work without people|tự động hoá|Automation has changed car factories.|The firm invests in automation.|When machines do jobs once done by hand, this is ____.
+robot|n|a machine that can do tasks automatically|người máy|The robot carries boxes.|A surgical robot helps doctors.|A machine that can move and work by itself is a ____.
+data|n|facts and figures collected for study|dữ liệu|The system learns from data.|Personal data must be protected.|Information stored and processed by computers is ____.
+software|n|the programs used by a computer|phần mềm|The software is updated often.|New software reads medical images.|The programs that run on a machine are its ____.
+accuracy|n|the quality of being correct|độ chính xác|The tool improves accuracy.|The accuracy of the answer must be checked.|How free from mistakes something is shows its ____.
+privacy|n|the right to keep personal matters secret|quyền riêng tư|Cameras raise privacy concerns.|Users value their privacy.|The right not to have others watch one’s personal life is ____.
+bias|n|an unfair preference for or against something|sự thiên lệch|The system may show bias.|Good design reduces bias.|A tendency to favour one group unfairly is ____.
+efficiency|n|doing something well without wasting time or energy|hiệu suất|Robots increase efficiency.|The new method improves efficiency.|Producing more with less waste shows greater ____.
+assist|v|to help someone do something|hỗ trợ|Software can assist doctors.|Volunteers assist the elderly.|A tool that helps a worker is said to ____ that worker.
+replace|v|to take the place of someone or something|thay thế|Machines may replace some workers.|It is time to replace the old printer.|If a robot does a job instead of a person, it may ____ that person.
+analyse|v|to study something in detail|phân tích|Programs analyse images quickly.|Experts analyse the results.|To examine information carefully is to ____ it.
+predict|v|to say what will happen in the future|dự đoán|Models predict the weather.|It is hard to predict demand.|To say in advance what is likely to happen is to ____ it.
+regulate|v|to control by rules|quản lý bằng quy định|Laws regulate drug testing.|Governments must regulate new technology.|To control an activity with official rules is to ____ it.
+innovation|n|a new idea, method or product|sự đổi mới|Innovation creates new jobs.|The company rewards innovation.|A newly introduced method or device is an ____.
+[C]
+artificial intelligence|computer systems that can do tasks needing human thought|trí tuệ nhân tạo|Artificial intelligence can recognise speech.|Schools now discuss artificial intelligence.|Software that learns and makes decisions is called ____.
+machine learning|the way computers improve by studying examples|học máy|Machine learning needs large amounts of data.|The app uses machine learning.|When a program gets better by studying many examples, this is ____.
+labour market|the supply of workers and jobs|thị trường lao động|The labour market is changing.|Young people enter the labour market.|The relation between jobs offered and people seeking work is the ____.
+decision making|the process of choosing what to do|việc ra quyết định|Data supports decision making.|Fair decision making matters in courts.|Choosing between options is part of ____.
+digital skills|the ability to use computers and technology|kỹ năng số|Workers need digital skills.|The course teaches digital skills.|Knowing how to use software and online tools shows ____.
+[X]
+patients|bệnh nhân
+translation|dịch thuật
+tasks|nhiệm vụ
+retraining|đào tạo lại
+judgement|sự phán đoán
+errors|lỗi sai
+[P]
+Artificial intelligence is no longer a subject for films alone.|Trí tuệ nhân tạo không còn là chuyện chỉ có trong phim.
+It now lives inside phones, hospitals and factories.|Nó nay có mặt trong điện thoại, bệnh viện và nhà máy.
+Through machine learning, a computer studies large amounts of *data* and finds patterns that guide each *algorithm*.|Nhờ học máy, máy tính nghiên cứu lượng lớn *dữ liệu* và tìm ra quy luật dẫn dắt từng *thuật toán*.
+Such *software* can *analyse* medical images, *predict* the weather or provide instant ~translation~.|*Phần mềm* như vậy có thể *phân tích* ảnh y khoa, *dự đoán* thời tiết hoặc ~dịch~ tức thì.
+In many cases it can *assist* doctors and improve *accuracy*, which benefits ~patients~.|Trong nhiều trường hợp nó có thể *hỗ trợ* bác sĩ và nâng cao *độ chính xác*, có lợi cho ~bệnh nhân~.
+Each *innovation* of this kind also raises *efficiency*.|Mỗi *đổi mới* như vậy còn nâng cao *hiệu suất*.
+The same change causes concern.|Chính sự thay đổi ấy cũng gây lo ngại.
+*Automation* may *replace* people who perform repeated ~tasks~, and a *robot* does not ask for rest or a salary.|*Tự động hoá* có thể *thay thế* những người làm ~công việc~ lặp đi lặp lại, và một *người máy* không đòi nghỉ hay đòi lương.
+The labour market will therefore reward digital skills and creativity, so ~retraining~ is essential.|Vì vậy thị trường lao động sẽ đề cao kỹ năng số và sự sáng tạo, nên ~đào tạo lại~ là thiết yếu.
+There are other risks.|Còn có những rủi ro khác.
+Systems that collect personal details may threaten *privacy*, and poor information can produce *bias* or serious ~errors~ in decision making.|Hệ thống thu thập thông tin cá nhân có thể đe doạ *quyền riêng tư*, và thông tin kém có thể gây ra *thiên lệch* hoặc ~lỗi~ nghiêm trọng trong việc ra quyết định.
+Governments should *regulate* these tools carefully.|Chính phủ nên *quản lý* các công cụ này cẩn thận.
+Human ~judgement~ must remain at the centre, because a machine cannot be held responsible for its choices.|~Sự phán đoán~ của con người phải giữ vai trò trung tâm, vì máy móc không thể chịu trách nhiệm về lựa chọn của nó.
+Used wisely, this technology can be a valuable partner rather than a rival.|Nếu dùng khôn ngoan, công nghệ này có thể là người cộng sự đáng quý chứ không phải đối thủ.
+Schools and employers have an important part to play, helping people to understand what such systems can and cannot do.|Trường học và người sử dụng lao động có vai trò quan trọng trong việc giúp mọi người hiểu những hệ thống này làm được và không làm được gì.
+Users should also check important information instead of accepting every answer without question.|Người dùng cũng nên kiểm tra thông tin quan trọng thay vì chấp nhận mọi câu trả lời mà không nghi ngờ.
+[TF]
+Computers can learn patterns from large quantities of information.|TRUE|“studies large amounts of data and finds patterns”
+Intelligent software is only used in the film industry.|FALSE|Bài nói nó có trong điện thoại, bệnh viện và nhà máy.
+Robots are cheaper to buy than to repair.|NOT GIVEN|Bài không nói chi phí mua hay sửa.
+Doctors can receive help from this technology.|TRUE|“it can assist doctors”
+Most governments have already passed strict laws.|NOT GIVEN|Bài chỉ nói chính phủ nên quản lý.
+[MC]
+algorithm|privacy;bias;robot
+automation|privacy;accuracy;judgement
+accuracy|bias;privacy;software
+privacy|efficiency;accuracy;automation
+bias|innovation;efficiency;data
+replace|assist;predict;regulate
+predict|replace;repair;donate
+machine learning|labour market;decision making;digital skills
+labour market|machine learning;food chain;solar system
+digital skills|domestic duties;living conditions;decision making
+[F]
+The {labour market} is changing quickly because of {artificial intelligence}. Some routine jobs may disappear through {automation}, while new ones require {digital skills}. A {robot} can {assist} a surgeon, and {software} can support {decision making}. Workers who keep learning are less likely to be left behind. Rules are still needed to protect {privacy} and reduce {bias}.
+[WR]
+algorithm / decide|An algorithm may decide which news people see.
+automation / job|Automation may reduce the number of factory jobs.
+data / collect|Companies collect a great deal of data.
+privacy / protect|Laws are needed to protect privacy.
+assist / teacher|Technology can assist a teacher but cannot do the whole job.
+replace / machine|Some workers fear that a machine will replace them.
+predict / future|Nobody can predict the future with certainty.
+regulate / government|Governments should regulate powerful technology.
+artificial intelligence / change|Artificial intelligence is changing many professions.
+digital skills / learn|Older workers may need to learn digital skills.

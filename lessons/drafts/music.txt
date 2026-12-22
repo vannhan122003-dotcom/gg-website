@@ -1,0 +1,102 @@
+45|music|Music|Âm nhạc|The Sound of Life|Thanh âm của cuộc sống|Hands playing an acoustic guitar
+[W]
+melody|n|a series of notes that forms a tune|giai điệu|The song has a simple melody.|The melody is easy to remember.|The main tune of a song is its ____.
+rhythm|n|a regular repeated pattern of sounds|nhịp điệu|The dancers follow the rhythm of the drums.|Children clap to the rhythm.|The regular beat in music is its ____.
+lyrics|n|the words of a song|lời bài hát|The lyrics describe life in the countryside.|Many fans know all the lyrics.|The words that are sung in a song are the ____.
+instrument|n|an object used to make music|nhạc cụ|The dan bau is a Vietnamese instrument.|Each pupil learns to play one instrument.|An object such as a piano or guitar is a musical ____.
+composer|n|a person who writes music|nhạc sĩ, người soạn nhạc|The composer wrote music for films.|The concert honours a famous composer.|A person who writes pieces of music is a ____.
+orchestra|n|a large group of musicians who play together|dàn nhạc|The orchestra performs twice a month.|The boy plays the violin in the school orchestra.|A large group playing many instruments together is an ____.
+concert|n|a public performance of music|buổi hoà nhạc|Tickets for the concert sold out quickly.|The city holds a free concert in the park.|A live musical performance for an audience is a ____.
+performance|n|the act of singing, playing or acting before people|buổi biểu diễn, phần trình diễn|The singer gave a moving performance.|The evening performance begins at eight.|Playing or singing in front of an audience is a ____.
+genre|n|a particular style of art or music|thể loại|Jazz is a genre with a long history.|Young listeners enjoy more than one genre.|A particular type or style of music is a ____.
+mood|n|the way a person feels at a certain time|tâm trạng|Lively songs can improve a person's mood.|The soft light creates a calm mood.|The way a person is feeling is their ____.
+compose|v|to write a piece of music|sáng tác|The student hopes to compose songs.|It took a year to compose the work.|To write a new piece of music is to ____ it.
+perform|v|to sing, play or act for an audience|biểu diễn|The band will perform on Saturday.|Children perform folk songs at the festival.|To sing or play before an audience is to ____.
+inspire|v|to give someone the wish to do something|truyền cảm hứng|Great musicians inspire young players.|The sea may inspire a new song.|To fill someone with the wish to create is to ____ them.
+traditional|adj|following customs of the past|truyền thống|The group plays traditional music.|The singers wear traditional dress.|Music passed on from the past is ____ music.
+popular|adj|liked by many people|được yêu thích|Pop songs are popular with teenagers.|The festival has become very popular.|Something that many people enjoy is ____.
+[C]
+live music|music performed in front of listeners|nhạc sống|The café offers live music at weekends.|Many people prefer live music to recordings.|Music played by performers who are present is ____.
+folk song|a traditional song of a region|dân ca|Grandmothers often sing a folk song to babies.|The folk song tells of rice farming.|A traditional song handed down among ordinary people is a ____.
+background music|music played quietly while people do other things|nhạc nền|Shops use background music to relax customers.|Some students study with background music.|Quiet music that people hear while doing other things is ____.
+play by ear|to play music without reading written notes|chơi đàn theo tai, không cần bản nhạc|A few gifted children can play by ear.|The old guitarist learned to play by ear.|To play a tune after only hearing it is to ____.
+lift one's spirits|to make a person feel happier|làm phấn chấn tinh thần|A cheerful tune can lift one's spirits.|A visit from friends can lift one's spirits.|To make someone feel more cheerful is to ____.
+[X]
+memory|trí nhớ
+recordings|bản thu âm
+headphones|tai nghe
+lessons|bài học
+[P]
+Music is found in every culture.|Âm nhạc có mặt trong mọi nền văn hoá.
+A parent sings a folk song to a baby, a large *orchestra* plays in a city hall, and teenagers listen to *popular* songs through ~headphones~.|Cha mẹ hát dân ca ru con, một *dàn nhạc* lớn chơi trong nhà hát thành phố, còn thiếu niên nghe nhạc *thịnh hành* qua ~tai nghe~.
+Whatever the *genre*, a clear *melody* and a strong *rhythm* can change the *mood* of listeners within seconds.|Dù *thể loại* nào, một *giai điệu* rõ ràng và *nhịp điệu* mạnh mẽ có thể đổi *tâm trạng* người nghe chỉ trong vài giây.
+Cheerful tunes lift one's spirits, while quiet background music may help some people to concentrate.|Những điệu nhạc vui làm phấn chấn tinh thần, còn nhạc nền êm dịu có thể giúp một số người tập trung.
+Music also supports learning.|Âm nhạc còn hỗ trợ việc học.
+Children who study an *instrument* practise patience and ~memory~.|Trẻ học *nhạc cụ* được rèn tính kiên nhẫn và ~trí nhớ~.
+Some can play by ear, but most need regular ~lessons~.|Một số em chơi đàn theo tai được, nhưng đa số cần ~bài học~ đều đặn.
+Later they may *compose* their own pieces or *perform* at a school *concert*.|Sau này các em có thể tự *sáng tác* hoặc *biểu diễn* ở *buổi hoà nhạc* của trường.
+A successful *performance* builds confidence.|Một *phần trình diễn* thành công xây dựng sự tự tin.
+Songs preserve history too.|Bài hát còn lưu giữ lịch sử.
+The *lyrics* of *traditional* music describe work, love and local customs from long ago.|*Lời* của nhạc *truyền thống* kể về lao động, tình yêu và phong tục địa phương từ thuở xưa.
+Today, ~recordings~ are cheap and easy to find, yet live music still offers a special experience.|Ngày nay, ~bản thu âm~ vừa rẻ vừa dễ tìm, nhưng nhạc sống vẫn đem lại trải nghiệm đặc biệt.
+Watching a gifted singer or *composer* can *inspire* a new generation to make music of its own.|Xem một ca sĩ hay *nhạc sĩ* tài năng có thể *truyền cảm hứng* cho thế hệ mới tạo ra âm nhạc của riêng mình.
+People do not need to be experts to enjoy it.|Không cần là chuyên gia mới thưởng thức được âm nhạc.
+Singing with friends, joining a choir or simply listening with full attention can reduce stress and bring people of different ages together.|Hát cùng bạn bè, tham gia hợp xướng hay chỉ đơn giản là chăm chú lắng nghe đều có thể giảm căng thẳng và gắn kết những người khác lứa tuổi.
+[TF]
+Music exists in all cultures.|TRUE|“Music is found in every culture”
+Music can change how listeners feel very quickly.|TRUE|“change the mood of listeners within seconds”
+Most children are able to play without any lessons.|FALSE|“most need regular lessons”
+Classical music helps concentration more than pop.|NOT GIVEN|Bài không so sánh thể loại.
+Concert tickets are more expensive than before.|NOT GIVEN|Bài không nói về giá vé.
+[R]
+{"type":"completion","items":[["Quiet background music may help some people to ____.","concentrate","“may help some people to concentrate”"],["Learning an instrument trains memory and ____.","patience","“practise patience and memory”"],["A successful performance builds ____.","confidence","“builds confidence”"],["The words of old songs describe work, love and local ____.","customs","“local customs from long ago”"],["Recordings today are ____ and easy to find.","cheap","“recordings are cheap and easy to find”"]]}
+[MC]
+melody|rhythm;lyrics;genre
+lyrics|melody;rhythm;instrument
+composer|audience;listener;orchestra
+orchestra|composer;concert;instrument
+genre|mood;lyrics;concert
+mood|genre;rhythm;performance
+compose|perform;record;repeat
+folk song|film score;national anthem;advertising jingle
+background music|live concert;folk dance;school choir
+play by ear|read aloud;write down;learn by heart
+[F]
+A school {concert} gives pupils a chance to {perform}. One plays an {instrument}, and the {orchestra} follows the {rhythm}. A choir sings a {folk song} with beautiful {lyrics}. Such {live music} can {lift one's spirits} and {inspire} others to compose.
+[WR]
+melody / remember|A pleasant melody is easy to remember.
+rhythm / dance|A fast rhythm makes people want to dance.
+lyrics / meaning|The lyrics give a song its meaning.
+instrument / practise|Learners need to practise an instrument every day.
+composer / famous|The composer became famous at a young age.
+orchestra / play|The orchestra plays in a large hall.
+concert / ticket|Students can buy a cheap concert ticket.
+performance / audience|The audience enjoyed the performance.
+genre / favourite|Jazz is the favourite genre of many adults.
+mood / song|A cheerful song can improve a bad mood.
+perform / stage|Young singers perform on a small stage.
+inspire / musician|A great teacher can inspire a young musician.
+traditional / preserve|Young people can help to preserve traditional music.
+live music / experience|Live music offers an exciting experience.
+folk song / village|The folk song describes life in a village.
+[EV]
+Bài hát có giai điệu đơn giản.|Giai điệu này rất dễ nhớ.
+Các vũ công nhảy theo nhịp trống.|Trẻ em vỗ tay theo nhịp.
+Lời bài hát miêu tả cuộc sống ở nông thôn.|Nhiều người hâm mộ thuộc hết lời.
+Đàn bầu là một nhạc cụ của Việt Nam.|Mỗi học sinh học chơi một nhạc cụ.
+Nhạc sĩ đã viết nhạc cho phim.|Buổi hoà nhạc tôn vinh một nhạc sĩ nổi tiếng.
+Dàn nhạc biểu diễn hai lần mỗi tháng.|Cậu bé chơi vĩ cầm trong dàn nhạc của trường.
+Vé hoà nhạc bán hết rất nhanh.|Thành phố tổ chức buổi hoà nhạc miễn phí trong công viên.
+Ca sĩ đã có phần trình diễn đầy xúc động.|Buổi diễn tối bắt đầu lúc tám giờ.
+Jazz là thể loại có lịch sử lâu đời.|Người nghe trẻ thích nhiều hơn một thể loại.
+Những bài hát sôi động có thể làm tâm trạng tốt lên.|Ánh đèn dịu tạo không khí êm đềm.
+Sinh viên ấy mong được sáng tác ca khúc.|Phải mất một năm để viết xong tác phẩm.
+Ban nhạc sẽ biểu diễn vào thứ Bảy.|Trẻ em hát dân ca tại lễ hội.
+Các nhạc công lớn truyền cảm hứng cho người chơi trẻ.|Biển cả có thể gợi cảm hứng cho một bài hát mới.
+Nhóm chơi nhạc truyền thống.|Các ca sĩ mặc trang phục truyền thống.
+Nhạc pop được thiếu niên yêu thích.|Lễ hội đã trở nên rất được ưa chuộng.
+Quán cà phê có nhạc sống vào cuối tuần.|Nhiều người thích nhạc sống hơn bản thu âm.
+Bà thường hát dân ca ru cháu.|Bài dân ca kể về nghề trồng lúa.
+Cửa hàng mở nhạc nền để khách thoải mái.|Một số sinh viên vừa học vừa nghe nhạc nền.
+Một vài trẻ có năng khiếu có thể chơi đàn theo tai.|Người nghệ sĩ ghi-ta già học chơi theo lối nghe rồi đánh.
+Một giai điệu vui có thể làm người ta phấn chấn.|Bạn bè đến thăm có thể làm tinh thần vui lên.

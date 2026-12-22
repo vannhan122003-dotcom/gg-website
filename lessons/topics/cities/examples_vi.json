@@ -1,0 +1,82 @@
+{
+ "urbanisation": [
+  "Đô thị hóa đã làm thay đổi diện mạo đất nước.",
+  "Đô thị hóa nhanh gây áp lực lên các dịch vụ."
+ ],
+ "population": [
+  "Thành phố có dân số chín triệu người.",
+  "Dân số thế giới vẫn đang tăng."
+ ],
+ "migration": [
+  "Làn sóng di cư từ nông thôn ra thành phố đang gia tăng.",
+  "Nghiên cứu xem xét tình trạng di cư giữa các tỉnh."
+ ],
+ "housing": [
+  "Thành phố cần thêm nhà ở giá rẻ.",
+  "Nhà ở tồi tàn có thể ảnh hưởng xấu đến sức khỏe trẻ em."
+ ],
+ "resident": [
+  "Mọi cư dân đều có quyền được dùng nước sạch.",
+  "Một cư dân địa phương đã phàn nàn về tiếng ồn."
+ ],
+ "suburb": [
+  "Nhiều gia đình chuyển ra ngoại ô để có thêm không gian.",
+  "Khu ngoại ô mới có trường học và chợ riêng."
+ ],
+ "skyscraper": [
+  "Ngân hàng đang xây một tòa nhà chọc trời ở trung tâm.",
+  "Từ đỉnh tòa nhà chọc trời có thể nhìn thấy toàn thành phố."
+ ],
+ "amenity": [
+  "Hồ bơi là một tiện ích được ưa chuộng.",
+  "Khu vực này thiếu cả một tiện ích cơ bản."
+ ],
+ "slum": [
+  "Hàng nghìn người sống trong khu ổ chuột bên sông.",
+  "Chính phủ dự định cải tạo khu ổ chuột."
+ ],
+ "densely": [
+  "Singapore là một quốc gia có mật độ dân số cao.",
+  "Những ngọn đồi được cây cối bao phủ dày đặc."
+ ],
+ "rural": [
+  "Trường học ở nông thôn thường có ít giáo viên hơn.",
+  "Nhiều gia đình nông thôn sống nhờ vào nghề nông."
+ ],
+ "urban": [
+  "Cuộc sống đô thị có thể hối hả và ồn ào.",
+  "Hầu hết việc làm mới đều ở khu vực đô thị."
+ ],
+ "sanitation": [
+  "Hệ thống vệ sinh tốt giúp ngăn ngừa bệnh tật.",
+  "Ngôi làng vẫn thiếu hệ thống vệ sinh đạt chuẩn."
+ ],
+ "expansion": [
+  "Việc mở rộng thành phố đã lấn mất đất nông nghiệp.",
+  "Sân bay đang lên kế hoạch cho một đợt mở rộng lớn."
+ ],
+ "overpopulation": [
+  "Dân số quá đông có thể dẫn đến thiếu nước.",
+  "Một số chuyên gia coi tình trạng quá tải dân số là mối đe dọa."
+ ],
+ "cost of living": [
+  "Chi phí sinh hoạt ở thành phố lớn cao hơn.",
+  "Giá thuê nhà tăng làm chi phí sinh hoạt tăng."
+ ],
+ "quality of life": [
+  "Công viên cây xanh cải thiện chất lượng cuộc sống.",
+  "Thu nhập cao không phải lúc nào cũng đồng nghĩa với chất lượng sống tốt."
+ ],
+ "green space": [
+  "Kế hoạch bảo vệ mọi mảng xanh trong quận.",
+  "Trẻ em cần không gian xanh để vui chơi ngoài trời."
+ ],
+ "employment opportunities": [
+  "Các nhà máy tạo ra cơ hội việc làm.",
+  "Người trẻ chuyển đi để tìm kiếm cơ hội việc làm."
+ ],
+ "urban planning": [
+  "Quy hoạch đô thị tốt giúp giảm giao thông.",
+  "Trường đại học có ngành quy hoạch đô thị."
+ ]
+}

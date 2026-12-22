@@ -1,0 +1,82 @@
+{
+ "nutrition": [
+  "Dinh dưỡng tốt rất quan trọng đối với trẻ đang lớn.",
+  "Khóa học dạy những kiến thức cơ bản về dinh dưỡng."
+ ],
+ "obesity": [
+  "Béo phì làm tăng nguy cơ mắc bệnh tim.",
+  "Béo phì ở trẻ em đang gia tăng tại nhiều thành phố."
+ ],
+ "disease": [
+  "Bệnh tim là một nguyên nhân gây tử vong hàng đầu.",
+  "Nước sạch giúp ngăn chặn sự lây lan của bệnh tật."
+ ],
+ "prevention": [
+  "Phòng bệnh thường ít tốn kém hơn chữa bệnh.",
+  "Rửa tay rất quan trọng trong việc phòng bệnh."
+ ],
+ "treatment": [
+  "Điều trị sớm làm tăng khả năng hồi phục.",
+  "Phương pháp điều trị mới có ít tác dụng phụ."
+ ],
+ "symptom": [
+  "Sốt cao là triệu chứng thường gặp của bệnh cúm.",
+  "Mệt mỏi có thể là triệu chứng của nhiều bệnh."
+ ],
+ "vaccination": [
+  "Tiêm chủng đã cứu sống hàng triệu người.",
+  "Trẻ nhỏ được tiêm chủng miễn phí."
+ ],
+ "infection": [
+  "Vết thương bẩn có thể dẫn đến nhiễm trùng.",
+  "Bệnh truyền nhiễm lây lan nhanh khắp trường học."
+ ],
+ "immunity": [
+  "Ngủ đủ giấc giúp duy trì khả năng miễn dịch tự nhiên.",
+  "Vắc-xin giúp cơ thể miễn dịch với một số bệnh."
+ ],
+ "epidemic": [
+  "Dịch cúm đã khiến nhiều trường học phải đóng cửa.",
+  "Các bác sĩ hành động nhanh để khống chế dịch bệnh."
+ ],
+ "hygiene": [
+  "Vệ sinh kém có thể làm lây lan vi trùng.",
+  "Người làm thực phẩm phải tuân thủ nghiêm ngặt quy tắc vệ sinh."
+ ],
+ "sedentary": [
+  "Lối sống ít vận động có thể gây hại cho tim.",
+  "Công việc văn phòng thường ít vận động."
+ ],
+ "stress": [
+  "Làm việc nhiều giờ có thể gây căng thẳng.",
+  "Âm nhạc có thể giúp giảm căng thẳng."
+ ],
+ "healthcare": [
+  "Đất nước cung cấp dịch vụ chăm sóc sức khỏe miễn phí cho trẻ em.",
+  "Chi phí y tế tăng khi con người già đi."
+ ],
+ "longevity": [
+  "Nhật Bản nổi tiếng vì người dân sống thọ.",
+  "Chế độ ăn lành mạnh gắn liền với tuổi thọ cao."
+ ],
+ "a balanced diet": [
+  "Chế độ ăn cân bằng gồm trái cây và rau củ.",
+  "Trẻ em cần chế độ ăn cân bằng để phát triển tốt."
+ ],
+ "regular exercise": [
+  "Tập thể dục đều đặn giúp tim khỏe mạnh.",
+  "Bác sĩ khuyên mọi lứa tuổi nên tập thể dục đều đặn."
+ ],
+ "mental health": [
+  "Tình bạn có lợi cho sức khỏe tinh thần.",
+  "Nhà trường thuê chuyên viên tư vấn để hỗ trợ sức khỏe tinh thần."
+ ],
+ "life expectancy": [
+  "Tuổi thọ trung bình đã tăng ở hầu hết các nước.",
+  "Nước sạch đã làm tuổi thọ trung bình tăng đáng kể."
+ ],
+ "take precautions": [
+  "Du khách nên đề phòng muỗi đốt.",
+  "Các phòng thí nghiệm áp dụng biện pháp phòng ngừa khi xử lý vi trùng."
+ ]
+}

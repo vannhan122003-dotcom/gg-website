@@ -1,0 +1,76 @@
+11|globalisation|Globalisation|Toàn cầu hoá|A Connected World|Một thế giới kết nối|A container ship being loaded at a port
+[W]
+globalisation|n|the growing links between countries through trade, money and ideas|toàn cầu hoá|Globalisation has changed the way people shop.|The effects of globalisation are widely debated.|The process by which the world’s economies become closely linked is called ____.
+trade|n|the buying and selling of goods between people or countries|thương mại|International trade has grown quickly.|The two countries signed an agreement on trade.|The port is busy because of ____ with Asia.
+export|v|to sell goods to another country|xuất khẩu|Vietnam is able to export large amounts of coffee.|Many firms export clothes to Europe.|The farmers hope to ____ their fruit to Japan.
+import|v|to buy goods from another country|nhập khẩu|Some countries import most of their oil.|The shop wants to import fresh cheese from France.|A country that cannot grow enough wheat has to ____ it.
+economy|n|the system of production and money in a country|nền kinh tế|Tourism is important to the local economy.|A strong economy creates jobs.|The sale of rice plays a large part in the ____ of the region.
+investment|n|money put into a business in order to make a profit|đầu tư|Foreign investment has built many factories.|Education is a good investment.|The new plant was built with ____ from overseas.
+manufacture|v|to make goods in large quantities using machines|sản xuất, chế tạo|These companies manufacture mobile phones.|It is cheaper to manufacture toys in some countries.|The factory can ____ two thousand bicycles a week.
+market|n|the people or area to which goods can be sold|thị trường|Asia is a huge market for cars.|The firm wants to enter a new market.|A product must be tested before it goes on the ____.
+competition|n|the effort to do better than others who sell the same thing|sự cạnh tranh|Competition keeps prices low.|Small shops face strong competition.|When many firms sell similar phones, ____ becomes fierce.
+culture|n|the customs, beliefs and arts of a group of people|văn hoá|Food is an important part of culture.|Films spread one country’s culture to another.|Traditional dress reflects the ____ of a nation.
+identity|n|the qualities that make a person or group different from others|bản sắc|Language is central to national identity.|Young people often search for their identity.|Local festivals help a village to keep its own ____.
+consumption|n|the use of goods, energy or food|sự tiêu thụ|The consumption of fast food has increased.|The city aims to reduce energy consumption.|Higher incomes usually lead to greater ____.
+tariff|n|a tax on goods brought into a country|thuế nhập khẩu|The government raised the tariff on steel.|A lower tariff makes foreign goods cheaper.|A tax charged on imported cars is called a ____.
+multinational|adj|operating in several countries|đa quốc gia|The graduate joined a multinational bank.|Multinational firms employ millions of people.|A ____ company has offices in many countries.
+interdependent|adj|needing each other|phụ thuộc lẫn nhau|The two economies are interdependent.|All living things in a forest are interdependent.|Countries that rely on one another for goods are ____.
+[C]
+free trade|trade without extra taxes or limits|thương mại tự do|Free trade can reduce prices.|The region has a free trade agreement.|When goods cross borders with no extra taxes, this is ____.
+supply chain|all the steps needed to make and deliver a product|chuỗi cung ứng|A flood can break the supply chain.|The company checks every part of its supply chain.|From raw cotton to the finished shirt, each stage is part of the ____.
+developing country|a country that is still building its industry and wealth|nước đang phát triển|A developing country may need foreign capital.|Cheap internet can help a developing country.|A nation with a growing but still low level of income is a ____.
+standard of living|the level of money and comfort that people have|mức sống|The standard of living has risen.|Better jobs improve the standard of living.|Good housing and regular income raise the ____.
+have access to|to be able to get or use something|được tiếp cận|Most families now have access to the internet.|Rural children should have access to good schools.|Thanks to imports, shoppers ____ fruit all year round.
+[X]
+borders|biên giới
+containers|công-ten-nơ
+wages|tiền lương
+disruption|sự gián đoạn
+policies|chính sách
+goods|hàng hoá
+[P]
+Over the past few decades, *globalisation* has drawn the countries of the world closer together.|Trong vài thập kỷ qua, *toàn cầu hoá* đã kéo các nước trên thế giới lại gần nhau hơn.
+~Goods~, money and ideas now cross ~borders~ with remarkable speed.|~Hàng hoá~, tiền bạc và ý tưởng nay đi qua ~biên giới~ với tốc độ đáng kinh ngạc.
+A phone may be designed in one country, and factories in another may *manufacture* it from parts that several others *export*.|Một chiếc điện thoại có thể được thiết kế ở nước này, còn nhà máy ở nước khác *sản xuất* nó từ linh kiện do nhiều nước khác *xuất khẩu*.
+This long supply chain makes economies *interdependent*.|Chuỗi cung ứng dài này khiến các nền kinh tế *phụ thuộc lẫn nhau*.
+The benefits can be considerable.|Lợi ích có thể rất đáng kể.
+Free *trade* and foreign *investment* often create jobs, especially in a developing country, and raise the standard of living.|*Thương mại* tự do và *đầu tư* nước ngoài thường tạo việc làm, nhất là ở nước đang phát triển, và nâng cao mức sống.
+Shoppers have access to a wider choice, and *competition* keeps prices low.|Người mua sắm được tiếp cận nhiều lựa chọn hơn, và *cạnh tranh* giữ giá ở mức thấp.
+However, the gains are not shared equally.|Tuy nhiên, lợi ích không được chia đều.
+*Multinational* companies may move production to places where ~wages~ are low, leaving workers elsewhere without jobs.|Các công ty *đa quốc gia* có thể chuyển sản xuất đến nơi ~tiền lương~ thấp, khiến lao động ở nơi khác mất việc.
+A ~disruption~ in one *market* can also damage an *economy* far away.|Một sự ~gián đoạn~ ở một *thị trường* cũng có thể gây thiệt hại cho một *nền kinh tế* ở rất xa.
+Some governments respond with a *tariff* on the products that they *import*.|Một số chính phủ đáp lại bằng *thuế* đánh vào sản phẩm mà họ *nhập khẩu*.
+Critics also worry that the same brands and patterns of *consumption* are replacing local *culture* and weakening national *identity*.|Những người phê phán cũng lo rằng các thương hiệu và thói quen *tiêu dùng* giống nhau đang thay thế *văn hoá* địa phương và làm yếu *bản sắc* dân tộc.
+Sensible ~policies~ should therefore welcome international links while protecting the people who are most exposed to change.|Vì vậy, các ~chính sách~ hợp lý nên đón nhận liên kết quốc tế đồng thời bảo vệ những người dễ bị ảnh hưởng nhất bởi thay đổi.
+Training schemes, for example, can help people to move into new kinds of work when an older industry declines.|Chẳng hạn, các chương trình đào tạo có thể giúp người lao động chuyển sang công việc mới khi một ngành cũ suy giảm.
+Schools and families can also help young people to value their own traditions while learning about others.|Trường học và gia đình cũng có thể giúp người trẻ trân trọng truyền thống của mình trong khi tìm hiểu về các nền văn hoá khác.
+[TF]
+Modern products are sometimes made with parts from several countries.|TRUE|“from parts that several others export”
+Foreign investment always leads to lower wages.|FALSE|Bài nói đầu tư thường tạo việc làm và nâng cao mức sống.
+Multinational companies pay more tax than local firms.|NOT GIVEN|Bài không nói về thuế của công ty.
+Problems in one market can affect distant economies.|TRUE|“can also damage an economy far away”
+Most people prefer local brands to foreign ones.|NOT GIVEN|Bài không nói người ta thích thương hiệu nào hơn.
+[MC]
+globalisation|consumption;identity;tariff
+export|import;persuade;borrow
+tariff|trade;salary;investment
+multinational|rural;juvenile;sedentary
+interdependent|overcrowded;redundant;misleading
+identity|consumption;competition;investment
+competition|identity;consumption;culture
+free trade|supply chain;standard of living;developing country
+supply chain|free trade;standard of living;developing country
+standard of living|supply chain;free trade;developing country
+[F]
+A small {developing country} can gain a great deal from {globalisation}. Local firms can sell coffee abroad, and this {trade} brings money into the {economy}. Foreign {investment} may pay for new factories, so the {standard of living} rises. Families also {have access to} cheaper goods. On the other hand, strong {competition} can close small businesses, one broken link in the {supply chain} can stop production, and imported films may weaken local {culture}.
+[WR]
+globalisation / affect|Globalisation affects the daily life of almost everyone.
+export / rice|Vietnam exports large quantities of rice.
+import / oil|Many countries import oil from the Middle East.
+economy / depend|The local economy depends on tourism.
+investment / job|Foreign investment can create thousands of jobs.
+competition / price|Competition between companies often lowers prices.
+culture / influence|Western culture has a strong influence on young people.
+identity / preserve|Every nation should preserve its identity.
+free trade / benefit|Free trade can benefit both buyers and sellers.
+standard of living / improve|Economic growth can improve the standard of living.

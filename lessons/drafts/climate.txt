@@ -1,0 +1,82 @@
+5|climate|Environment and Climate Change|Môi trường và Biến đổi khí hậu|A Warming World|Một thế giới đang nóng lên|Dry, cracked soil during a drought
+[W]
+climate|n|the usual weather of a place over many years|khí hậu|The climate of the Mekong Delta is hot and humid.|Scientists study how the climate is changing.|Deserts have a very dry ____.
+temperature|n|how hot or cold something is|nhiệt độ|The average temperature of the Earth is rising.|The temperature fell below zero at night.|A thermometer measures the ____ of the air.
+drought|n|a long period with little or no rain|hạn hán|The drought destroyed many crops.|Farmers suffer greatly during a drought.|After months without rain, the region faced a severe ____.
+flood|n|a large amount of water covering dry land|lũ lụt|Heavy rain caused a flood in the valley.|The flood damaged hundreds of homes.|When the river burst its banks, a ____ covered the town.
+glacier|n|a very large, slow-moving mass of ice|sông băng|The glacier has shrunk over the last century.|Water from each glacier feeds the river in summer.|A river of ice high in the mountains is called a ____.
+pollution|n|harmful substances in air, water or land|ô nhiễm|Air pollution is a serious problem in large cities.|Plastic causes pollution in the oceans.|Smoke from factories adds to air ____.
+fossil fuels|n|coal, oil and gas formed long ago underground|nhiên liệu hoá thạch|Burning fossil fuels releases carbon dioxide.|Many countries still depend on fossil fuels for power.|Coal and oil are examples of ____.
+renewable|adj|that will not run out because nature replaces it|tái tạo được|Solar power is a renewable source of energy.|The country is building more renewable energy projects.|Wind is a ____ resource, unlike coal.
+carbon|n|a chemical element found in gases that warm the planet|cac-bon|Forests store large amounts of carbon.|Factories are asked to reduce carbon emissions.|Trees absorb ____ dioxide from the air.
+ecosystem|n|living things and their environment working together|hệ sinh thái|A coral reef is a rich ecosystem.|Pollution can upset the balance of an ecosystem.|A forest, with its plants, animals and soil, forms an ____.
+species|n|a group of animals or plants of the same kind|loài|Many species are losing their homes.|The park protects a rare species of monkey.|The tiger is an endangered ____.
+extinction|n|the disappearance of a kind of living thing forever|sự tuyệt chủng|Hunting has pushed some animals close to extinction.|The extinction of the dodo is well known.|Without protection, the rhino may face ____.
+recycle|v|to treat used things so that they can be used again|tái chế|Many households recycle glass and paper.|It takes less energy to recycle aluminium than to make new metal.|Instead of throwing bottles away, people can ____ them.
+consequence|n|a result of an action, often a bad one|hậu quả|Flooding is one consequence of cutting down forests.|Every choice about energy has a consequence.|Water shortage is a direct ____ of the long dry season.
+heatwave|n|a period of unusually hot weather|đợt nắng nóng|The heatwave lasted for more than a week.|Elderly people are at risk during a heatwave.|Schools closed early because of the extreme ____.
+[C]
+global warming|the rise in the Earth’s temperature|sự nóng lên toàn cầu|Global warming is melting polar ice.|Most scientists agree that human activity causes global warming.|The long-term heating of the planet is known as ____.
+carbon footprint|the amount of carbon gases caused by a person or activity|dấu chân cac-bon|Cycling to work reduces a person’s carbon footprint.|Air travel has a large carbon footprint.|Buying local food can lower a family’s ____.
+rising sea levels|the sea becoming higher over time|mực nước biển dâng|Rising sea levels threaten coastal cities.|Small islands are in danger from rising sea levels.|As ice melts, ____ put low land at risk.
+take action|to do something about a problem|hành động|Governments must take action to protect forests.|It is not too late to take action.|Leaders promised to ____ against illegal logging.
+cut down on|to use or do less of something|cắt giảm|Many families try to cut down on plastic bags.|Factories are being asked to cut down on waste.|To save energy, people can ____ the use of air conditioning.
+[X]
+coastal|ven biển
+solar|(thuộc) mặt trời
+fumes|khói thải
+policies|chính sách
+wildlife|động vật hoang dã
+melting|tan chảy
+[P]
+The Earth’s *climate* has changed before, but the present change is unusually fast.|*Khí hậu* Trái Đất từng thay đổi, nhưng lần này diễn ra nhanh khác thường.
+The burning of *fossil fuels* releases *carbon* dioxide, which traps heat|Việc đốt *nhiên liệu hoá thạch* thải ra khí *cac-bon* đioxit, giữ nhiệt lại
+and raises the average *temperature*.|và làm tăng *nhiệt độ* trung bình.
+This process is known as global warming.|Quá trình này được gọi là sự nóng lên toàn cầu.
+Its effects can already be seen.|Tác động của nó đã hiện rõ.
+A severe *heatwave*, *drought* or *flood* can destroy homes and harvests.|Một *đợt nắng nóng*, *hạn hán* hay *lũ lụt* dữ dội có thể phá huỷ nhà cửa và mùa màng.
+The ~melting~ of each *glacier* adds water to the oceans,|Sự ~tan chảy~ của mỗi *sông băng* đổ thêm nước ra đại dương,
+and rising sea levels threaten ~coastal~ communities.|và mực nước biển dâng đe doạ các cộng đồng ~ven biển~.
+Farmers find it harder to decide when to plant, and food prices may rise after a poor season.|Nông dân khó quyết định thời điểm gieo trồng hơn, và giá thực phẩm có thể tăng sau một vụ mất mùa.
+Nature suffers too.|Thiên nhiên cũng chịu ảnh hưởng.
+When an *ecosystem* is damaged, many a *species* is pushed towards *extinction*.|Khi một *hệ sinh thái* bị tổn hại, nhiều *loài* bị đẩy đến bờ *tuyệt chủng*.
+*Pollution* from traffic ~fumes~ and plastic makes the situation worse,|*Ô nhiễm* từ ~khói thải~ xe cộ và rác nhựa làm tình hình tệ hơn,
+and every *consequence* is difficult to reverse.|và mọi *hậu quả* đều khó đảo ngược.
+It is therefore urgent to take action.|Vì vậy, việc hành động là cấp bách.
+Governments can introduce ~policies~ that support *renewable* energy such as ~solar~ and wind power.|Chính phủ có thể ban hành ~chính sách~ hỗ trợ năng lượng *tái tạo* như điện ~mặt trời~ và điện gió.
+Households can *recycle*, cut down on waste and choose public transport.|Các hộ gia đình có thể *tái chế*, cắt giảm rác thải và chọn phương tiện công cộng.
+Each step reduces a carbon footprint.|Mỗi việc làm đều giảm dấu chân cac-bon.
+Although one person cannot solve the problem alone, millions of small decisions together can make a real difference to future generations.|Dù một người không thể tự giải quyết vấn đề, hàng triệu quyết định nhỏ cộng lại có thể tạo khác biệt thật sự cho các thế hệ tương lai.
+Schools can also teach children why these choices matter for the places where they live.|Trường học cũng có thể dạy trẻ em vì sao những lựa chọn này quan trọng đối với nơi các em sinh sống.
+[TF]
+The climate is now changing unusually quickly.|TRUE|“the present change is unusually fast”
+Carbon dioxide allows heat to escape more easily.|FALSE|Khí cac-bon đioxit giữ nhiệt lại.
+Floods cause more damage than droughts.|NOT GIVEN|Bài không so sánh lũ lụt và hạn hán.
+Damage to ecosystems can endanger species.|TRUE|“many a species is pushed towards extinction”
+Solar power is now cheaper than coal.|NOT GIVEN|Bài không nói về giá điện.
+[S]
+Burning coal, oil and gas causes the planet to warm. Melting ice adds water to the [oceans=đại dương], which puts coastal areas in danger. Damaged ecosystems may lead to the [extinction=tuyệt chủng] of wildlife. Governments should support power from the sun and [wind=gió], and households can [recycle=tái chế] materials. Many small [decisions=quyết định] together can help.
+[MC]
+glacier|drought;species;pollution
+drought|flood;glacier;carbon
+renewable|global;coastal;severe
+ecosystem|consequence;temperature;heatwave
+extinction|temperature;recycle;pollution
+recycle|flood;extinction;pollution
+fossil fuels|species;glaciers;heatwaves
+global warming|carbon footprint;rising sea levels;take action
+carbon footprint|global warming;rising sea levels;take action
+rising sea levels|fossil fuels;carbon footprint;take action
+[F]
+The {climate} of many regions is becoming less stable. During a summer {heatwave}, the {temperature} may stay above forty degrees for days. Elsewhere, sudden rain brings a {flood} that washes away roads. Smoke and chemicals cause {pollution}, which harms many a {species} of bird and fish. Loss of income is one {consequence} for farming families. To help, people can {cut down on} plastic, and firms can use less {carbon}-heavy fuel. Leaders must {take action} before the damage becomes permanent.
+[WR]
+climate / change|The climate is changing faster than before.
+temperature / rise|The average temperature has risen over the last century.
+drought / damage|A long drought can damage rice fields.
+fossil fuels / produce|Fossil fuels produce large amounts of carbon dioxide.
+pollution / threaten|Water pollution threatens fish in many rivers.
+species / extinction|Many species are in danger of extinction.
+household / recycle|Every household should recycle paper and glass.
+global warming / cause|Global warming causes more extreme weather.
+government / renewable|The government should invest in renewable energy.
+cycling / carbon footprint|Cycling can reduce a person’s carbon footprint.

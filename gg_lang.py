@@ -1,4 +1,4 @@
-"""Vietnam | UK flag language switch for the VISITOR pages (14/12/2026, Mr. Nhan). Lessons (/on-bai-cu/…) are NOT touched: no button, no translation.
+"""Vietnam | UK flag language switch for the VISITOR pages (14/12/2026, Mr. Nhan). Lessons (/kien-thuc-quan-trong/…) are NOT touched: no button, no translation.
 How it works: the page stays Vietnamese in WordPress; this script swaps each Vietnamese text for the English in T (hand-written,
 no Google Translate). Choice is kept in localStorage 'gg_lang'. Images are never changed. Form values sent to GG stay Vietnamese.
 New Vietnamese text on a visitor page = add a pair to T (check: python3 gg_lang.py --check, reads the live pages)."""
@@ -176,7 +176,7 @@ html:has(.gglang) .ggs .in{max-width:1380px}html:has(.gglang) .ggs .nv a{white-s
 @media(max-width:385px){html:has(.gglang) .hdr .lock{zoom:.58}html:has(.gglang) .hdr .burger{padding:4px 2px}}
 </style>"""
 JS = r"""<script>(function(){
-if(/^\/on-bai-cu(\/|$)/.test(location.pathname)||window.ggLang)return;   // lessons stay Vietnamese
+if(/^\/kien-thuc-quan-trong(\/|$)/.test(location.pathname)||window.ggLang)return;   // lessons stay Vietnamese
 var T=@@T@@,K='gg_lang',H=document.documentElement,en=false,ob=null,undo=[],S='input[type=submit]';
 function get(){try{return localStorage.getItem(K)}catch(e){return null}}
 function put(v){try{localStorage.setItem(K,v)}catch(e){}}

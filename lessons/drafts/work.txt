@@ -1,0 +1,81 @@
+7|work|Work and Careers|Công việc và Nghề nghiệp|Building a Career|Xây dựng sự nghiệp|A team working together at a table
+[W]
+career|n|the series of jobs a person has over many years|sự nghiệp|A teaching career can be very rewarding.|Internships help students to plan a career.|Medicine is a long and demanding ____.
+salary|n|a fixed amount paid to an employee, usually each month|tiền lương|The post offers a good salary.|The salary rose after two years.|The company pays a monthly ____ of 20 million dong.
+employee|n|a person who is paid to work for someone|nhân viên|Every employee receives safety training.|The firm treats each employee fairly.|A new ____ usually needs a few weeks to learn the job.
+employer|n|a person or company that pays people to work|người sử dụng lao động|A good employer listens to staff.|The hospital is the largest employer in the town.|An ____ is responsible for a safe workplace.
+promotion|n|a move to a more important job in the same organisation|sự thăng chức|Hard work may lead to promotion.|The offer included a promotion to manager.|After three successful years, the clerk earned a ____ to supervisor.
+unemployment|n|the state of not having a job|sự thất nghiệp|Unemployment rose during the crisis.|Training schemes can reduce youth unemployment.|When factories close, ____ in the area goes up.
+workforce|n|all the people who work in a company or country|lực lượng lao động|The country has a young workforce.|Women make up half of the workforce.|The company has a ____ of 500 people.
+recruitment|n|the process of finding new people for jobs|việc tuyển dụng|Online recruitment is fast and cheap.|The recruitment of nurses is difficult in rural areas.|The manager in charge of ____ reads hundreds of applications.
+experience|n|knowledge and skill gained by doing something|kinh nghiệm|The job requires two years of experience.|Volunteer work provides useful experience.|A new worker may have plenty of knowledge but little practical ____.
+deadline|n|the latest time by which work must be finished|hạn chót|The team met the deadline.|The deadline for applications is Friday.|The report must be sent before the ____ on Monday.
+colleague|n|a person who works with another|đồng nghiệp|A helpful colleague explained the system.|It is polite to greet each colleague in the morning.|When one person is ill, a ____ covers the work.
+flexible|adj|able to change to suit different needs|linh hoạt|Flexible hours suit working parents.|The timetable is flexible.|With ____ working hours, staff can start early or late.
+productivity|n|the amount of work produced in a given time|năng suất|Short breaks can improve productivity.|New tools have raised productivity.|If workers make more goods in the same time, ____ has increased.
+redundant|adj|no longer employed because the job is not needed|bị cho thôi việc do dôi dư|Many workers were made redundant last year.|A redundant employee may receive extra payment.|When the branch closed, thirty staff became ____.
+retirement|n|the time after a person stops working for good|sự nghỉ hưu|Many people save money for retirement.|The age of retirement is rising.|A pension provides an income during ____.
+[C]
+work-life balance|a healthy share of time between job and private life|cân bằng công việc và cuộc sống|Long overtime damages work-life balance.|Flexible hours support a better work-life balance.|Staff who have time for family enjoy a good ____.
+job satisfaction|the pleasure gained from doing a job|sự hài lòng trong công việc|Praise can increase job satisfaction.|A high salary does not guarantee job satisfaction.|Nurses often report strong ____ from helping patients.
+work overtime|to work more than the normal hours|làm thêm giờ|Some staff work overtime to earn extra money.|Workers should not be forced to work overtime.|To finish the order, the team had to ____ all week.
+career prospects|the chances of success and promotion in a job|triển vọng nghề nghiệp|The course will improve graduates’ career prospects.|A small firm may offer limited career prospects.|Learning a second language can widen a person’s ____.
+make a living|to earn enough money to live|kiếm sống|Many artists find it hard to make a living.|Some workers make a living by repairing bicycles.|Farmers in the village ____ from growing rice.
+[X]
+applicants|người ứng tuyển
+stable|ổn định
+remotely|từ xa
+automation|tự động hoá
+retrain|đào tạo lại
+rewarding|bổ ích, đáng làm
+[P]
+For most adults, work is more than a way to make a living.|Với phần lớn người trưởng thành, công việc không chỉ là cách kiếm sống.
+It also shapes identity and daily life.|Nó còn định hình bản sắc và cuộc sống hằng ngày.
+When choosing a *career*, young people often consider the *salary*, but career prospects and job satisfaction matter as well.|Khi chọn *nghề*, người trẻ thường xét đến *lương*, nhưng triển vọng nghề nghiệp và sự hài lòng cũng quan trọng.
+The process of *recruitment* has become highly competitive.|Quá trình *tuyển dụng* đã trở nên rất cạnh tranh.
+An *employer* usually looks for ~applicants~ who have relevant *experience* and can cooperate with each *colleague*.|*Nhà tuyển dụng* thường tìm ~ứng viên~ có *kinh nghiệm* phù hợp và biết hợp tác với từng *đồng nghiệp*.
+Once hired, an *employee* who meets every *deadline* may earn *promotion*.|Khi đã được nhận, *nhân viên* luôn đúng *hạn chót* có thể được *thăng chức*.
+However, pressure can be high.|Tuy nhiên, áp lực có thể rất lớn.
+People who frequently work overtime may lose their work-life balance.|Người thường xuyên làm thêm giờ có thể mất cân bằng giữa công việc và cuộc sống.
+For this reason, some companies offer *flexible* hours or allow staff to work ~remotely~,|Vì vậy, một số công ty cho giờ giấc *linh hoạt* hoặc cho nhân viên làm việc ~từ xa~,
+which can raise *productivity*.|điều này có thể làm tăng *năng suất*.
+The labour market is also changing.|Thị trường lao động cũng đang thay đổi.
+~Automation~ may make some workers *redundant* and add to *unemployment*,|~Tự động hoá~ có thể khiến một số người *mất việc* và làm tăng *thất nghiệp*,
+so the *workforce* must be ready to ~retrain~.|vì vậy *lực lượng lao động* phải sẵn sàng ~đào tạo lại~.
+Few jobs remain completely ~stable~ from the first day until *retirement*.|Ít công việc giữ được sự ~ổn định~ hoàn toàn từ ngày đầu đến khi *nghỉ hưu*.
+Those who keep learning are most likely to find their work ~rewarding~.|Người không ngừng học hỏi có nhiều khả năng thấy công việc của mình ~bổ ích~.
+Schools and universities can help by teaching practical skills and by giving students honest advice about the jobs available.|Trường phổ thông và đại học có thể giúp bằng cách dạy kỹ năng thực hành và tư vấn trung thực cho người học về những công việc hiện có.
+Experienced staff, in turn, can share their knowledge with those who are just beginning.|Về phần mình, nhân viên dày dạn kinh nghiệm có thể chia sẻ kiến thức với người mới vào nghề.
+Such support makes the move from study to employment much easier.|Sự hỗ trợ đó giúp việc chuyển từ học tập sang đi làm dễ dàng hơn nhiều.
+[TF]
+Salary is the only factor in choosing a career.|FALSE|Bài nói triển vọng và sự hài lòng cũng quan trọng.
+Employers usually value relevant experience.|TRUE|“An employer usually looks for applicants who have relevant experience”
+Interviews are the most difficult stage of recruitment.|NOT GIVEN|Bài không nói về phỏng vấn.
+Flexible hours can help to increase productivity.|TRUE|“some companies offer flexible hours … which can raise productivity”
+Most workers change jobs five times before retirement.|NOT GIVEN|Bài không nêu số lần đổi việc.
+[S]
+Work provides income and also shapes a person’s [identity=bản sắc]. Firms want people with suitable experience, and those who meet deadlines may be given [promotion=thăng chức]. Too much overtime can upset the [balance=sự cân bằng] between work and life. Because machines may leave some [workers=người lao động] without a job, people need to continue [learning=học hỏi].
+[MC]
+salary|deadline;colleague;workforce
+promotion|unemployment;recruitment;retirement
+colleague|salary;deadline;career
+deadline|salary;promotion;colleague
+flexible|redundant;unemployed;strict
+unemployment|promotion;productivity;experience
+redundant|flexible;productive;rewarding
+work overtime|make a living;retrain;apply for jobs
+job satisfaction|career prospects;work-life balance;recruitment
+make a living|work overtime;meet a deadline;take a holiday
+[F]
+Starting a new job can be exciting. A new {employee} may have little {experience}, so a friendly {colleague} is a great help. Promising {career prospects} and a fair monthly {salary} encourage staff to stay. Managers should not expect people to {work overtime} every day, because a poor {work-life balance} reduces {productivity}. Where hours are {flexible}, {job satisfaction} is often higher, and a company finds it easier to keep skilled workers.
+[WR]
+career / choose|Students should choose a career that suits their abilities.
+salary / offer|The company offers a competitive salary.
+employer / require|Many employers require good communication skills.
+promotion / hard work|Hard work often leads to promotion.
+unemployment / young people|Unemployment is a serious problem for young people.
+work-life balance / important|A good work-life balance is important for health.
+flexible / hours|Flexible hours help parents to care for children.
+work overtime / stress|Employees who often work overtime may suffer from stress.
+experience / gain|Students can gain experience from part-time jobs.
+retirement / save|People should save money for retirement.

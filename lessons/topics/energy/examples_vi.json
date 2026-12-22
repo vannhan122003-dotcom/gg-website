@@ -1,0 +1,82 @@
+{
+ "resource": [
+  "Nước là tài nguyên quý giá.",
+  "Khu vực này giàu tài nguyên thiên nhiên."
+ ],
+ "fossil fuel": [
+  "Đốt nhiên liệu hóa thạch thải ra carbon.",
+  "Than là một loại nhiên liệu hóa thạch."
+ ],
+ "renewable": [
+  "Gió là nguồn năng lượng tái tạo.",
+  "Đất nước đầu tư vào năng lượng tái tạo."
+ ],
+ "solar": [
+  "Ngôi nhà có lắp tấm pin mặt trời.",
+  "Điện mặt trời đang ngày càng rẻ."
+ ],
+ "turbine": [
+  "Mỗi tua-bin có thể cấp điện cho nhiều hộ.",
+  "Gió làm quay tua-bin."
+ ],
+ "electricity": [
+  "Ngôi làng nay đã có điện.",
+  "Hãy tiết kiệm điện bằng cách tắt đèn."
+ ],
+ "generate": [
+  "Con đập có thể phát điện.",
+  "Những tấm pin này tạo đủ điện cho một ngôi nhà."
+ ],
+ "efficient": [
+  "Tủ lạnh tiết kiệm điện tiêu thụ ít điện hơn.",
+  "Tàu hỏa là phương tiện vận chuyển hiệu quả."
+ ],
+ "conserve": [
+  "Các gia đình có thể tiết kiệm nước.",
+  "Tiết kiệm năng lượng là việc làm khôn ngoan."
+ ],
+ "shortage": [
+  "Tình trạng thiếu nhiên liệu đã làm giá tăng.",
+  "Thị trấn đang đối mặt với tình trạng thiếu nước."
+ ],
+ "deplete": [
+  "Đánh bắt quá mức có thể làm cạn kiệt nguồn lợi biển.",
+  "Làm cạn kiệt rừng là việc dại dột."
+ ],
+ "nuclear": [
+  "Đất nước có một nhà máy điện hạt nhân.",
+  "Điện hạt nhân thải ra rất ít carbon."
+ ],
+ "extract": [
+  "Các công ty khai thác dầu từ đáy biển.",
+  "Khai thác những kim loại này rất tốn kém."
+ ],
+ "demand": [
+  "Nhu cầu điện tăng vào mùa hè.",
+  "Nhà máy không đáp ứng kịp nhu cầu."
+ ],
+ "grid": [
+  "Trang trại bán điện lên lưới.",
+  "Một cơn bão đã làm hư hại lưới điện."
+ ],
+ "natural resources": [
+  "Quốc gia này phụ thuộc vào tài nguyên thiên nhiên.",
+  "Tài nguyên thiên nhiên phải được quản lý tốt."
+ ],
+ "power station": [
+  "Một nhà máy điện nằm bên bờ sông.",
+  "Nhà máy điện cũ đốt than."
+ ],
+ "energy consumption": [
+  "Mức tiêu thụ năng lượng đang tăng.",
+  "Lớp cách nhiệt giúp giảm tiêu thụ năng lượng."
+ ],
+ "run out": [
+  "Dầu mỏ rồi có thể sẽ cạn kiệt.",
+  "Thị trấn không thể để hết nước."
+ ],
+ "rely on": [
+  "Nhiều hòn đảo phụ thuộc vào dầu diesel.",
+  "Nông dân trông cậy vào nước mưa."
+ ]
+}

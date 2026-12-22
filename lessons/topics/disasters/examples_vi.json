@@ -1,0 +1,82 @@
+{
+ "earthquake": [
+  "Trận động đất phá huỷ hàng trăm ngôi nhà.",
+  "Ban đêm người ta cảm nhận được một trận động đất nhỏ."
+ ],
+ "flood": [
+  "Lũ đã cô lập nhiều ngôi làng.",
+  "Mưa lớn có thể gây lũ."
+ ],
+ "storm": [
+  "Cơn bão làm đổ nhiều cây.",
+  "Tàu thuyền quay về cảng trước khi bão đến."
+ ],
+ "drought": [
+  "Hạn hán làm cạn các giếng nước.",
+  "Mùa màng thất bát khi hạn hán kéo dài."
+ ],
+ "landslide": [
+  "Một vụ sạt lở đã chặn đường núi.",
+  "Chặt cây làm tăng nguy cơ sạt lở."
+ ],
+ "volcano": [
+  "Núi lửa đã phun trào vào năm ngoái.",
+  "Nông dân trồng trọt gần ngọn núi lửa cũ."
+ ],
+ "damage": [
+  "Gió làm mái nhà hư hại nặng.",
+  "Chi phí khắc phục thiệt hại rất cao."
+ ],
+ "victim": [
+  "Bác sĩ chữa trị cho từng nạn nhân tại trường học.",
+  "Tổ chức từ thiện gửi thức ăn đến từng nạn nhân vùng lũ."
+ ],
+ "warning": [
+  "Đài phát thanh phát cảnh báo bão.",
+  "Cảnh báo sớm cứu được nhiều mạng người."
+ ],
+ "evacuate": [
+  "Chính quyền quyết định sơ tán khu vực ven biển.",
+  "Giáo viên tập cách sơ tán khỏi toà nhà."
+ ],
+ "rescue": [
+  "Bộ đội dùng thuyền cứu các gia đình.",
+  "Lính cứu hoả cứu người khỏi đám cháy."
+ ],
+ "destroy": [
+  "Lửa có thể thiêu rụi một khu rừng trong vài giờ.",
+  "Cứ vài năm sóng lại phá hỏng kè biển."
+ ],
+ "predict": [
+  "Các nhà khoa học chưa thể dự báo mọi trận động đất.",
+  "Máy tính giúp chuyên gia dự báo đường đi của bão."
+ ],
+ "shelter": [
+  "Trường học được dùng làm nơi trú ẩn.",
+  "Các gia đình ở nơi trú tạm ba đêm."
+ ],
+ "severe": [
+  "Khu vực bị ngập lụt nghiêm trọng.",
+  "Tối nay dự báo có bão lớn."
+ ],
+ "natural disaster": [
+  "Lũ lụt là loại thiên tai thường gặp.",
+  "Đất nước chuẩn bị ứng phó với mọi loại thiên tai."
+ ],
+ "emergency kit": [
+  "Mỗi gia đình nên chuẩn bị một bộ đồ khẩn cấp.",
+  "Bộ đồ khẩn cấp gồm đèn pin và thuốc men."
+ ],
+ "relief supplies": [
+  "Xe tải chở hàng cứu trợ về làng.",
+  "Trực thăng thả hàng cứu trợ."
+ ],
+ "death toll": [
+  "Số người thiệt mạng tăng lên năm mươi.",
+  "Lập kế hoạch tốt có thể giảm số người chết."
+ ],
+ "break out": [
+  "Dịch bệnh có thể bùng phát sau lũ.",
+  "Hoả hoạn thường xảy ra khi trời hanh khô."
+ ]
+}

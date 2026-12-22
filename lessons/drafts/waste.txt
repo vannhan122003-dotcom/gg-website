@@ -1,0 +1,69 @@
+33|waste|Waste and Recycling|Rác thải và Tái chế|Where Rubbish Goes|Rác đi về đâu|Coloured containers for sorting waste
+[W]
+household|n|all the people living in one home|hộ gia đình|Each household pays a collection fee.|The average household wastes food.|A family living together in one home forms a ____.
+rubbish|n|things that are thrown away|rác|The street is full of rubbish.|Please put the rubbish in the bin.|Unwanted things that are thrown away are ____.
+landfill|n|a place where waste is buried|bãi chôn lấp rác|The landfill is almost full.|Less plastic should go to landfill.|A large site where waste is buried underground is a ____.
+incineration|n|the burning of waste at high temperatures|việc đốt rác|Incineration reduces the volume of waste.|Some residents oppose incineration.|Destroying waste by burning it is called ____.
+pollution|n|harm caused to air, water or land|ô nhiễm|The factory causes water pollution.|Air pollution damages health.|Dirty air and poisoned rivers are forms of ____.
+packaging|n|material used to wrap goods|bao bì|The toy has too much packaging.|Paper packaging is easy to recycle.|The box and plastic around a product are its ____.
+recycling|n|treating used materials so that they can be used again|tái chế|The city has a recycling programme.|Recycling saves energy.|Turning old paper into new paper is an example of ____.
+compost|n|rotted plant and food matter used to feed soil|phân hữu cơ|Fruit peel makes good compost.|The farmer adds compost to the soil.|Food scraps that rot into plant food become ____.
+discard|v|to throw something away|vứt bỏ|Shoppers discard the wrapper.|People often discard usable furniture.|To get rid of something that is not wanted is to ____ it.
+reduce|v|to make something smaller in amount|giảm bớt|The school aims to reduce waste.|Cycling can reduce traffic.|To cut the amount of something is to ____ it.
+reuse|v|to use something again|tái sử dụng|Many cafés reuse glass jars.|It is easy to reuse a cotton bag.|To use the same bottle again instead of throwing it away is to ____ it.
+sort|v|to separate things into groups|phân loại|Residents sort their waste.|Workers sort letters by town.|To put glass, paper and metal into separate groups is to ____ them.
+biodegradable|adj|able to break down naturally|phân huỷ sinh học được|Banana skins are biodegradable.|The shop sells biodegradable bags.|A material that rots away naturally is ____.
+hazardous|adj|dangerous to health or the environment|nguy hại|Old paint is hazardous waste.|The work involves hazardous chemicals.|Something likely to cause harm is ____.
+sustainable|adj|able to continue without damaging the environment|bền vững|The town wants sustainable transport.|Sustainable farming protects the soil.|A method that does not use up nature for the future is ____.
+[C]
+throwaway culture|the habit of using things briefly and discarding them|văn hoá dùng rồi bỏ|A throwaway culture creates mountains of waste.|Critics blame the throwaway culture.|The habit of buying, using once and throwing away is a ____.
+plastic bags|thin bags made of plastic|túi ni lông|Plastic bags block drains.|Some shops charge for plastic bags.|Thin shopping bags that last for years in nature are ____.
+waste management|the collection and treatment of waste|quản lý rác thải|The city improved waste management.|Poor waste management spreads disease.|Collecting, treating and disposing of rubbish is ____.
+raw materials|natural substances used to make things|nguyên liệu thô|The factory imports raw materials.|Wood and iron are raw materials.|The basic substances used in manufacturing are ____.
+single-use products|things made to be used only once|sản phẩm dùng một lần|Single-use products fill the bins.|The café stopped buying single-use products.|Paper cups and plastic straws are ____.
+[X]
+wildlife|động vật hoang dã
+batteries|pin
+bottles|chai lọ
+scraps|đồ thừa
+bins|thùng rác
+furniture|đồ nội thất
+[P]
+Every *household* produces *rubbish*, and the amount has grown rapidly in many cities.|Mỗi *hộ gia đình* đều thải ra *rác*, và lượng rác đã tăng nhanh ở nhiều thành phố.
+Part of the blame lies with a throwaway culture in which goods are cheap, heavily wrapped and quickly replaced.|Một phần nguyên nhân là văn hoá dùng rồi bỏ, trong đó hàng hoá rẻ, gói nhiều lớp và nhanh chóng bị thay thế.
+People often *discard* clothes, phones and ~furniture~ that could still be used.|Người ta thường *vứt bỏ* quần áo, điện thoại và ~đồ đạc~ vẫn còn dùng được.
+Much of this material is buried in a *landfill* site, where it takes up land and may leak into water.|Phần lớn số đó bị chôn ở *bãi chôn lấp*, nơi chiếm đất và có thể rò rỉ vào nguồn nước.
+Burning it by *incineration* saves space, but the process can cause air *pollution*.|*Đốt rác* giúp tiết kiệm chỗ, nhưng quá trình này có thể gây *ô nhiễm* không khí.
+Items such as plastic bags and other single-use products are especially harmful because most of them are not *biodegradable* and may injure ~wildlife~.|Những thứ như túi ni lông và các sản phẩm dùng một lần khác đặc biệt có hại vì phần lớn không *phân huỷ sinh học* được và có thể làm ~động vật hoang dã~ bị thương.
+Better waste management starts at home.|Quản lý rác tốt hơn bắt đầu từ trong nhà.
+The first step is to *reduce* what is bought, for example by refusing extra *packaging*.|Bước đầu tiên là *giảm bớt* đồ mua vào, chẳng hạn bằng cách từ chối *bao bì* thừa.
+The second is to *reuse* ~bottles~, boxes and bags.|Bước thứ hai là *tái sử dụng* ~chai lọ~, hộp và túi.
+The third is to *sort* glass, paper and metal so that *recycling* can turn them into new raw materials.|Bước thứ ba là *phân loại* thuỷ tinh, giấy và kim loại để việc *tái chế* biến chúng thành nguyên liệu thô mới.
+Food ~scraps~ can become *compost* for gardens, while *hazardous* items such as ~batteries~ must be collected separately.|~Thức ăn thừa~ có thể thành *phân hữu cơ* cho vườn, còn những thứ *nguy hại* như ~pin~ phải được thu gom riêng.
+Governments can help by providing clear ~bins~, regular collection and public education.|Chính quyền có thể giúp bằng cách bố trí ~thùng rác~ ghi rõ, thu gom đều đặn và tuyên truyền.
+Manufacturers should also design products that can be repaired.|Nhà sản xuất cũng nên thiết kế sản phẩm có thể sửa chữa.
+A *sustainable* city treats waste not simply as a problem but as a resource.|Một thành phố *bền vững* coi rác không chỉ là vấn đề mà còn là tài nguyên.
+[MC]
+landfill|compost;incineration;household
+incineration|recycling;pollution;landfill
+compost|packaging;rubbish;incineration
+discard|reuse;sort;preserve
+reuse|discard;reduce;demolish
+sort|discard;launch;enforce
+biodegradable|hazardous;disposable;obedient
+hazardous|sustainable;biodegradable;spacious
+raw materials|plastic bags;single-use products;waste management
+single-use products|raw materials;natural resources;family values
+[F]
+The {throwaway culture} fills every {household} with things that are soon thrown out. Much of this {rubbish} ends up in {landfill} or causes pollution. Shoppers can avoid {plastic bags} and unnecessary {packaging}. They can also {reuse} containers and support {recycling}. A city with good {waste management} is far more {sustainable}.
+[WR]
+rubbish / street|Rubbish on the street makes a city look dirty.
+landfill / space|Landfill sites take up a large amount of space.
+pollution / cause|Burning plastic can cause serious pollution.
+packaging / reduce|Companies should reduce unnecessary packaging.
+recycling / encourage|Schools can encourage recycling.
+reuse / bag|It is sensible to reuse a shopping bag.
+sort / waste|Every family should sort its waste.
+hazardous / separately|Hazardous waste must be treated separately.
+throwaway culture / harm|The throwaway culture harms the environment.
+waste management / improve|The government should improve waste management.

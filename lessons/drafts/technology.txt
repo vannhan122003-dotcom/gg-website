@@ -1,0 +1,82 @@
+3|technology|Technology|Công nghệ|Living with Technology|Sống cùng công nghệ|A laptop and a smartphone on a desk
+[W]
+innovation|n|a new idea, method or product|sự đổi mới, sáng kiến|Innovation has transformed the way people communicate.|The company invests heavily in innovation.|Funding for research encourages ____ in industry.
+automation|n|the use of machines to do work without people|tự động hoá|Automation has replaced many repetitive factory jobs.|Banks use automation to process payments.|With ____, one machine can do the work of several people.
+device|n|a small machine made for a special purpose|thiết bị|A smartphone is a device that many adults carry every day.|Each device in the office is connected to one printer.|A tablet is a portable ____ used for reading and study.
+software|n|programs that run on a computer|phần mềm|New software can translate documents in seconds.|Schools use software to record marks.|Antivirus ____ protects a computer from harmful programs.
+data|n|facts and information stored by a computer|dữ liệu|Personal data must be stored safely.|The survey collected data from thousands of users.|Websites often collect ____ about what visitors click.
+privacy|n|the right to keep personal matters secret|quyền riêng tư|Many people are worried about privacy on the internet.|Cameras in public places raise questions of privacy.|Sharing a home address online can threaten personal ____.
+security|n|protection against danger or attack|sự an ninh, bảo mật|Strong passwords improve online security.|Airports have tightened security in recent years.|Banks spend large sums on ____ to stop attacks.
+network|n|computers or lines connected together|mạng lưới|The city has a fast mobile network.|A failure in the network stopped all payments.|All the computers in the building share one ____.
+digital|adj|using computer technology|thuộc về kỹ thuật số|Digital payments are now common in Vietnam.|Many libraries offer digital copies of books.|Most photographs today are stored in ____ form.
+access|n|the chance or right to use something|sự tiếp cận, truy cập|Rural areas may lack access to fast internet.|A password gives access to the account.|Public libraries provide free ____ to computers.
+addiction|n|being unable to stop doing something harmful|sự nghiện|Addiction to online games can affect school results.|Doctors study the causes of internet addiction.|Checking a phone every few minutes may be a sign of ____.
+gadget|n|a small, clever tool or machine|đồ dùng công nghệ nhỏ|A fitness gadget can count daily steps.|Every new gadget soon becomes out of date.|The shop sells a clever ____ that finds lost keys.
+online|adj|connected to or done on the internet|trực tuyến|Online shopping saves time for busy people.|The university offers online courses.|Many customers now prefer ____ banking to visiting a branch.
+cybercrime|n|crime carried out using computers|tội phạm mạng|Cybercrime costs businesses a great deal of money.|The police have a special unit to fight cybercrime.|Stealing bank details through false emails is a form of ____.
+efficiency|n|doing a job well without wasting time or money|hiệu quả, năng suất|New machines have increased efficiency on farms.|Online forms improve the efficiency of public services.|Sorting orders by computer raises the ____ of a warehouse.
+[C]
+artificial intelligence|computer systems that can do tasks that need human thinking|trí tuệ nhân tạo|Artificial intelligence can recognise faces in photographs.|Some hospitals use artificial intelligence to study scans.|A program that learns from examples is a kind of ____.
+digital divide|the gap between people with and without modern technology|khoảng cách số|Cheap internet can narrow the digital divide.|The digital divide affects students in remote villages.|The gap between connected cities and unconnected villages is called the ____.
+keep pace with|to change as fast as something else|theo kịp|Older workers may need training to keep pace with new systems.|Laws often fail to keep pace with technology.|Schools must update lessons to ____ a changing world.
+surf the internet|to move from one website to another|lướt mạng|Many teenagers surf the internet before going to bed.|A slow connection makes it hard to surf the internet.|After work, some people relax and ____ for an hour.
+rely heavily on|to depend very much on something|phụ thuộc nhiều vào|Modern hospitals rely heavily on electricity.|Small shops rely heavily on mobile payments.|Airlines ____ computers to plan every flight.
+[X]
+users|người dùng
+algorithms|thuật toán
+routine|lặp đi lặp lại, thường ngày
+passwords|mật khẩu
+remote|xa xôi, hẻo lánh
+retraining|đào tạo lại
+[P]
+Technology has changed almost every part of daily life.|Công nghệ đã thay đổi gần như mọi mặt của đời sống hằng ngày.
+A single *device*, such as a phone, now serves as a camera, a map and a bank.|Chỉ một *thiết bị*, như điện thoại, nay có thể làm máy ảnh, bản đồ và ngân hàng.
+People surf the internet, shop *online* and use *software* for tasks that once took hours.|Người ta lướt mạng, mua sắm *trực tuyến* và dùng *phần mềm* cho những việc từng mất hàng giờ.
+This *innovation* has brought great *efficiency*.|Sự *đổi mới* này đã mang lại *hiệu quả* lớn.
+At the same time, societies rely heavily on *digital* systems.|Đồng thời, xã hội phụ thuộc nhiều vào các hệ thống *kỹ thuật số*.
+In factories, *automation* and artificial intelligence can complete ~routine~ work quickly,|Trong nhà máy, *tự động hoá* và trí tuệ nhân tạo có thể hoàn thành nhanh công việc ~lặp đi lặp lại~,
+so many employees need ~retraining~ to keep pace with the changes.|vì vậy nhiều người lao động cần được ~đào tạo lại~ để theo kịp những thay đổi.
+Tasks such as booking a ticket or paying a bill can now be done from home at any hour.|Những việc như đặt vé hay trả hoá đơn nay có thể làm tại nhà vào bất kỳ giờ nào.
+There are also serious risks.|Cũng có những rủi ro nghiêm trọng.
+Companies gather large amounts of *data* about ~users~, which threatens *privacy*.|Các công ty thu thập lượng lớn *dữ liệu* về ~người dùng~, điều này đe doạ *quyền riêng tư*.
+*Cybercrime* is growing,|*Tội phạm mạng* đang gia tăng,
+and weak ~passwords~ make it easy for criminals to enter a *network*.|và những ~mật khẩu~ yếu khiến tội phạm dễ dàng xâm nhập vào một *mạng lưới*.
+Better *security* is therefore essential.|Vì vậy, *bảo mật* tốt hơn là điều thiết yếu.
+Some people develop an *addiction* to screens, especially when every new *gadget* demands attention.|Một số người bị *nghiện* màn hình, nhất là khi mỗi *món đồ công nghệ* mới đều đòi hỏi sự chú ý.
+Finally, not everyone benefits equally.|Cuối cùng, không phải ai cũng được hưởng lợi như nhau.
+Families in ~remote~ areas may have little *access* to the internet,|Các gia đình ở vùng ~xa xôi~ có thể ít được *tiếp cận* internet,
+and this digital divide can limit both education and work.|và khoảng cách số này có thể hạn chế cả việc học lẫn việc làm.
+Governments should therefore invest in affordable connections and basic computer training for people of all ages.|Vì vậy, chính phủ nên đầu tư vào kết nối giá phải chăng và đào tạo tin học cơ bản cho mọi lứa tuổi.
+Older citizens, in particular, may need patient help to use new services with confidence.|Đặc biệt, người lớn tuổi có thể cần được hướng dẫn kiên nhẫn để tự tin sử dụng các dịch vụ mới.
+[TF]
+A phone can now do the work of several separate tools.|TRUE|“a camera, a map and a bank”
+Automation has reduced the need for any retraining.|FALSE|Bài nói nhiều người lao động cần được đào tạo lại.
+Most cybercrime is committed by young people.|NOT GIVEN|Bài không nói về độ tuổi của tội phạm mạng.
+Weak passwords make networks easier to attack.|TRUE|“weak passwords make it easy for criminals to enter a network”
+Internet connections in remote areas are more expensive than in cities.|NOT GIVEN|Bài không so sánh giá giữa hai nơi.
+[S]
+Technology saves time, but it also creates problems. When firms collect information about users, personal [privacy=quyền riêng tư] is threatened, and criminals may break into a [network=mạng lưới]. Some people suffer from [addiction=nghiện] to screens. In isolated places, limited access can affect both [education=giáo dục] and work, so the text recommends that [governments=chính phủ] invest in connections and training.
+[MC]
+innovation|addiction;privacy;cybercrime
+device|data;access;security
+privacy|gadget;network;automation
+access|software;innovation;efficiency
+addiction|efficiency;network;software
+cybercrime|innovation;automation;efficiency
+online|artificial;remote;weak
+artificial intelligence|digital divide;surf the internet;keep pace with
+digital divide|artificial intelligence;keep pace with;surf the internet
+keep pace with|surf the internet;digital divide;artificial intelligence
+[F]
+A modern office shows how much people {rely heavily on} technology. Staff use accounting {software} to prepare bills, and the computers are linked by a {network}. Thanks to {automation}, routine orders are handled without human help, which raises {efficiency}. Customer {data} must be protected, so good {security} is essential. Records are kept in {digital} form rather than on paper. Some workers also carry a small {gadget} that opens locked doors, and at lunchtime many {surf the internet} for fun.
+[WR]
+innovation / change|Innovation has changed the way people work.
+automation / replace|Automation may replace some factory workers.
+software / help|Translation software helps travellers to communicate.
+company / collect / data|Many companies collect data from customers.
+privacy / protect|Strict laws are needed to protect privacy.
+cybercrime / increase|Cybercrime has increased in many countries.
+addiction / affect|Internet addiction can affect sleep and study.
+access / rural|Rural schools need better access to computers.
+artificial intelligence / improve|Artificial intelligence can improve medical diagnosis.
+government / digital divide|The government should reduce the digital divide.

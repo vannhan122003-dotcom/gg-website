@@ -1,0 +1,80 @@
+10|media|Media and Advertising|Truyền thông và Quảng cáo|Messages All Around Us|Thông điệp ở khắp nơi|Reading the news on a smartphone
+[W]
+advertisement|n|a notice or short film that tries to sell something|quảng cáo|The company placed an advertisement in a newspaper.|This advertisement is aimed at teenagers.|A thirty-second ____ for soft drinks appeared before the film.
+consumer|n|a person who buys goods or services|người tiêu dùng|A wise consumer compares prices.|Every consumer has the right to honest information.|A ____ who is unhappy with a product can return it.
+brand|n|the name under which a company sells its products|thương hiệu|The shop sells a famous brand of shoes.|A strong brand earns customers’ trust.|Many shoppers will only buy one ____ of phone.
+audience|n|the people who watch, read or listen|khán giả|The programme attracts a large audience.|A speaker should think about the audience.|The ____ clapped at the end of the show.
+journalist|n|a person who writes or reports news|nhà báo|The journalist interviewed several witnesses.|A good journalist checks every fact.|The ____ wrote a report about the flood.
+headline|n|the title of a news story in large letters|tiêu đề báo|The headline was printed across the front page.|Readers often see only the headline.|The ____ read “City Schools Reopen”.
+publicity|n|public attention given to a person or product|sự quảng bá, sự chú ý của công chúng|The film received a lot of publicity.|Bad publicity can damage a company.|The charity event attracted wide ____ in the press.
+influence|n|the power to affect how people think or act|sự ảnh hưởng|Parents have a strong influence on children.|The influence of television is widely studied.|Friends can have a great ____ on what teenagers buy.
+bias|n|unfair support for one side|sự thiên lệch|The report was criticised for political bias.|Readers should watch for bias in the news.|A story that presents only one side shows ____.
+censorship|n|official control of what may be published or shown|sự kiểm duyệt|Censorship limits what films can show.|The government relaxed censorship of books.|Removing scenes from a film before release is a form of ____.
+broadcast|v|to send out programmes on radio or television|phát sóng|The match will be broadcast live.|The station broadcasts news every hour.|National television will ____ the ceremony tonight.
+persuade|v|to make someone agree to do or believe something|thuyết phục|Good arguments persuade people.|The poster tries to persuade drivers to slow down.|A free sample may ____ a shopper to buy the product.
+misleading|adj|giving a wrong idea|gây hiểu lầm|The label on the bottle is misleading.|Misleading claims are against the law.|The photo was ____ because it made the tiny room look large.
+endorse|v|to say publicly that one supports a product|bảo chứng, quảng bá cho|Athletes often endorse sports shoes.|The singer refused to endorse the drink.|The company paid a famous actor to ____ its watches.
+subscription|n|money paid regularly to receive a service|phí đăng ký định kỳ|A yearly subscription costs less.|The library has a subscription to several journals.|Members pay a monthly ____ for the music service.
+[C]
+mass media|television, radio, newspapers and the internet as a whole|truyền thông đại chúng|The mass media shape public opinion.|Health campaigns often use the mass media.|Newspapers, radio and television are part of the ____.
+social media|websites and apps for sharing content with others|mạng xã hội|News spreads quickly on social media.|Many firms sell goods through social media.|Posts, comments and short videos fill ____ every day.
+fake news|false stories presented as real news|tin giả|Fake news can cause panic.|Students should learn to recognise fake news.|A made-up story that looks like a real report is ____.
+target audience|the group that a message is meant for|đối tượng mục tiêu|The target audience of the cartoon is young children.|Advertisers study their target audience carefully.|The ____ for this magazine is women aged 20 to 35.
+raise awareness of|to make people know more about something|nâng cao nhận thức về|The campaign aims to raise awareness of road safety.|Films can raise awareness of social problems.|The charity uses posters to ____ air pollution.
+[X]
+advertisers|nhà quảng cáo
+celebrities|người nổi tiếng
+reliable|đáng tin cậy
+sources|nguồn tin
+profit|lợi nhuận
+[P]
+Modern life is filled with messages from the mass media.|Cuộc sống hiện đại tràn ngập thông điệp từ truyền thông đại chúng.
+Television channels *broadcast* news day and night, a *journalist* can report an event within minutes,|Các đài truyền hình *phát sóng* tin tức suốt ngày đêm, một *nhà báo* có thể đưa tin chỉ trong vài phút,
+and social media allow almost anyone to reach an *audience*.|và mạng xã hội cho phép hầu như ai cũng tiếp cận được *khán giả*.
+This speed has benefits.|Tốc độ này có những lợi ích.
+Public campaigns can raise awareness of health or environmental problems.|Các chiến dịch công cộng có thể nâng cao nhận thức về vấn đề sức khoẻ hay môi trường.
+However, it also allows fake news to spread.|Tuy nhiên, nó cũng khiến tin giả lan truyền.
+A dramatic *headline* may be *misleading*, and *bias* can change the way a story is told,|Một *tiêu đề* giật gân có thể *gây hiểu lầm*, và sự *thiên lệch* có thể làm thay đổi cách kể một câu chuyện,
+so readers should compare several ~reliable~ ~sources~.|vì vậy người đọc nên đối chiếu nhiều ~nguồn~ ~đáng tin cậy~.
+Some governments use *censorship* to control harmful content.|Một số chính phủ dùng *kiểm duyệt* để kiểm soát nội dung độc hại.
+Advertising has an equally strong *influence*.|Quảng cáo cũng có *ảnh hưởng* mạnh không kém.
+Each *advertisement* is designed for a target audience and tries to *persuade* the *consumer* to choose a particular *brand*.|Mỗi *mẩu quảng cáo* được thiết kế cho một nhóm đối tượng và cố *thuyết phục* *người tiêu dùng* chọn một *thương hiệu* nhất định.
+~Advertisers~ often pay ~celebrities~ to *endorse* products, which brings valuable *publicity*.|~Nhà quảng cáo~ thường trả tiền cho ~người nổi tiếng~ để *quảng bá* sản phẩm, mang lại *sự chú ý* đáng giá.
+Many websites earn ~profit~ from such promotions, while others depend on a paid *subscription*.|Nhiều trang web kiếm ~lợi nhuận~ từ việc quảng bá như vậy, số khác dựa vào *phí đăng ký*.
+Learning to question what appears on a screen is therefore an essential skill.|Vì vậy, học cách đặt câu hỏi về những gì mình thấy là kỹ năng thiết yếu.
+Parents and teachers can help children to notice when entertainment is being used to sell something.|Cha mẹ và thầy cô có thể giúp trẻ nhận ra khi nội dung giải trí đang được dùng để bán hàng.
+For example, a popular video may show a product without clearly stating that money has changed hands.|Ví dụ, một video được yêu thích có thể giới thiệu sản phẩm mà không nói rõ là đã nhận tiền.
+Clear labels on paid content would make such messages easier to recognise.|Gắn nhãn rõ ràng cho nội dung trả phí sẽ giúp dễ nhận ra những thông điệp như vậy.
+The media can inform and entertain, but only careful users gain the full benefit.|Truyền thông có thể cung cấp thông tin và giải trí, nhưng chỉ người dùng cẩn trọng mới hưởng trọn lợi ích.
+[TF]
+News can now be reported very quickly.|TRUE|“a journalist can report an event within minutes”
+Social media can be used only by professional journalists.|FALSE|Bài nói hầu như ai cũng tiếp cận được khán giả.
+Fake news spreads faster than true news.|NOT GIVEN|Bài không so sánh tốc độ lan truyền.
+Advertisements are planned with particular groups in mind.|TRUE|“Each advertisement is designed for a target audience”
+Celebrities earn more from advertising than from their main jobs.|NOT GIVEN|Bài không nói về thu nhập của người nổi tiếng.
+[S]
+The media carry information quickly and can highlight problems of [health=sức khoẻ] or nature. Because some headlines give a wrong impression, [readers=người đọc] should check more than one source. Advertisements try to influence which brand people choose, and famous people are paid to support [products=sản phẩm]. Not all websites rely on advertising: some charge a [subscription=phí đăng ký]. People need the [skill=kỹ năng] of questioning what they are shown.
+[MC]
+consumer|journalist;brand;headline
+audience|headline;brand;censorship
+headline|audience;subscription;brand
+censorship|publicity;subscription;audience
+persuade|broadcast;complain;apologise
+misleading|accurate;honest;reliable
+endorse|broadcast;reoffend;recycle
+fake news|mass media;target audience;social media
+target audience|fake news;mass media;social media
+raise awareness of|take no interest in;hide the facts about;lose control of
+[F]
+A successful {advertisement} begins with knowing the {target audience}. Young people spend hours on {social media}, so many companies pay popular creators to {endorse} a {brand}. This can bring great {publicity}, but a {consumer} should be careful. A claim may be {misleading}, and a paid opinion may show {bias}. The same applies to news: before sharing a shocking story, it is wise to check that it is not {fake news}.
+[WR]
+advertisement / persuade|Advertisements often persuade people to buy unnecessary things.
+consumer / information|Consumers need accurate information about products.
+social media / spread|Social media can spread news very quickly.
+fake news / harm|Fake news can harm a person’s reputation.
+journalist / check|A journalist should check facts before publishing a story.
+influence / children|Television has a strong influence on children.
+misleading / advertising|Misleading advertising should be banned.
+censorship / internet|Some people oppose censorship of the internet.
+raise awareness of / campaign|The campaign helps to raise awareness of plastic waste.
+brand / trust|Customers usually trust a well-known brand.

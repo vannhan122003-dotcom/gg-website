@@ -10,12 +10,12 @@ from build_pages_designB import HEADER, META_OFF
 IDF = "/Users/nhan/bin/ggweb/onbai_page.json"
 LEVELS = [  # key, button label, colour class, panel intro — 2026-12-08: by KNOWLEDGE, not by level (levels overlapped); 09/12 order: IELTS Structures, IELTS Vocabulary, TOEIC (user)
     ("structures", "Cấu trúc IELTS · IELTS Structures", "lc", "Ôn lại cấu trúc câu, đoạn văn, mở bài, Writing Task 1 & 2 và các phần thi Speaking."),
-    ("vocabulary", "Từ vựng IELTS theo chủ đề · Topic Vocabulary", "lp", "Ôn lại từ vựng học thuật theo chủ đề IELTS: giáo dục, môi trường, công nghệ, sức khỏe…"),
+    ("vocabulary", "Từ vựng theo chủ đề · Topic Vocabulary", "lp", "Ôn lại từ vựng học thuật theo chủ đề IELTS: giáo dục, môi trường, công nghệ, sức khỏe…"),
     ("grammar", "Ngữ pháp TOEIC Reading · TOEIC Reading Grammar", "lf", "Các chủ điểm ngữ pháp thường gặp trong TOEIC Reading Part 5 và Part 6."),
 ]
 LESSONS = {"grammar": [], "vocabulary": [], "pronunciation": [], "structures": []}  # (title, url) — filled as lessons go online
 
-SEC_URL = {"grammar": "/on-bai-cu/toeic-reading-grammar/", "vocabulary": "/on-bai-cu/vocabulary/", "pronunciation": "/on-bai-cu/pronunciation/", "structures": "/on-bai-cu/ielts-structures/"}
+SEC_URL = {"grammar": "/kien-thuc-quan-trong/toeic-reading-grammar/", "vocabulary": "/vocabulary/", "pronunciation": "/kien-thuc-quan-trong/pronunciation/", "structures": "/kien-thuc-quan-trong/ielts-structures/"}
 # 2026-12-08: each button opens its own section page (user: "each button will direct to new page"); lessons live under the sections (lessons/publish.py)
 IMG = {"vocabulary": "https://ggacademy.edu.vn/wp-content/uploads/2026/12/kien-thuc-tu-vung.jpg",
        "grammar": "https://ggacademy.edu.vn/wp-content/uploads/2026/12/kien-thuc-ngu-phap-toeic-reading.jpg",
@@ -70,7 +70,7 @@ HTML = """<style>
 <div class="ob-row">@@BTNS@@</div>
 @@PANELS@@
 </div>
-<script>(function(){var m={grammar:'/on-bai-cu/toeic-reading-grammar/',vocabulary:'/on-bai-cu/vocabulary/',structures:'/on-bai-cu/ielts-structures/'};
+<script>(function(){var m={grammar:'/kien-thuc-quan-trong/toeic-reading-grammar/',vocabulary:'/vocabulary/',structures:'/kien-thuc-quan-trong/ielts-structures/'};
 var h=location.hash.slice(1);if(m[h])location.replace(m[h]);})();</script>
 """.replace("@@BTNS@@", btns).replace("@@PANELS@@", panels)
 
@@ -89,7 +89,7 @@ if __name__ == "__main__":
         pid = json.load(open(IDF))["id"]
         wp.call("POST", f"pages/{pid}", {"meta": meta, "content": text, "title": "Kiến thức Quan trọng"})
     else:
-        p, _ = wp.call("POST", "pages", {"title": "Ôn bài cũ", "slug": "on-bai-cu", "status": "draft", "content": text, "meta": meta})
+        p, _ = wp.call("POST", "pages", {"title": "Ôn bài cũ", "slug": "kien-thuc-quan-trong", "status": "draft", "content": text, "meta": meta})
         pid = p["id"]; json.dump({"id": pid}, open(IDF, "w"))
     wp.call("DELETE", "elementor/v1/cache")
     p, _ = wp.call("GET", f"pages/{pid}?context=edit")

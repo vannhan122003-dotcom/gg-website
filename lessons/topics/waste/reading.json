@@ -1,0 +1,66 @@
+[
+ {
+  "type": "endings",
+  "items": [
+   [
+    "In a throwaway culture, goods",
+    "are quickly replaced.",
+    "“cheap, heavily wrapped and quickly replaced”"
+   ],
+   [
+    "Waste buried underground",
+    "may pollute water.",
+    "“may leak into water”"
+   ],
+   [
+    "Burning rubbish",
+    "saves room but can dirty the air.",
+    "“saves space, but … air pollution”"
+   ],
+   [
+    "Plastic bags",
+    "can harm animals in the wild.",
+    "“may injure wildlife”"
+   ],
+   [
+    "Dangerous items such as batteries",
+    "need separate collection.",
+    "“must be collected separately”"
+   ]
+  ],
+  "extra": [
+   "are always cheaper than food.",
+   "have no effect on land."
+  ]
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "The first step in managing waste is to ____ what is bought.",
+    "reduce",
+    "“reduce what is bought”"
+   ],
+   [
+    "Glass, paper and metal can be turned into new raw ____.",
+    "materials",
+    "“new raw materials”"
+   ],
+   [
+    "Food scraps can be turned into compost for ____.",
+    "gardens",
+    "“compost for gardens”"
+   ],
+   [
+    "Producers should design things that can be ____.",
+    "repaired",
+    "“can be repaired”"
+   ],
+   [
+    "A sustainable city sees waste as a ____.",
+    "resource",
+    "“as a resource”"
+   ]
+  ]
+ }
+]

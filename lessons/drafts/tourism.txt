@@ -1,0 +1,72 @@
+12|tourism|Tourism and Travel|Du lịch và Lữ hành|Travel and Its Price|Du lịch và cái giá của nó|A traveller looking at a mountain landscape
+[W]
+tourism|n|the business of providing services for people on holiday|du lịch|Tourism brings money to coastal towns.|The island depends heavily on tourism.|The growth of ____ has led to many new hotels.
+destination|n|the place to which someone is travelling|điểm đến|Da Nang is a popular destination.|The train reached its destination on time.|Before buying a ticket, travellers choose a ____.
+accommodation|n|a place to stay, such as a hotel or a rented room|chỗ ở|The price includes accommodation and breakfast.|Cheap accommodation is hard to find in summer.|Hotels and hostels are types of ____.
+attraction|n|an interesting place or thing that people visit|điểm tham quan|The old town is the main attraction.|The museum is a popular tourist attraction.|The waterfall is a natural ____ that draws thousands of visitors.
+heritage|n|old buildings, traditions and customs passed down over time|di sản|The temple is part of the national heritage.|The city protects its cultural heritage.|Ancient monuments are a precious part of a country’s ____.
+itinerary|n|a plan of a journey, showing places and times|lịch trình|The guide gave each visitor an itinerary.|The agency can change the itinerary on request.|The ____ shows which city the group will visit each day.
+souvenir|n|something kept to remember a place|quà lưu niệm|The shop sells a souvenir for every taste.|The postcard is a cheap souvenir.|Many visitors buy a small ____ to remember the trip.
+resort|n|a place where many people go for a holiday|khu nghỉ dưỡng|The family stayed at a beach resort.|A new ski resort opened last winter.|The ____ has three pools and a private beach.
+hospitality|n|friendly and generous treatment of guests|lòng hiếu khách|The village is famous for its hospitality.|Many graduates work in the hospitality industry.|Guests thanked the family for their warm ____.
+excursion|n|a short trip for pleasure|chuyến tham quan ngắn|The price includes an excursion to the caves.|The school arranged an excursion to a farm.|A half-day ____ to the islands leaves at eight.
+preserve|v|to keep something in its original state|bảo tồn|Laws help to preserve historic buildings.|The park aims to preserve rare plants.|Visitors’ fees are used to ____ the old citadel.
+erosion|n|the gradual wearing away of soil or stone|sự xói mòn|Heavy foot traffic causes erosion on the path.|Trees help to prevent erosion.|The slow wearing away of the cliff by waves is called ____.
+seasonal|adj|happening only at certain times of the year|theo mùa|Many hotel jobs are seasonal.|The café takes on seasonal staff in summer.|Work at a ski centre is often ____, ending when the snow melts.
+sustainable|adj|able to continue without damaging the environment|bền vững|The country promotes sustainable farming.|A sustainable plan protects nature for the future.|Cycling is a more ____ way to explore a town than driving.
+authentic|adj|real and not a copy|đích thực, chân thực|The restaurant serves authentic local dishes.|Travellers enjoy an authentic experience.|The museum confirmed that the painting is ____.
+[C]
+tourist attraction|a place that many visitors go to see|điểm thu hút khách du lịch|The bridge has become a famous tourist attraction.|Each tourist attraction charges a fee.|The Golden Bridge is a well-known ____ near Da Nang.
+package holiday|a holiday with travel and hotel sold together|kỳ nghỉ trọn gói|A package holiday is easy to book.|The agent offered a cheap package holiday.|Flights, hotel and transfers are included in a ____.
+local economy|the money and business of one area|kinh tế địa phương|Visitors support the local economy.|A new market can help the local economy.|Spending in small family shops strengthens the ____.
+off the beaten track|far from the places that most people visit|xa lối mòn, ít người lui tới|The guesthouse is off the beaten track.|Some travellers prefer places off the beaten track.|To avoid crowds, they chose a village ____.
+have an impact on|to affect something strongly|tác động đến|Large crowds have an impact on wildlife.|Prices have an impact on holiday choices.|Thousands of visitors can ____ a small island.
+[X]
+visitors|du khách
+litter|rác xả bừa bãi
+residents|cư dân
+crowds|đám đông
+fragile|mong manh, dễ tổn thương
+earnings|thu nhập
+[P]
+Few industries have grown as quickly as *tourism*.|Ít ngành nào phát triển nhanh như *du lịch*.
+Cheap flights allow millions of ~visitors~ to reach a *destination* that once seemed remote, and a package holiday often includes transport, *accommodation* and an *itinerary*.|Vé máy bay rẻ cho phép hàng triệu ~du khách~ đến được *điểm đến* từng có vẻ xa xôi, và một kỳ nghỉ trọn gói thường gồm đi lại, *chỗ ở* và *lịch trình*.
+This movement can greatly help the local economy.|Sự dịch chuyển này có thể giúp ích lớn cho kinh tế địa phương.
+Each tourist attraction needs guides and drivers, while ~residents~ earn money by offering *hospitality* or selling a handmade *souvenir*.|Mỗi điểm thu hút khách cần hướng dẫn viên và tài xế, còn ~cư dân~ kiếm tiền nhờ sự *hiếu khách* của mình hoặc bán *quà lưu niệm* thủ công.
+Income from tickets can also be used to *preserve* cultural *heritage*.|Tiền vé cũng có thể được dùng để *bảo tồn* *di sản* văn hoá.
+Nevertheless, large ~crowds~ have an impact on ~fragile~ places.|Tuy nhiên, những ~đám đông~ lớn tác động đến các địa điểm ~mong manh~.
+Footsteps cause *erosion*, ~litter~ spoils beaches, and a new *resort* may use water that farmers need.|Bước chân gây *xói mòn*, ~rác~ làm xấu bãi biển, và một *khu nghỉ dưỡng* mới có thể dùng nguồn nước mà nông dân cần.
+Employment is frequently *seasonal*, so ~earnings~ fall sharply in quiet months.|Việc làm thường *theo mùa*, nên ~thu nhập~ giảm mạnh trong những tháng vắng khách.
+One answer is *sustainable* travel.|Một lời giải là du lịch *bền vững*.
+Travellers can stay in family guesthouses, walk or cycle on each *excursion*, and choose places off the beaten track.|Du khách có thể ở nhà nghỉ gia đình, đi bộ hoặc đạp xe trong mỗi *chuyến tham quan*, và chọn những nơi ít người lui tới.
+Such trips often provide a more *authentic* experience than a crowded *attraction*.|Những chuyến đi như vậy thường đem lại trải nghiệm *chân thực* hơn một *điểm tham quan* đông đúc.
+Governments, for their part, can limit visitor numbers and protect natural areas, so that future generations are able to enjoy them too.|Về phần mình, chính phủ có thể giới hạn lượng khách và bảo vệ khu vực tự nhiên để thế hệ tương lai cũng được tận hưởng.
+Visitors also share responsibility by respecting local customs and taking their rubbish with them.|Du khách cũng chia sẻ trách nhiệm bằng cách tôn trọng phong tục địa phương và mang rác của mình đi.
+Before travelling, it is worth learning a few words of the local language, since a polite greeting is often warmly received.|Trước chuyến đi, nên học vài từ của tiếng địa phương, vì một lời chào lịch sự thường được đón nhận nồng hậu.
+Small choices of this kind cost very little, yet they make a real difference.|Những lựa chọn nhỏ như vậy tốn rất ít nhưng tạo ra khác biệt thật sự.
+[S]
+Low-cost air travel has made distant places easier to visit. Local people can benefit by working as guides and [drivers=tài xế]. However, many visitors can damage [beaches=bãi biển] with litter, and hotel jobs may disappear in quiet [months=tháng]. Travellers can help by staying in family [guesthouses=nhà nghỉ], and governments can limit visitor [numbers=số lượng].
+[MC]
+destination|accommodation;itinerary;souvenir
+accommodation|excursion;heritage;erosion
+itinerary|souvenir;resort;destination
+souvenir|itinerary;excursion;hospitality
+preserve|destroy;pollute;ignore
+erosion|heritage;hospitality;accommodation
+seasonal|permanent;authentic;urban
+package holiday|local economy;tourist attraction;rush hour
+tourist attraction|package holiday;local economy;supply chain
+off the beaten track|in the city centre;during rush hour;on the main road
+[F]
+Before booking, many families compare one {package holiday} with another and check the {accommodation}. A beach {resort} is relaxing, but some people prefer a village {off the beaten track}. There they can enjoy {authentic} food and the warm {hospitality} of residents. A short {excursion} with a local guide also supports the {local economy}. Visitors should remember that they {have an impact on} nature, so {sustainable} choices are important.
+[WR]
+tourism / contribute|Tourism contributes a great deal to the national income.
+destination / popular|Hoi An is a popular destination for foreign visitors.
+accommodation / expensive|Accommodation is expensive during the holiday season.
+heritage / protect|Governments must protect their cultural heritage.
+erosion / cause|Too many walkers can cause erosion.
+seasonal / job|Seasonal jobs do not provide a steady income.
+sustainable / encourage|Hotels should encourage sustainable travel.
+package holiday / convenient|A package holiday is convenient for busy families.
+local economy / benefit|The local economy benefits from foreign visitors.
+have an impact on / environment|Mass tourism can have an impact on the environment.

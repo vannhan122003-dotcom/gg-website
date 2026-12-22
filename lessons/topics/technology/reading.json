@@ -1,0 +1,55 @@
+[
+ {
+  "type": "tf",
+  "use": 3
+ },
+ {
+  "type": "endings",
+  "items": [
+   [
+    "Because personal information is collected in large amounts,",
+    "privacy is under threat.",
+    "“Companies gather large amounts of data about users, which threatens privacy”"
+   ],
+   [
+    "Weak passwords",
+    "help criminals to get into a network.",
+    "“weak passwords make it easy for criminals to enter a network”"
+   ],
+   [
+    "Poor internet access in remote areas",
+    "can hold back study and work.",
+    "“this digital divide can limit both education and work”"
+   ],
+   [
+    "Some older citizens",
+    "may need support before using new services.",
+    "“Older citizens … may need patient help”"
+   ]
+  ],
+  "extra": [
+   "has disappeared completely",
+   "is cheaper in cities than in villages"
+  ]
+ },
+ {
+  "type": "short",
+  "items": [
+   [
+    "Which kind of device is given as an example of a camera, a map and a bank?",
+    "phone",
+    "“A single device, such as a phone”"
+   ],
+   [
+    "What may some people develop towards screens?",
+    "addiction",
+    "“Some people develop an addiction to screens”"
+   ],
+   [
+    "What should governments provide besides affordable connections? Basic computer ____.",
+    "training",
+    "“basic computer training”"
+   ]
+  ]
+ }
+]

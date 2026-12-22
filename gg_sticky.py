@@ -6,7 +6,7 @@ LOGO = UP + "2026/07/Logo-GG-1-895x1024.png"
 IDP = UP + "2026/11/idp-ielts-logo.png"
 IELTS_R = "https://ggacademy.edu.vn/ielts-reading/"
 TOEIC_R = "https://ggacademy.edu.vn/toeic-reading/"
-NAV = [("Trang chủ", SITE), ("Về GG", SITE + "ve-gg/"), ("Khóa học", SITE + "khoa-hoc/"), ("Góc học viên", SITE + "goc-hoc-vien/"), ("Liên hệ", SITE + "lien-he/"), ("Kiến thức Quan trọng", SITE + "on-bai-cu/")]
+NAV = [("Trang chủ", SITE), ("Về GG", SITE + "ve-gg/"), ("Khóa học", SITE + "khoa-hoc/"), ("Góc học viên", SITE + "goc-hoc-vien/"), ("Liên hệ", SITE + "lien-he/"), ("Kiến thức Quan trọng", SITE + "kien-thuc-quan-trong/")]
 _nav = "".join(f'<a href="{u}">{t}</a>' for t, u in NAV)
 
 STICKY = """
@@ -17,18 +17,18 @@ STICKY = """
 body.admin-bar .ggs{top:32px}
 .ggs.show{transform:translateY(0)}
 /* «Ôn bài cũ» menu item: last, set apart, always yellow + catchy; reacts on hover / click / current page */
-:is(.ggb,.ggb-site,.ggs) a[href$="/on-bai-cu/"]{background:linear-gradient(135deg,#FFE14D,#FFC107)!important;color:#3a2a00!important;text-shadow:none!important;
+:is(.ggb,.ggb-site,.ggs) a[href$="/kien-thuc-quan-trong/"]{background:linear-gradient(135deg,#FFE14D,#FFC107)!important;color:#3a2a00!important;text-shadow:none!important;
   font-weight:800!important;padding:7px 16px!important;border-radius:999px!important;border-bottom:0!important;margin-left:12px;margin-right:14px;align-self:center;
   box-shadow:0 3px 12px rgba(255,193,7,.55);animation:ggob 2.4s ease-in-out infinite;white-space:nowrap;display:inline-block;
   transition:transform .18s ease,filter .18s ease,background .18s ease!important}
-:is(.ggb,.ggb-site,.ggs) a[href$="/on-bai-cu/"]:hover{transform:translateY(-2px) scale(1.05);filter:brightness(1.07);animation-play-state:paused;box-shadow:0 8px 20px rgba(255,193,7,.7)}
-:is(.ggb,.ggb-site,.ggs) a[href$="/on-bai-cu/"]:active{transform:scale(.94);filter:brightness(.95)}
-:is(.ggb,.ggb-site,.ggs) a[href$="/on-bai-cu/"].on{background:linear-gradient(135deg,#FFD23F,#FFB300)!important;color:#0f4d3f!important;animation:none;
+:is(.ggb,.ggb-site,.ggs) a[href$="/kien-thuc-quan-trong/"]:hover{transform:translateY(-2px) scale(1.05);filter:brightness(1.07);animation-play-state:paused;box-shadow:0 8px 20px rgba(255,193,7,.7)}
+:is(.ggb,.ggb-site,.ggs) a[href$="/kien-thuc-quan-trong/"]:active{transform:scale(.94);filter:brightness(.95)}
+:is(.ggb,.ggb-site,.ggs) a[href$="/kien-thuc-quan-trong/"].on{background:linear-gradient(135deg,#FFD23F,#FFB300)!important;color:#0f4d3f!important;animation:none;
   box-shadow:0 0 0 3px #fff,0 0 0 5px #0f4d3f,0 6px 16px rgba(15,77,63,.3)}
-:is(.ggb,.ggb-site) .mnav a[href$="/on-bai-cu/"],.ggs .mn a[href$="/on-bai-cu/"]{margin:6px 0 0;text-align:center}
+:is(.ggb,.ggb-site) .mnav a[href$="/kien-thuc-quan-trong/"],.ggs .mn a[href$="/kien-thuc-quan-trong/"]{margin:6px 0 0;text-align:center}
 :is(.ggb,.ggb-site) .nav,.ggs .nv{align-items:center!important}
 @keyframes ggob{0%,100%{box-shadow:0 3px 12px rgba(255,193,7,.45)}50%{box-shadow:0 3px 20px 4px rgba(255,193,7,.85)}}
-@media (prefers-reduced-motion:reduce){:is(.ggb,.ggb-site,.ggs) a[href$="/on-bai-cu/"]{animation:none}}
+@media (prefers-reduced-motion:reduce){:is(.ggb,.ggb-site,.ggs) a[href$="/kien-thuc-quan-trong/"]{animation:none}}
 .ggs *{box-sizing:border-box}
 .ggs a{text-decoration:none;color:inherit}
 .ggs .in{max-width:1140px;margin:0 auto;padding:0 24px;height:60px;display:flex;align-items:center;gap:20px}
@@ -37,6 +37,8 @@ body.admin-bar .ggs{top:32px}
 .ggs .nv{display:flex;gap:20px;font-size:14.5px;font-weight:500;margin-left:auto}
 .ggs .nv a:hover{color:#1f7a5c}
 .ggs .nv a.on{color:#0f4d3f;font-weight:700}
+.ggs .in{max-width:1260px;gap:14px}.ggs .nv{gap:14px}.ggs .nv a,.ggs .idp,.ggs .rd{white-space:nowrap;flex:none}
+@media(min-width:1025px) and (max-width:1200px){html body .ggs .idp{zoom:.72}.ggs .lg{font-size:14px}.ggs .rdb{font-size:12.5px!important;padding:8px 11px!important}.ggs .in{gap:10px;padding:0 14px}.ggs .nv{gap:10px;font-size:13.5px}}
 .ggs .idp{display:flex;align-items:center;gap:8px;padding:5px 10px;border-radius:10px;background:linear-gradient(135deg,#fff,#e9ecef);border:1px solid #dde2e6}
 .ggs .idp span{font-size:9px;font-weight:800;letter-spacing:1px;color:#4a5158;line-height:1.15;text-align:center}
 .ggs .idp img{height:15px;width:auto}

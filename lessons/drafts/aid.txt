@@ -1,0 +1,103 @@
+50|aid|International Cooperation and Aid|Hợp tác và Viện trợ quốc tế|Helping Across Borders|Giúp nhau xuyên biên giới|A signing handshake and aid workers handing out supplies
+[W]
+aid|n|help such as money, food or medicine given to people in need|viện trợ|The country sent food aid after the earthquake.|Medical aid reached the village by boat.|Money or supplies given to help a country or people is ____.
+cooperation|n|working together for a shared aim|sự hợp tác|Trade depends on cooperation between nations.|The two universities signed an agreement on cooperation.|Countries working together towards a common aim show ____.
+organisation|n|an official group with a particular purpose|tổ chức|The organisation works in forty countries.|A health organisation trains local nurses.|An official body set up for a particular purpose is an ____.
+agreement|n|an arrangement accepted by two or more sides|hiệp định, thoả thuận|The leaders signed an agreement on clean energy.|Both sides respect the agreement.|A decision that two or more sides accept is an ____.
+treaty|n|a formal written agreement between countries|hiệp ước|The treaty protects the forests of the region.|Many nations signed the treaty.|A formal written agreement between governments is a ____.
+donor|n|a person or country that gives help or money|nhà tài trợ|Japan is a major donor to the project.|Each donor receives a yearly report.|A person or nation that gives money to a cause is a ____.
+crisis|n|a time of great difficulty or danger|cuộc khủng hoảng|The food crisis affected millions.|Leaders met to discuss the crisis.|A period of serious trouble that needs urgent action is a ____.
+peace|n|a state without war or violence|hoà bình|The two nations have lived in peace for decades.|Education helps to build peace.|A time when there is no war is ____.
+emergency|n|a sudden serious event needing quick action|tình huống khẩn cấp|Doctors flew in to deal with the emergency.|The government declared an emergency.|A sudden dangerous situation that needs immediate action is an ____.
+expert|n|a person with special knowledge or skill|chuyên gia|A water expert advised the villagers.|Each expert spends a month training local staff.|A person who knows a great deal about a subject is an ____.
+deliver|v|to take goods to a place or person|chuyển, giao|Trucks deliver rice to remote areas.|Volunteers deliver medicine to the sick.|To take supplies to the people who need them is to ____ them.
+negotiate|v|to discuss in order to reach an agreement|đàm phán|Ministers meet to negotiate new trade rules.|The two sides agreed to negotiate.|To talk formally in order to reach a settlement is to ____.
+fund|v|to provide money for something|tài trợ|Several banks fund the new hospital.|The charity will fund school meals.|To give the money needed for a project is to ____ it.
+global|adj|affecting the whole world|toàn cầu|Disease is a global problem.|The internet created a global market.|Something that concerns every part of the world is ____.
+humanitarian|adj|concerned with reducing human suffering|nhân đạo|Humanitarian workers set up a clinic.|The ship carried humanitarian supplies.|Work that aims to save lives and reduce suffering is ____.
+[C]
+developing nation|a country whose economy is still growing|quốc gia đang phát triển|A developing nation may need help to build roads.|The loan supports a developing nation.|A country that is still building its industry and services is a ____.
+foreign aid|help given by one country to another|viện trợ nước ngoài|Part of the school was paid for by foreign aid.|Foreign aid can improve public health.|Money or goods that one government gives to another is ____.
+poverty line|the level of income below which people are very poor|chuẩn nghèo|Many families live below the poverty line.|The poverty line differs between countries.|The income level used to decide who is poor is the ____.
+climate action|steps taken to deal with climate change|hành động vì khí hậu|The summit called for urgent climate action.|Young people demand climate action.|Measures to limit climate change are called ____.
+join forces|to work together to achieve something|hợp lực|Charities join forces to fight hunger.|Neighbouring states join forces against floods.|To combine efforts with others is to ____.
+[X]
+vaccines|vắc-xin
+borders|biên giới
+dependence|sự lệ thuộc
+skills|kỹ năng
+[P]
+Many of today's problems do not stop at ~borders~.|Nhiều vấn đề ngày nay không dừng lại ở ~biên giới~.
+Disease, climate change and a financial *crisis* can affect the whole world, so *global* *cooperation* is essential.|Dịch bệnh, biến đổi khí hậu và *khủng hoảng* tài chính có thể ảnh hưởng cả thế giới, nên *hợp tác* *toàn cầu* là thiết yếu.
+Governments meet to *negotiate* solutions.|Chính phủ các nước gặp nhau để *đàm phán* giải pháp.
+When they reach an *agreement*, they may sign a formal *treaty* to protect *peace*, encourage trade or support climate action.|Khi đạt được *thoả thuận*, họ có thể ký *hiệp ước* chính thức để bảo vệ *hoà bình*, thúc đẩy thương mại hay ủng hộ hành động vì khí hậu.
+International help is another form of cooperation.|Trợ giúp quốc tế là một hình thức hợp tác khác.
+After an *emergency*, a *humanitarian* *organisation* can *deliver* food, shelter and ~vaccines~ within days.|Sau một *tình huống khẩn cấp*, một *tổ chức* *nhân đạo* có thể *chuyển* lương thực, chỗ ở và ~vắc-xin~ chỉ trong vài ngày.
+Long-term foreign aid is different.|Viện trợ nước ngoài dài hạn thì khác.
+A *donor* may *fund* schools, clean water or roads in a developing nation, and send an *expert* to teach new ~skills~.|Một *nhà tài trợ* có thể *rót vốn* cho trường học, nước sạch hay đường sá ở một quốc gia đang phát triển, và cử *chuyên gia* đến truyền đạt ~kỹ năng~ mới.
+Such projects can lift families above the poverty line.|Những dự án như vậy có thể giúp các gia đình vượt lên trên chuẩn nghèo.
+However, *aid* is not always effective.|Tuy nhiên, *viện trợ* không phải lúc nào cũng hiệu quả.
+Money may be wasted through poor planning or corruption, and some critics warn of ~dependence~.|Tiền có thể bị lãng phí do lập kế hoạch kém hoặc tham nhũng, và một số người phê bình cảnh báo về ~sự lệ thuộc~.
+The best programmes therefore listen to local people and train them to continue the work.|Vì vậy các chương trình tốt nhất lắng nghe người dân địa phương và đào tạo họ để tiếp tục công việc.
+When rich and poor countries join forces as partners, both can benefit from a safer and more stable world.|Khi nước giàu và nước nghèo hợp lực như những đối tác, cả hai đều có thể được lợi từ một thế giới an toàn và ổn định hơn.
+Ordinary people can take part too.|Người dân bình thường cũng có thể góp phần.
+Students may learn about other countries through exchange programmes, raise money for relief work or volunteer for trusted groups.|Sinh viên có thể tìm hiểu các nước khác qua chương trình trao đổi, gây quỹ cho công tác cứu trợ hoặc làm tình nguyện cho các nhóm uy tín.
+These experiences build understanding between cultures, which is the basis of lasting peace and trust.|Những trải nghiệm này xây dựng sự hiểu biết giữa các nền văn hoá, nền tảng của hoà bình và lòng tin bền vững.
+[TF]
+Some problems affect many countries at once.|TRUE|“can affect the whole world”
+Aid groups can bring supplies within days of a crisis.|TRUE|“within days”
+Foreign aid always achieves its aims.|FALSE|“aid is not always effective”
+The United States gives more aid than any other country.|NOT GIVEN|Bài không so sánh các nước viện trợ.
+Most treaties last for fifty years.|NOT GIVEN|Bài không nói thời hạn.
+[R]
+{"type":"completion","items":[["Countries may sign a treaty to protect ____.","peace","“to protect peace”"],["A donor may pay for schools, clean water or ____.","roads","“schools, clean water or roads”"],["Money can be wasted through poor planning or ____.","corruption","“poor planning or corruption”"],["The best programmes listen to local ____.","people","“listen to local people”"],["Rich and poor countries should work together as ____.","partners","“join forces as partners”"]]}
+[MC]
+donor|victim;refugee;borrower
+treaty|budget;headline;receipt
+peace|war;crisis;conflict
+expert|beginner;victim;tourist
+negotiate|deliver;destroy;evacuate
+fund|cancel;criticise;borrow
+humanitarian|commercial;military;political
+poverty line|sea level;death toll;food chain
+join forces|fall out;give up;stand aside
+climate action|culture shock;peer pressure;screen time
+[F]
+After a flood, a {developing nation} may need {aid}. A {donor} can {fund} repairs, and an {expert} can give advice. A {humanitarian} {organisation} can {deliver} food during the {emergency}. Such {cooperation} shows how countries join forces.
+[WR]
+aid / flood|Emergency aid arrived soon after the flood.
+cooperation / country|Cooperation between countries helps to solve problems.
+organisation / help|The organisation offers help to refugees.
+agreement / sign|The two sides will sign an agreement next week.
+treaty / protect|The treaty aims to protect rare animals.
+donor / money|A generous donor gave money for the clinic.
+crisis / government|Every government must act quickly in a crisis.
+peace / build|Friendly exchange helps to build peace.
+emergency / doctor|Doctors respond quickly in an emergency.
+deliver / food|Boats deliver food to flooded villages.
+negotiate / trade|Nations negotiate new terms of trade.
+fund / school|Foreign donors often fund a new school.
+global / problem|Plastic pollution is a global problem.
+foreign aid / health|Foreign aid can improve the health of children.
+poverty line / family|Some families still live below the poverty line.
+[EV]
+Nước này đã gửi lương thực viện trợ sau trận động đất.|Viện trợ y tế đến được ngôi làng bằng thuyền.
+Thương mại phụ thuộc vào sự hợp tác giữa các quốc gia.|Hai trường đại học đã ký thoả thuận hợp tác.
+Tổ chức này hoạt động ở bốn mươi quốc gia.|Một tổ chức y tế đào tạo y tá địa phương.
+Các nhà lãnh đạo đã ký thoả thuận về năng lượng sạch.|Cả hai bên đều tôn trọng thoả thuận.
+Hiệp ước bảo vệ rừng trong khu vực.|Nhiều quốc gia đã ký hiệp ước.
+Nhật Bản là nhà tài trợ lớn của dự án.|Mỗi nhà tài trợ nhận được báo cáo hằng năm.
+Khủng hoảng lương thực ảnh hưởng đến hàng triệu người.|Các nhà lãnh đạo họp bàn về cuộc khủng hoảng.
+Hai nước đã sống trong hoà bình nhiều thập kỷ.|Giáo dục góp phần xây dựng hoà bình.
+Các bác sĩ bay đến để ứng phó tình huống khẩn cấp.|Chính phủ đã ban bố tình trạng khẩn cấp.
+Một chuyên gia về nước đã tư vấn cho dân làng.|Mỗi chuyên gia dành một tháng đào tạo nhân viên địa phương.
+Xe tải chở gạo đến vùng sâu vùng xa.|Tình nguyện viên đưa thuốc đến người bệnh.
+Các bộ trưởng họp để đàm phán quy tắc thương mại mới.|Hai bên đã đồng ý đàm phán.
+Một số ngân hàng tài trợ cho bệnh viện mới.|Tổ chức từ thiện sẽ tài trợ bữa ăn học đường.
+Dịch bệnh là vấn đề toàn cầu.|Internet đã tạo ra một thị trường toàn cầu.
+Nhân viên cứu trợ nhân đạo đã lập một phòng khám.|Con tàu chở hàng nhân đạo.
+Một quốc gia đang phát triển có thể cần giúp đỡ để làm đường.|Khoản vay hỗ trợ một nước đang phát triển.
+Một phần ngôi trường được xây bằng viện trợ nước ngoài.|Viện trợ nước ngoài có thể cải thiện y tế cộng đồng.
+Nhiều gia đình sống dưới chuẩn nghèo.|Chuẩn nghèo ở mỗi nước một khác.
+Hội nghị kêu gọi hành động khẩn cấp vì khí hậu.|Người trẻ đòi hỏi hành động vì khí hậu.
+Các tổ chức từ thiện hợp lực chống nạn đói.|Các nước láng giềng chung sức chống lũ.

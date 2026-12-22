@@ -1,0 +1,36 @@
+[
+ {
+  "type": "tf",
+  "use": 5
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "The process of finding new staff has become very ____.",
+    "competitive",
+    "“recruitment has become highly competitive”"
+   ],
+   [
+    "An employee who meets every ____ may be promoted.",
+    "deadline",
+    "“meets every deadline may earn promotion”"
+   ],
+   [
+    "People who often work overtime may lose their work-life ____.",
+    "balance",
+    "“may lose their work-life balance”"
+   ],
+   [
+    "Because of ____, some workers may no longer be needed.",
+    "automation",
+    "“Automation may make some workers redundant”"
+   ],
+   [
+    "Experienced staff can share their ____ with beginners.",
+    "knowledge",
+    "“share their knowledge”"
+   ]
+  ]
+ }
+]

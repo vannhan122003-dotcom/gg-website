@@ -15,7 +15,7 @@ UP = "https://ggacademy.edu.vn/wp-content/uploads/"
 LOGO = UP + "2026/07/Logo-GG-1-895x1024.png"
 IDP = UP + "2026/11/idp-ielts-logo.png"
 SITE = "https://ggacademy.edu.vn/"
-NAV = [("Trang chủ", SITE), ("Về GG", SITE + "ve-gg/"), ("Khóa học", SITE + "khoa-hoc/"), ("Góc học viên", SITE + "goc-hoc-vien/"), ("Liên hệ", SITE + "lien-he/"), ("Ôn bài cũ", SITE + "on-bai-cu/")]
+NAV = [("Trang chủ", SITE), ("Về GG", SITE + "ve-gg/"), ("Khóa học", SITE + "khoa-hoc/"), ("Góc học viên", SITE + "goc-hoc-vien/"), ("Liên hệ", SITE + "lien-he/"), ("Ôn bài cũ", SITE + "kien-thuc-quan-trong/")]
 nav = "".join(f'<a href="{u}">{t}</a>' for t, u in NAV)
 msgs = [("Chào mừng bạn đến với GG Academy", "Welcome to GG Academy"), ("Luyện thi IELTS &amp; TOEIC - Đà Nẵng", "IELTS &amp; TOEIC prep - Da Nang"),
         ("GG Academy - Đối tác Bạc của IDP IELTS", "GG Academy - IDP IELTS Silver Partner"), ("Thực hành Reading miễn phí", "Free Reading practice")]

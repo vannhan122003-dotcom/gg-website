@@ -1,0 +1,102 @@
+43|community|Community and Volunteering|Cộng đồng và Hoạt động tình nguyện|Lending a Hand|Chung một bàn tay|A group of young volunteers outdoors
+[W]
+volunteer|n|a person who works without being paid|tình nguyện viên|Each volunteer gives two hours a week.|The museum needs one volunteer at weekends.|A person who works without pay to help others is a ____.
+charity|n|an organisation that helps people in need|tổ chức từ thiện|The charity provides meals for old people.|A local charity collects used clothes.|An organisation set up to help people in need is a ____.
+donation|n|money or goods given to help|khoản quyên góp|The school made a donation of books.|Every donation helps the children's ward.|Money or goods given to a good cause is a ____.
+campaign|n|a planned set of actions to reach a goal|chiến dịch|The campaign asks residents to plant trees.|A blood donation campaign starts on Monday.|An organised effort to achieve a particular aim is a ____.
+neighbourhood|n|an area of a town and the people who live there|khu phố|The neighbourhood has a small park.|Everyone in the neighbourhood knows the baker.|The area around a home and its people form a ____.
+resident|n|a person who lives in a place|cư dân|Every resident received a leaflet.|An elderly resident needs help with shopping.|A person who lives in a particular place is a ____.
+cooperation|n|working together for the same purpose|sự hợp tác|The project depends on the cooperation of families.|Good cooperation saves time and money.|Working together towards a shared aim is ____.
+contribution|n|something given or done to help|sự đóng góp|Each member makes a contribution to the work.|The doctor received an award for a great contribution to public health.|The part that a person adds to a shared effort is a ____.
+responsibility|n|a duty to deal with something|trách nhiệm|Keeping streets clean is a shared responsibility.|Parents have a responsibility to their children.|A duty that a person is expected to carry out is a ____.
+organise|v|to plan and arrange an event or activity|tổ chức|Students organise a clean-up day.|The club will organise a food collection.|To plan and arrange an event is to ____ it.
+participate|v|to take part in an activity|tham gia|Many retired people participate in the programme.|All pupils may participate in the event.|To take part in an activity is to ____ in it.
+support|v|to help someone or something|hỗ trợ|Local shops support the sports team.|The fund is used to support poor students.|To give help to a person or a cause is to ____ them.
+benefit|v|to receive or give an advantage|mang lại lợi ích, được hưởng lợi|The new library will benefit the whole village.|Both sides benefit from the exchange.|To gain an advantage from something is to ____ from it.
+generous|adj|willing to give more than expected|hào phóng|A generous shop owner gave free food.|The family made a generous gift.|A person who gives freely and willingly is ____.
+voluntary|adj|done by choice and without payment|tự nguyện|The work is entirely voluntary.|Attendance at the evening classes is voluntary.|Work that people choose to do without pay is ____.
+[C]
+give back|to do something good in return for help received|đền đáp|Many graduates want to give back to their home town.|Volunteering is a way to give back.|To help a place that once helped you is to ____.
+raise money|to collect money for a purpose|gây quỹ|The class sells cakes to raise money.|Concerts can raise money for hospitals.|To collect funds for a good cause is to ____.
+those in need|people who lack basic things|người khó khăn|The food is delivered to those in need.|Warm coats were collected for those in need.|People who do not have enough to live on are ____.
+social skills|the abilities needed to get on with others|kỹ năng giao tiếp xã hội|Team activities improve social skills.|Good social skills help at work.|The abilities used to talk and work with others are ____.
+sense of belonging|the feeling of being part of a group|cảm giác thuộc về|A local club gives people a sense of belonging.|Shared work creates a sense of belonging.|The feeling of being accepted as part of a group is a ____.
+[X]
+loneliness|sự cô đơn
+tutoring|dạy kèm
+neighbours|hàng xóm
+experience|kinh nghiệm
+[P]
+A strong community does not appear by itself.|Một cộng đồng vững mạnh không tự nhiên mà có.
+It is built when each *resident* accepts some *responsibility* for the *neighbourhood*.|Nó được xây dựng khi mỗi *cư dân* nhận một phần *trách nhiệm* với *khu phố*.
+One common way to *participate* is to become a *volunteer*.|Một cách *tham gia* phổ biến là trở thành *tình nguyện viên*.
+This work is *voluntary*, so people give their time without payment.|Đây là công việc *tự nguyện*, người ta bỏ thời gian mà không nhận thù lao.
+Some help a *charity* to raise money, while others *organise* a clean-up *campaign* or offer free ~tutoring~.|Có người giúp một *tổ chức từ thiện* gây quỹ, người khác *tổ chức* *chiến dịch* dọn vệ sinh hoặc mở lớp ~dạy kèm~ miễn phí.
+*Generous* ~neighbours~ may make a *donation* of food or clothes to *support* those in need.|Những người ~hàng xóm~ *hào phóng* có thể *quyên góp* thức ăn hay quần áo để *hỗ trợ* người khó khăn.
+Such activities *benefit* both sides.|Những hoạt động như vậy *mang lại lợi ích* cho cả hai phía.
+People who receive help feel less alone, and helpers gain ~experience~ and better social skills.|Người được giúp bớt cô đơn, còn người giúp có thêm ~kinh nghiệm~ và kỹ năng giao tiếp tốt hơn.
+Working side by side also encourages *cooperation* and creates a sense of belonging.|Cùng sát cánh làm việc còn khuyến khích *sự hợp tác* và tạo cảm giác thuộc về.
+This is especially valuable in large cities, where ~loneliness~ is common.|Điều này đặc biệt quý ở các thành phố lớn, nơi ~sự cô đơn~ rất phổ biến.
+Not everyone has many free hours, but even a small *contribution* counts.|Không phải ai cũng có nhiều giờ rảnh, nhưng một *đóng góp* nhỏ cũng đáng kể.
+Visiting an old person once a week or collecting litter on one street is a simple way to give back.|Thăm một cụ già mỗi tuần một lần hay nhặt rác trên một con phố là cách đơn giản để đền đáp.
+Schools can introduce pupils to these habits early.|Trường học có thể giúp học sinh làm quen với những thói quen này từ sớm.
+Local leaders also have a part to play.|Lãnh đạo địa phương cũng có phần việc của mình.
+They can provide meeting rooms, share information about problems and thank the people who help, so that more residents feel encouraged to join.|Họ có thể cung cấp phòng họp, chia sẻ thông tin về những vấn đề đang tồn tại và cảm ơn người đã giúp đỡ, để thêm nhiều cư dân được khích lệ tham gia.
+[TF]
+Volunteers are paid a small salary.|FALSE|“people give their time without payment”
+Helping others can improve the helper's social skills.|TRUE|“helpers gain experience and better social skills”
+Loneliness is often found in big cities.|TRUE|“in large cities, where loneliness is common”
+Women volunteer more often than men.|NOT GIVEN|Bài không so sánh nam và nữ.
+Charities receive most of their money from the government.|NOT GIVEN|Bài không nói về tiền của chính phủ.
+[R]
+{"type":"mcq","items":[["When is a strong community built?","When residents accept responsibility",["When new houses appear","When taxes are lower","When more shops open"],"“when each resident accepts some responsibility”"],["What may generous neighbours give?","Food or clothes",["Cars","Land","Computers"],"“a donation of food or clothes”"],["What does working side by side encourage?","Cooperation",["Competition","Rebellion","Shopping"],"“encourages cooperation”"],["Which is given as a simple way to give back?","Collecting litter on one street",["Buying a house","Moving to a city","Taking an exam"],"“collecting litter on one street”"],["Who can introduce pupils to these habits?","Schools",["Banks","Factories","Airlines"],"“Schools can introduce pupils to these habits early”"]]}
+[MC]
+charity|campaign;neighbourhood;resident
+donation|campaign;charity;duty
+neighbourhood|campaign;donation;charity
+cooperation|competition;donation;charity
+generous|selfish;anxious;impulsive
+voluntary|compulsory;commercial;expensive
+organise|support;cancel;attend
+raise money|give back;save time;waste money
+give back|take over;run out;break out
+sense of belonging|rise in salary;lack of interest;time of crisis
+[F]
+Every {resident} can do something for the {neighbourhood}. A student may work as a {volunteer} for a {charity}. A family may give a {donation} to {those in need}. Friends can {organise} a market to {raise money}. Such {cooperation} helps people to {give back} and builds a sense of belonging.
+[WR]
+volunteer / hospital|A volunteer at a hospital can comfort patients.
+charity / help|The charity helps homeless people in winter.
+donation / book|The library welcomes every donation of books.
+campaign / environment|The campaign aims to protect the environment.
+neighbourhood / safe|Watchful neighbours make a neighbourhood safe.
+resident / meeting|Each resident may attend the monthly meeting.
+cooperation / success|Cooperation is the key to success.
+contribution / society|Every job makes a contribution to society.
+responsibility / share|Citizens share the responsibility for public places.
+organise / event|Students organise an event for children.
+participate / activity|Young people should participate in local activities.
+support / family|Neighbours often support a family in difficulty.
+generous / gift|A generous gift paid for the new playground.
+raise money / school|The concert will raise money for a village school.
+social skills / team|Working in a team develops social skills.
+[EV]
+Mỗi tình nguyện viên dành ra hai giờ mỗi tuần.|Bảo tàng cần một tình nguyện viên vào cuối tuần.
+Tổ chức từ thiện cung cấp suất ăn cho người già.|Một tổ chức từ thiện địa phương thu gom quần áo cũ.
+Trường đã quyên góp sách.|Mỗi khoản quyên góp đều giúp ích cho khoa nhi.
+Chiến dịch kêu gọi người dân trồng cây.|Chiến dịch hiến máu bắt đầu vào thứ Hai.
+Khu phố có một công viên nhỏ.|Ai trong khu phố cũng biết người thợ làm bánh.
+Mỗi cư dân đều nhận được tờ rơi.|Một cư dân lớn tuổi cần người giúp đi chợ.
+Dự án phụ thuộc vào sự hợp tác của các gia đình.|Hợp tác tốt giúp tiết kiệm thời gian và tiền bạc.
+Mỗi thành viên đều đóng góp vào công việc.|Vị bác sĩ được trao giải vì đóng góp lớn cho y tế cộng đồng.
+Giữ đường phố sạch là trách nhiệm chung.|Cha mẹ có trách nhiệm với con cái.
+Sinh viên tổ chức ngày tổng vệ sinh.|Câu lạc bộ sẽ tổ chức quyên góp thực phẩm.
+Nhiều người nghỉ hưu tham gia chương trình.|Tất cả học sinh đều có thể tham gia sự kiện.
+Các cửa hàng địa phương hỗ trợ đội thể thao.|Quỹ được dùng để giúp sinh viên nghèo.
+Thư viện mới sẽ mang lại lợi ích cho cả làng.|Cả hai bên đều được lợi từ việc trao đổi.
+Một chủ cửa hàng hào phóng đã tặng thức ăn.|Gia đình đã tặng một món quà hậu hĩnh.
+Công việc này hoàn toàn tự nguyện.|Việc tham dự các lớp buổi tối là tự nguyện.
+Nhiều người tốt nghiệp muốn đền đáp quê hương.|Làm tình nguyện là một cách đền đáp.
+Cả lớp bán bánh để gây quỹ.|Các buổi hoà nhạc có thể gây quỹ cho bệnh viện.
+Thức ăn được chuyển đến người khó khăn.|Áo ấm được quyên góp cho người thiếu thốn.
+Hoạt động nhóm cải thiện kỹ năng giao tiếp.|Kỹ năng giao tiếp tốt giúp ích trong công việc.
+Câu lạc bộ địa phương cho người ta cảm giác gắn bó.|Cùng làm việc tạo nên cảm giác thuộc về.

@@ -1,0 +1,69 @@
+17|language|Language and Communication|Ngôn ngữ và Giao tiếp|More Than Words|Hơn cả lời nói|Three young people talking outdoors
+[W]
+communication|n|the sharing of information and ideas|sự giao tiếp|Good communication prevents mistakes.|The internet has changed communication.|Sending and receiving messages is a form of ____.
+bilingual|adj|able to use two languages well|song ngữ|The school offers bilingual classes.|A bilingual guide helped the visitors.|A child who speaks both Vietnamese and English well is ____.
+fluent|adj|able to speak or write easily and well|lưu loát|The interpreter is fluent in Japanese.|Daily practice makes learners more fluent.|A person who speaks smoothly without stopping is ____.
+accent|n|a way of pronouncing words linked to a place|giọng, âm giọng|The presenter speaks with a northern accent.|The accent is difficult to follow.|The way people from a region pronounce words is their ____.
+dialect|n|a form of a language used in one area|phương ngữ|Each province may have its own dialect.|The song is written in a local dialect.|A regional variety with its own words and grammar is a ____.
+vocabulary|n|all the words that a person knows or uses|vốn từ vựng|Reading widens vocabulary.|The lesson teaches new vocabulary.|The more books a learner reads, the richer the ____ becomes.
+gesture|n|a movement of the hand or head that shows meaning|cử chỉ|A nod is a common gesture.|The same gesture can be rude elsewhere.|Waving goodbye is a ____.
+translate|v|to change words from one language into another|dịch|Software can translate a menu.|The task is to translate the letter.|An expert was asked to ____ the contract into English.
+interpret|v|to change spoken words into another language, or to explain meaning|phiên dịch, diễn giải|A student was able to interpret for the guests.|People may interpret silence differently.|At the meeting, someone was needed to ____ the speech aloud.
+misunderstanding|n|a failure to understand correctly|sự hiểu lầm|A short call cleared up the misunderstanding.|Unclear emails cause misunderstanding.|When a joke is taken seriously, a ____ may arise.
+pronunciation|n|the way in which a word is said|cách phát âm|Listening improves pronunciation.|The dictionary shows the pronunciation.|The sounds used to say a word are its ____.
+literacy|n|the ability to read and write|khả năng đọc viết|Literacy opens many doors.|The charity runs adult literacy classes.|A person who cannot read lacks basic ____.
+express|v|to show a thought or feeling|bày tỏ|Children learn to express their needs.|It is hard to express such joy.|Words help people to ____ opinions clearly.
+extinct|adj|no longer existing or used|tuyệt chủng, biến mất|Some languages are now extinct.|The dodo is an extinct bird.|A language with no living speakers is ____.
+context|n|the situation that helps to explain meaning|ngữ cảnh|Guess the word from the context.|The remark was taken out of context.|The same sentence can mean different things depending on ____.
+[C]
+mother tongue|the first language learned as a child|tiếng mẹ đẻ|Vietnamese is the mother tongue of most residents.|Lessons in the mother tongue help young pupils.|The language spoken at home from birth is the ____.
+foreign language|a language from another country|ngoại ngữ|Learning a foreign language takes patience.|The job requires a foreign language.|For most Vietnamese pupils, French is a ____.
+body language|messages shown by posture, face and movement|ngôn ngữ cơ thể|Body language can reveal nervousness.|Good speakers use open body language.|Crossed arms and a frown are examples of ____.
+face to face|meeting directly in the same place|trực tiếp, mặt đối mặt|It is better to talk face to face.|The teams met face to face.|Without screens, two people can discuss a problem ____.
+get a message across|to make others understand an idea|truyền đạt được thông điệp|A picture can get a message across quickly.|Simple words help to get a message across.|Good speakers know how to ____.
+[X]
+speakers|người nói
+tone|giọng điệu
+emojis|biểu tượng cảm xúc
+minority|dân tộc thiểu số, thiểu số
+elders|người lớn tuổi
+empathy|sự đồng cảm
+[P]
+Language is one of the most powerful tools that people possess.|Ngôn ngữ là một trong những công cụ mạnh nhất con người có.
+It allows them to *express* feelings, pass on knowledge and work together.|Nó cho phép họ *bày tỏ* cảm xúc, truyền lại tri thức và cùng làm việc.
+Most children acquire their mother tongue without effort, whereas a foreign language usually requires years of study.|Phần lớn trẻ em tiếp thu tiếng mẹ đẻ không tốn sức, còn ngoại ngữ thường đòi hỏi nhiều năm học.
+To become *fluent*, learners must build *vocabulary*, practise *pronunciation* and use new words in *context*.|Để *lưu loát*, người học phải tích luỹ *vốn từ*, luyện *phát âm* và dùng từ mới trong *ngữ cảnh*.
+Those who grow up *bilingual* can often move easily between two cultures and help to *interpret* or *translate* for others.|Những người lớn lên *song ngữ* thường đi lại dễ dàng giữa hai nền văn hoá và có thể *phiên dịch* hoặc *dịch* giúp người khác.
+However, *communication* involves more than words.|Tuy nhiên, *giao tiếp* không chỉ là lời nói.
+Body language, a ~tone~ of voice or a small *gesture* can change the meaning completely.|Ngôn ngữ cơ thể, ~giọng điệu~ hay một *cử chỉ* nhỏ có thể làm đổi hẳn ý nghĩa.
+Short written messages lack these clues, so *misunderstanding* is common, even when ~emojis~ are added.|Tin nhắn ngắn thiếu những dấu hiệu này nên dễ xảy ra *hiểu lầm*, dù có thêm ~biểu tượng cảm xúc~.
+Diversity deserves protection as well.|Sự đa dạng cũng đáng được bảo vệ.
+A regional *accent* or *dialect* reflects local identity, but some ~minority~ languages may become *extinct* when young people stop using them.|*Giọng* hay *phương ngữ* vùng miền phản ánh bản sắc địa phương, nhưng một số ngôn ngữ ~thiểu số~ có thể *biến mất* khi người trẻ không còn dùng.
+Recording the speech of ~elders~ and supporting *literacy* in these languages can help to keep them alive.|Ghi âm lời nói của ~người lớn tuổi~ và hỗ trợ *biết đọc biết viết* bằng các ngôn ngữ này có thể giúp chúng tồn tại.
+For this reason, meeting face to face is often the best way to solve a delicate problem.|Vì vậy, gặp mặt trực tiếp thường là cách tốt nhất để giải quyết một vấn đề tế nhị.
+Skilled speakers also pay attention to their listeners, choosing simple words and clear examples in order to get a message across.|Người nói giỏi còn chú ý đến người nghe, chọn từ đơn giản và ví dụ rõ ràng để truyền đạt được thông điệp.
+Listening with patience and empathy matters just as much as speaking well.|Lắng nghe kiên nhẫn và đồng cảm cũng quan trọng như nói hay.
+[MC]
+bilingual|extinct;fluent in one only;compulsory
+accent|gesture;literacy;context
+dialect|accent mark;sculpture;gallery
+gesture|vocabulary;literacy;pronunciation
+interpret|manufacture;import;preserve
+misunderstanding|communication;literacy;tradition
+extinct|fluent;contemporary;authentic
+mother tongue|foreign language;body language;generation gap
+body language|mother tongue;foreign language;peer review
+get a message across|draw a conclusion;sit an exam;cut down
+[F]
+Imagine a meeting between two business partners. One speaks a {foreign language} and is not yet {fluent}, so a {bilingual} colleague offers to {translate} the documents. Talking {face to face} is helpful, because {body language} shows interest or doubt. Even so, a {gesture} or a strong accent may lead to {misunderstanding}. Clear {pronunciation} and simple words help each side to {get a message across}.
+[WR]
+communication / improve|Technology has improved communication.
+bilingual / advantage|Being bilingual is a great advantage at work.
+fluent / practise|Learners become fluent if they practise every day.
+vocabulary / enlarge|Reading is the best way to enlarge vocabulary.
+translate / difficult|Some poems are difficult to translate.
+misunderstanding / avoid|Clear instructions help to avoid misunderstanding.
+pronunciation / affect|Poor pronunciation can affect confidence.
+extinct / many|Many minority languages may soon be extinct.
+mother tongue / speak|Children should continue to speak their mother tongue.
+face to face / prefer|Many people prefer to talk face to face.

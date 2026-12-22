@@ -1,0 +1,68 @@
+23|housing|Housing and Architecture|Nhà ở và Kiến trúc|A Place to Live|Một nơi để sống|A row of apartment buildings behind a lawn and trees
+[W]
+accommodation|n|a place to live or stay|chỗ ở|The university provides accommodation.|Cheap accommodation is scarce.|A room, flat or house where a person can stay is ____.
+architecture|n|the art and study of designing buildings|kiến trúc|The city is famous for its architecture.|The new library is a fine example of modern architecture.|The design style of buildings is their ____.
+architect|n|a person who designs buildings|kiến trúc sư|The architect drew new plans.|A skilled architect considers light and air.|A person trained to design houses is an ____.
+tenant|n|a person who pays rent to use a building or room|người thuê nhà|The tenant pays every month.|A new tenant moved into the flat.|Someone who rents a house is a ____.
+landlord|n|a person who owns a property and rents it out|chủ nhà cho thuê|The landlord repaired the roof.|The contract protects the landlord.|The owner who receives the rent is the ____.
+mortgage|n|a long loan used to buy a home|khoản vay mua nhà|The couple took out a mortgage.|The mortgage lasts twenty years.|A bank loan for buying a house is a ____.
+rent|n|money paid regularly to use a home|tiền thuê nhà|The rent is due on Friday.|Rent has risen in the city centre.|The monthly payment for a flat is the ____.
+suburb|n|an area of homes outside the centre of a city|vùng ngoại ô|The family moved to a suburb.|The suburb has wide streets and gardens.|A residential district on the edge of a city is a ____.
+skyscraper|n|a very tall building|nhà chọc trời|The bank occupies a skyscraper.|The view from the skyscraper is amazing.|A building with dozens of floors is a ____.
+spacious|adj|having plenty of room|rộng rãi|The kitchen is spacious and bright.|Spacious parks make a city pleasant.|A room with a lot of free space is ____.
+cramped|adj|too small and crowded|chật chội|Six people share a cramped room.|Cramped seats are uncomfortable.|A home with too little space for its residents feels ____.
+ventilation|n|the movement of fresh air through a building|sự thông gió|Good ventilation prevents damp.|The room has poor ventilation.|Windows and fans that bring in fresh air provide ____.
+affordable|adj|not too expensive to pay for|giá phải chăng|The city needs affordable homes.|The meals are tasty and affordable.|A price that ordinary people can pay is ____.
+demolish|v|to pull down a building|phá dỡ|The council plans to demolish the old block.|It is expensive to demolish a tower.|Workers will ____ the unsafe house.
+renovate|v|to repair and improve an old building|cải tạo|The family will renovate the cottage.|It costs a lot to renovate a temple.|To make an old house fit to live in again is to ____ it.
+[C]
+housing shortage|a lack of enough homes|tình trạng thiếu nhà ở|The housing shortage is serious.|Young people suffer from the housing shortage.|When too many people compete for too few homes, there is a ____.
+high-rise block|a tall building with many flats|chung cư cao tầng|The family lives in a high-rise block.|A high-rise block saves land.|A tall building containing many apartments is a ____.
+public transport|buses and trains that everyone can use|giao thông công cộng|Public transport links the suburbs.|The area has poor public transport.|Buses and trains make up ____.
+living space|the room available inside a home|không gian sống|The flat offers little living space.|Furniture takes up living space.|The area inside a house that people can use is the ____.
+property prices|the cost of buying houses and land|giá bất động sản|Property prices rose sharply.|High property prices delay marriage.|The amounts paid to buy homes are ____.
+[X]
+residents|cư dân
+commute|đi lại hằng ngày
+damp|ẩm mốc
+heritage|di sản
+planners|nhà quy hoạch
+savings|tiền tiết kiệm
+[P]
+A safe and comfortable home is a basic human need, yet in many cities it is becoming harder to find.|Một mái nhà an toàn và thoải mái là nhu cầu cơ bản của con người, vậy mà ở nhiều thành phố ngày càng khó tìm.
+As people move in from the countryside, a housing shortage develops and property prices climb.|Khi người dân từ nông thôn đổ về, tình trạng thiếu nhà ở xuất hiện và giá bất động sản leo thang.
+Few young adults have enough ~savings~ to buy without a large *mortgage*.|Ít người trẻ có đủ ~tiền tiết kiệm~ để mua nhà mà không cần một *khoản vay mua nhà* lớn.
+Many remain a *tenant* for years, paying high *rent* to a *landlord* for *cramped* *accommodation*.|Nhiều người làm *người thuê nhà* suốt nhiều năm, trả *tiền thuê* cao cho *chủ nhà* để có một *chỗ ở* *chật chội*.
+One solution is to build upwards.|Một giải pháp là xây lên cao.
+A high-rise block or even a *skyscraper* can house thousands of ~residents~ on a small piece of land.|Một chung cư cao tầng hay thậm chí một *tòa nhà chọc trời* có thể chứa hàng nghìn ~cư dân~ trên một mảnh đất nhỏ.
+Another is to develop a new *suburb*, provided that public transport makes the daily ~commute~ easy.|Giải pháp khác là phát triển một *vùng ngoại ô* mới, với điều kiện giao thông công cộng giúp việc ~đi lại hằng ngày~ thuận tiện.
+Good *architecture* matters as much as quantity.|*Kiến trúc* tốt cũng quan trọng như số lượng.
+A thoughtful *architect* plans *spacious* rooms where possible, uses living space wisely and ensures natural light and *ventilation* to prevent ~damp~.|Một *kiến trúc sư* chu đáo bố trí phòng *rộng rãi* khi có thể, dùng không gian sống hợp lý và bảo đảm ánh sáng tự nhiên cùng sự *thông gió* để chống ~ẩm mốc~.
+City ~planners~ must also decide whether to *demolish* old buildings or *renovate* them.|~Nhà quy hoạch~ còn phải quyết định nên *phá dỡ* hay *cải tạo* các công trình cũ.
+Keeping part of the ~heritage~ while providing *affordable* homes is perhaps the greatest challenge.|Giữ lại một phần ~di sản~ mà vẫn cung cấp nhà *giá phải chăng* có lẽ là thách thức lớn nhất.
+Governments can help by releasing unused land, encouraging builders to offer cheaper flats and protecting tenants from unfair treatment.|Chính phủ có thể giúp bằng cách đưa đất bỏ trống vào sử dụng, khuyến khích nhà thầu xây căn hộ giá rẻ hơn và bảo vệ người thuê khỏi bị đối xử bất công.
+Green areas and shared facilities are also essential, because people need more than four walls in order to live well.|Mảng xanh và tiện ích chung cũng thiết yếu, vì con người cần nhiều hơn bốn bức tường để sống tốt.
+[MC]
+architect|tenant;landlord;planner
+tenant|landlord;architect;retailer
+mortgage|rent;discount;wage
+suburb|skyscraper;reserve;gallery
+spacious|cramped;sedentary;disposable
+ventilation|accommodation;architecture;mortgage
+demolish|renovate;preserve;repair
+affordable|cramped;spacious;bankrupt
+housing shortage|property prices;living space;public transport
+living space|public transport;high-rise block;housing shortage
+[F]
+Because of the {housing shortage}, {property prices} in the centre are very high. A young {tenant} may pay a large {rent} to live in a cramped room. Moving to a {suburb} can give more {living space} at a lower cost, especially where {public transport} is reliable. Some families choose to {renovate} an old house, while others buy a flat in a {high-rise block} with a {mortgage}.
+[WR]
+accommodation / student|Many students have difficulty finding accommodation.
+architecture / attract|The old architecture attracts many visitors.
+rent / increase|The rent increases almost every year.
+mortgage / repay|It may take twenty years to repay a mortgage.
+spacious / prefer|Most families prefer a spacious home.
+demolish / historic|It is a pity to demolish historic buildings.
+affordable / government|The government should build affordable homes.
+housing shortage / cause|Rapid population growth can cause a housing shortage.
+public transport / suburb|Good public transport makes life in a suburb easier.
+property prices / rise|Property prices continue to rise in large cities.

@@ -1,0 +1,72 @@
+19|energy|Energy and Natural Resources|Năng lượng và Tài nguyên thiên nhiên|Powering the Future|Nguồn điện cho tương lai|Workers installing solar panels on a roof
+[W]
+resource|n|something useful that a country or person has|tài nguyên|Water is a precious resource.|The region is rich in natural resources.|Oil, forests and water are each a natural ____.
+fossil fuel|n|coal, oil or gas formed from ancient living things|nhiên liệu hoá thạch|Burning a fossil fuel releases carbon.|Coal is a fossil fuel.|Petrol is made from oil, which is a ____.
+renewable|adj|that can be replaced naturally and will not run out|tái tạo được|Wind is a renewable source of power.|The country invests in renewable energy.|Sunlight never runs out, so it is ____.
+solar|adj|using the power of the sun|thuộc năng lượng mặt trời|The house has solar panels.|Solar power is becoming cheaper.|Electricity made from sunlight is called ____ power.
+turbine|n|a machine turned by wind, water or steam to make power|tua-bin|Each turbine can supply many homes.|The wind turns the turbine.|A tall machine with blades that makes electricity is a wind ____.
+electricity|n|the form of energy used to power lights and machines|điện|The village now has electricity.|Save electricity by switching off lamps.|Fridges and computers need ____ to work.
+generate|v|to produce energy|tạo ra (điện)|The dam can generate power.|These panels generate enough for one home.|Wind farms ____ power without burning fuel.
+efficient|adj|working well without wasting energy|hiệu quả, tiết kiệm|An efficient fridge uses less power.|Trains are an efficient form of transport.|A lamp that gives much light from little power is ____.
+conserve|v|to use carefully so that something is not wasted|tiết kiệm, bảo tồn|Families can conserve water.|It is wise to conserve energy.|Turning off the tap helps to ____ water.
+shortage|n|a lack of something that is needed|sự thiếu hụt|A fuel shortage raised prices.|The town faces a water shortage.|When demand is greater than supply, there is a ____.
+deplete|v|to reduce the supply of something greatly|làm cạn kiệt|Heavy fishing can deplete the sea.|It is unwise to deplete the forests.|Using water faster than rain replaces it will ____ the supply.
+nuclear|adj|using energy from splitting atoms|hạt nhân|The country has one nuclear plant.|Nuclear power produces little carbon.|A power station that splits atoms produces ____ energy.
+extract|v|to take something out of the ground|khai thác|Companies extract oil from the seabed.|It is costly to extract these metals.|Miners ____ coal from deep underground.
+demand|n|the amount that people want to use or buy|nhu cầu|Demand for power rises in summer.|The factory cannot meet demand.|Hot weather increases the ____ for air conditioning.
+grid|n|the network that carries electricity|lưới điện|The farm sells power to the grid.|A storm damaged the grid.|Power lines that link stations to homes form the ____.
+[C]
+natural resources|useful materials from nature|tài nguyên thiên nhiên|The nation depends on natural resources.|Natural resources must be managed well.|Timber, minerals and water are ____.
+power station|a place where electricity is produced|nhà máy điện|A power station stands by the river.|The old power station burns coal.|Electricity is produced in a ____.
+energy consumption|the amount of energy that is used|mức tiêu thụ năng lượng|Energy consumption is rising.|Insulation lowers energy consumption.|A meter records a home’s ____.
+run out|to be used up completely|cạn hết|Oil may eventually run out.|The town cannot let water run out.|If a mine is used without limit, the metal will ____.
+rely on|to depend on|dựa vào|Many islands rely on diesel.|Farmers rely on rain.|Modern cities ____ a steady power supply.
+[X]
+batteries|pin, ắc quy
+cloudy|nhiều mây
+waste|chất thải
+households|hộ gia đình
+insulation|cách nhiệt
+minerals|khoáng sản
+[P]
+Modern life depends heavily on natural resources.|Cuộc sống hiện đại phụ thuộc rất nhiều vào tài nguyên thiên nhiên.
+Factories, vehicles and ~households~ all need energy, and *demand* continues to rise.|Nhà máy, xe cộ và ~hộ gia đình~ đều cần năng lượng, và *nhu cầu* tiếp tục tăng.
+For more than a century, most *electricity* has come from a power station burning *fossil fuel*.|Hơn một thế kỷ nay, phần lớn *điện* đến từ nhà máy điện đốt *nhiên liệu hoá thạch*.
+Companies *extract* coal, oil and gas, but these cannot be replaced within a human lifetime.|Các công ty *khai thác* than, dầu và khí, nhưng chúng không thể được bù lại trong một đời người.
+If people continue to *deplete* them, supplies will eventually run out, and a *shortage* may push up prices.|Nếu con người tiếp tục làm *cạn kiệt* chúng, nguồn cung rồi sẽ hết, và sự *thiếu hụt* có thể đẩy giá lên.
+*Renewable* sources offer an alternative.|Nguồn *tái tạo* là một lựa chọn khác.
+*Solar* panels and a wind *turbine* can *generate* clean power, although output falls on ~cloudy~ or calm days.|Tấm pin *mặt trời* và *tua-bin* gió có thể *tạo ra* điện sạch, dù sản lượng giảm vào ngày ~nhiều mây~ hoặc lặng gió.
+Large ~batteries~ and a stronger *grid* can help to solve this problem.|~Pin~ cỡ lớn và *lưới điện* mạnh hơn có thể giúp giải quyết vấn đề này.
+Some countries also use *nuclear* power, which releases little carbon but produces dangerous ~waste~.|Một số nước còn dùng điện *hạt nhân*, loại phát thải ít carbon nhưng sinh ra ~chất thải~ nguy hiểm.
+Producing more is only part of the answer.|Sản xuất thêm chỉ là một phần lời giải.
+It is equally important to *conserve* what is available.|Tiết kiệm những gì đang có cũng quan trọng không kém.
+Every *resource* on the planet deserves to be treated with care.|Mọi *tài nguyên* trên hành tinh đều đáng được sử dụng cẩn thận.
+An *efficient* machine, better ~insulation~ in buildings and simple habits, such as switching off unused lights, can reduce energy consumption.|Máy móc *tiết kiệm* điện, ~cách nhiệt~ tốt hơn cho nhà cửa và những thói quen đơn giản như tắt đèn khi không dùng có thể giảm mức tiêu thụ năng lượng.
+Countries that rely on imported fuel have a special reason to act, since a sudden rise in world prices can harm their economies.|Những nước phải dựa vào nhiên liệu nhập khẩu càng có lý do để hành động, vì giá thế giới tăng đột ngột có thể gây hại cho nền kinh tế.
+Governments can encourage change by supporting clean technology, improving public transport and helping poorer families to replace old equipment.|Chính phủ có thể khuyến khích thay đổi bằng cách hỗ trợ công nghệ sạch, cải thiện giao thông công cộng và giúp các gia đình nghèo thay thiết bị cũ.
+[S]
+Demand for energy keeps growing. Much power still comes from coal, oil and [gas=khí đốt], which will not last for ever. Panels using sunlight and turbines driven by the [wind=gió] are cleaner, but they produce less on calm or [cloudy=nhiều mây] days. Nuclear plants release little carbon, yet their waste is [dangerous=nguy hiểm]. People can also save energy by switching off [lights=đèn].
+[MC]
+renewable|sedentary;extinct;seasonal only
+turbine|grid;resource;shortage
+generate|deplete;import;conserve
+efficient|wasteful;amateur;misleading
+conserve|deplete;pollute;neglect
+shortage|demand;grid;turbine
+extract|translate;sponsor;interpret
+power station|energy consumption;natural resources;supply chain
+energy consumption|power station;free trade;public funding
+run out|keep fit;take up;bring up
+[F]
+Many homes still {rely on} a distant {power station}. When {demand} is high, the {grid} is under pressure. A family can lower its {energy consumption} by choosing an {efficient} fridge, and {solar} panels on the roof can {generate} some electricity. Such steps help to {conserve} fuel, which is important because {natural resources} are limited.
+[WR]
+resource / manage|Every resource should be managed carefully.
+fossil fuel / cause|Burning fossil fuel causes air pollution.
+renewable / invest|Governments should invest in renewable energy.
+electricity / save|Switching off fans is an easy way to save electricity.
+efficient / reduce|Efficient machines reduce costs.
+conserve / water|People need to conserve water in the dry season.
+shortage / lead to|A shortage of fuel can lead to higher prices.
+demand / increase|Demand for energy increases every year.
+natural resources / limited|The natural resources of the planet are limited.
+rely on / oil|Many countries still rely on imported oil.

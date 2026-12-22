@@ -1,0 +1,35 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "short",
+  "items": [
+   [
+    "Which written plan compares income with expenses?",
+    "budget",
+    "“make a budget that compares income … with each regular expense”"
+   ],
+   [
+    "In addition to emergencies, what should people save up for?",
+    "goals",
+    "“save up for goals and for emergencies”"
+   ],
+   [
+    "What kind of shopping is described as a danger?",
+    "impulsive",
+    "“The danger lies in impulsive shopping”"
+   ],
+   [
+    "Which card makes overspending easy?",
+    "credit",
+    "“A credit card makes this easy”"
+   ],
+   [
+    "What should start early?",
+    "habits",
+    "“Good habits should start early”"
+   ]
+  ]
+ }
+]

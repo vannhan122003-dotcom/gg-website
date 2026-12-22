@@ -1,0 +1,35 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "Ambition gives direction, and motivation gives the ____ to start.",
+    "energy",
+    "“supplies the energy to begin”"
+   ],
+   [
+    "Self-discipline matters because ____ can disappear.",
+    "enthusiasm",
+    "“Because enthusiasm can fade”"
+   ],
+   [
+    "Honest ____ shows what should be changed.",
+    "feedback",
+    "“Honest feedback”"
+   ],
+   [
+    "People should not give up rest and ____ for success.",
+    "health",
+    "“rest and health should not be sacrificed”"
+   ],
+   [
+    "A respected job with constant ____ may not feel like success.",
+    "stress",
+    "“constant stress”"
+   ]
+  ]
+ }
+]

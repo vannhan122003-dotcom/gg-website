@@ -1,0 +1,102 @@
+41|oceans|Oceans and Marine Life|Đại dương và Sinh vật biển|Protecting the Blue Planet|Bảo vệ hành tinh xanh|A wave breaking beside a dark rock
+[W]
+ocean|n|a very large area of sea|đại dương|The Pacific is the largest ocean.|Plastic drifts across the ocean for years.|A very large area of salt water is an ____.
+marine|adj|connected with the sea|thuộc về biển|The park protects marine animals.|The student wants to study marine science.|Plants and animals that live in the sea are ____ life.
+coral|n|a hard substance formed by very small sea animals|san hô|Warm water can damage coral.|Divers admire the colourful coral.|The hard material that builds reefs in warm seas is ____.
+reef|n|a line of rock or coral near the surface of the sea|rạn|Many fish live around the reef.|The ship hit a reef near the island.|A ridge of rock or coral just below the sea surface is a ____.
+overfishing|n|catching so many fish that too few remain|đánh bắt quá mức|Overfishing has reduced the number of tuna.|New limits aim to stop overfishing.|Taking more fish than the sea can replace is ____.
+fishery|n|an area or industry where fish are caught|ngư trường, nghề cá|The fishery provides work for the whole village.|A well-managed fishery can last for generations.|An area of sea where fish are caught for sale is a ____.
+pollution|n|harmful substances in the environment|sự ô nhiễm|Pollution from factories reaches the sea.|Oil pollution kills many birds.|Harmful material that dirties air, land or water is ____.
+plastic|n|a light man-made material that breaks down very slowly|nhựa|Turtles may mistake plastic for food.|Shops are using less plastic.|The light man-made material used for bottles and bags is ____.
+current|n|a movement of water in one direction|dòng chảy|A strong current carried the boat away.|The warm current affects the weather.|Water that flows steadily in one direction in the sea is a ____.
+tide|n|the regular rise and fall of the sea|thuỷ triều|The path disappears at high tide.|Fishermen set out when the tide is right.|The daily rise and fall of the sea level is the ____.
+habitat|n|the natural home of a plant or animal|môi trường sống|Mangroves are a habitat for young fish.|Building work can destroy a habitat.|The natural place where an animal lives is its ____.
+species|n|a group of living things of the same kind|loài|Scientists have found a new species of crab.|Several species of shark are in danger.|A group of animals of the same kind is a ____.
+explore|v|to travel through a place to learn about it|khám phá|Submarines explore the deep sea.|Children love to explore the beach.|To travel around a place to find out about it is to ____ it.
+protect|v|to keep safe from harm|bảo vệ|New laws protect sea turtles.|Mangrove forests protect the coast from storms.|To keep something safe from damage is to ____ it.
+endangered|adj|at risk of disappearing completely|có nguy cơ tuyệt chủng|The blue whale is an endangered animal.|It is illegal to sell endangered turtles.|An animal that may soon disappear for ever is ____.
+[C]
+sea level|the average height of the sea|mực nước biển|The sea level is rising slowly.|The city lies just above sea level.|The average height of the ocean surface is the ____.
+food chain|the order in which living things eat one another|chuỗi thức ăn|Tiny plants are at the start of the food chain.|Removing sharks can upset the food chain.|The series in which each creature is eaten by the next is a ____.
+global warming|the rise in the Earth's temperature|sự nóng lên toàn cầu|Global warming heats the seas.|Scientists link global warming to human activity.|The steady rise in the planet's temperature is ____.
+marine reserve|an area of sea where nature is protected by law|khu bảo tồn biển|Fishing is banned in the marine reserve.|A marine reserve allows fish numbers to recover.|A protected area of sea is a ____.
+wash up|to be carried onto the shore by water|trôi dạt vào bờ|Bottles often wash up on the beach.|Dead fish may wash up after a storm.|To be brought onto the land by waves is to ____.
+[X]
+oxygen|khí oxy
+nets|lưới
+volunteers|tình nguyện viên
+livelihoods|sinh kế
+[P]
+The *ocean* covers about seventy per cent of the Earth.|*Đại dương* bao phủ khoảng bảy mươi phần trăm Trái Đất.
+It produces ~oxygen~, controls the weather through each warm and cold *current*, and provides food and ~livelihoods~ for millions.|Nó tạo ra ~khí oxy~, điều hoà thời tiết qua từng *dòng chảy* nóng lạnh, và mang lại thức ăn cùng ~sinh kế~ cho hàng triệu người.
+Yet *marine* life is under serious threat.|Thế nhưng sinh vật *biển* đang bị đe doạ nghiêm trọng.
+*Overfishing* is one cause: large ~nets~ take fish faster than a *fishery* can recover, and this breaks the food chain.|*Đánh bắt quá mức* là một nguyên nhân: những tấm ~lưới~ lớn vét cá nhanh hơn khả năng phục hồi của *ngư trường*, làm đứt gãy chuỗi thức ăn.
+*Pollution* is another.|*Ô nhiễm* là nguyên nhân khác.
+Tonnes of *plastic* enter the sea each year, and some of it may wash up on a beach far away with the next *tide*.|Mỗi năm hàng tấn *nhựa* đổ ra biển, và một phần có thể dạt vào một bãi biển xa xôi theo đợt *thuỷ triều* tiếp theo.
+Global warming adds further pressure.|Sự nóng lên toàn cầu làm áp lực thêm nặng.
+It raises the sea level and heats the water, which can turn colourful *coral* white.|Nó làm mực nước biển dâng và nước ấm lên, khiến *san hô* nhiều màu có thể bị trắng đi.
+When a *reef* dies, many a *species* loses its *habitat*, and some animals become *endangered*.|Khi một *rạn* san hô chết, nhiều *loài* mất *môi trường sống*, và một số động vật trở nên *có nguy cơ tuyệt chủng*.
+There are reasons for hope.|Vẫn có lý do để hy vọng.
+A marine reserve gives fish time to breed, scientists *explore* the deep sea to understand it better, and ~volunteers~ clean the shore.|Khu bảo tồn biển cho cá thời gian sinh sản, các nhà khoa học *khám phá* biển sâu để hiểu rõ hơn, còn ~tình nguyện viên~ dọn sạch bờ biển.
+Governments and ordinary people must work together to *protect* this shared resource.|Chính phủ và người dân phải cùng nhau *bảo vệ* nguồn tài nguyên chung này.
+Everyday choices matter as well.|Những lựa chọn hằng ngày cũng có ý nghĩa.
+People can carry reusable bags, avoid throwing rubbish into rivers and buy fish caught by responsible methods.|Mọi người có thể mang túi dùng nhiều lần, không xả rác xuống sông và mua cá được đánh bắt bằng phương pháp có trách nhiệm.
+Small actions, repeated by millions, can reduce the harm done to the sea.|Những việc nhỏ, khi hàng triệu người cùng làm, có thể giảm bớt tổn hại cho biển.
+[TF]
+Most of the Earth is covered by sea.|TRUE|“covers about seventy per cent of the Earth”
+Large nets can catch fish faster than their numbers recover.|TRUE|“take fish faster than a fishery can recover”
+Warmer water makes coral grow more quickly.|FALSE|Bài nói nước ấm có thể làm san hô bị trắng.
+Most plastic in the sea comes from ships.|NOT GIVEN|Bài không nói nhựa đến từ đâu.
+Marine reserves earn money from tourists.|NOT GIVEN|Bài không nói về du lịch.
+[R]
+{"type":"short","items":[["Which gas does the ocean produce?","oxygen","“It produces oxygen”"],["What do large nets take faster than it can be replaced?","fish","“large nets take fish faster than a fishery can recover”"],["Which man-made material enters the sea in huge amounts?","plastic","“Tonnes of plastic enter the sea”"],["What colour can coral turn in heated water?","white","“turn colourful coral white”"],["Who cleans the shore?","volunteers","“volunteers clean the shore”"]]}
+[MC]
+ocean|river;lake;reef
+overfishing|pollution;recycling;farming
+current|tide;reef;habitat
+tide|current;reef;species
+habitat|species;current;fishery
+species|habitat;reef;tide
+explore|protect;pollute;overfish
+endangered|common;harmless;domestic
+food chain|sea level;supply chain;marine reserve
+wash up|die out;run out;dry out
+[F]
+The {ocean} is home to countless kinds of sea animals. A coral {reef} gives shelter to many a {species}. Sadly, {plastic} rubbish and {overfishing} cause great harm. Turtles have become {endangered} in some areas. A {marine reserve} can {protect} their {habitat} and repair the {food chain}.
+[WR]
+ocean / weather|The ocean has a strong effect on the weather.
+marine / science|Marine science attracts many young researchers.
+coral / warm|Very warm water can harm coral.
+reef / tourist|Many tourists visit the reef to see fish.
+overfishing / village|Overfishing harms the income of a fishing village.
+pollution / sea|Pollution of the sea is a global problem.
+plastic / turtle|A turtle can die after eating plastic.
+current / boat|A strong current may carry a small boat away.
+tide / beach|The beach is very narrow at high tide.
+habitat / destroy|Coastal building can destroy a habitat.
+species / discover|Scientists discover a new species every year.
+explore / deep|Robots help people to explore the deep sea.
+endangered / hunt|It is wrong to hunt an endangered animal.
+sea level / coast|A rising sea level threatens towns on the coast.
+marine reserve / recover|Fish numbers can recover in a marine reserve.
+[EV]
+Thái Bình Dương là đại dương lớn nhất.|Nhựa trôi dạt trên đại dương nhiều năm trời.
+Công viên bảo vệ các loài động vật biển.|Sinh viên ấy muốn học ngành khoa học biển.
+Nước ấm có thể làm hại san hô.|Thợ lặn trầm trồ trước những rặng san hô đầy màu sắc.
+Nhiều loài cá sống quanh rạn.|Con tàu đâm vào bãi đá ngầm gần đảo.
+Đánh bắt quá mức đã làm số lượng cá ngừ giảm.|Các giới hạn mới nhằm chấm dứt việc đánh bắt tận diệt.
+Ngư trường tạo việc làm cho cả làng.|Một ngư trường được quản lý tốt có thể khai thác qua nhiều thế hệ.
+Ô nhiễm từ nhà máy lan ra biển.|Ô nhiễm dầu giết chết nhiều loài chim.
+Rùa có thể nhầm nhựa với thức ăn.|Các cửa hàng đang dùng ít nhựa hơn.
+Dòng chảy mạnh cuốn con thuyền đi.|Dòng hải lưu ấm ảnh hưởng đến thời tiết.
+Lối đi biến mất khi thuỷ triều lên.|Ngư dân ra khơi khi con nước thuận lợi.
+Rừng ngập mặn là nơi sống của cá con.|Việc xây dựng có thể phá huỷ môi trường sống.
+Các nhà khoa học đã tìm thấy một loài cua mới.|Nhiều loài cá mập đang gặp nguy hiểm.
+Tàu ngầm khám phá vùng biển sâu.|Trẻ em thích khám phá bãi biển.
+Luật mới bảo vệ rùa biển.|Rừng ngập mặn che chắn bờ biển khỏi bão.
+Cá voi xanh là loài có nguy cơ tuyệt chủng.|Buôn bán rùa quý hiếm là phạm pháp.
+Mực nước biển đang dâng chậm.|Thành phố chỉ cao hơn mực nước biển một chút.
+Các loài thực vật tí hon đứng đầu chuỗi thức ăn.|Loại bỏ cá mập có thể làm đảo lộn chuỗi thức ăn.
+Sự nóng lên toàn cầu làm biển ấm lên.|Các nhà khoa học cho rằng nóng lên toàn cầu có liên quan đến hoạt động của con người.
+Khu bảo tồn biển cấm đánh bắt cá.|Khu bảo tồn biển giúp đàn cá phục hồi.
+Chai lọ thường trôi dạt vào bãi biển.|Cá chết có thể dạt vào bờ sau bão.

@@ -1,0 +1,71 @@
+24|population|Population and Ageing|Dân số và Già hoá|A Greyer World|Một thế giới đang già đi|An elderly man with a trolley beside a bench
+[W]
+population|n|all the people living in an area|dân số|The population of the city is growing.|The country has a young population.|The total number of people in a place is its ____.
+life expectancy|n|the average number of years a person is likely to live|tuổi thọ trung bình|Life expectancy has risen.|Clean water increases life expectancy.|The average length of a human life in a country is its ____.
+birth rate|n|the number of babies born compared with the population|tỷ lệ sinh|The birth rate has fallen.|A low birth rate worries planners.|The number of births for every thousand people is the ____.
+retirement|n|the time when a person stops working because of age|sự nghỉ hưu|The teacher took up painting after retirement.|Many people save for retirement.|The period of life after leaving work for good is ____.
+pension|n|money paid regularly to a retired person|lương hưu|The pension is paid monthly.|A small pension is hard to live on.|The regular income of a retired worker is a ____.
+elderly|adj|old, used politely about people|cao tuổi|The home cares for elderly residents.|Elderly drivers need regular eye tests.|A polite word for very old people is ____.
+workforce|n|all the people who work or are able to work|lực lượng lao động|The workforce is well trained.|Women form half of the workforce.|All the people available for work make up the ____.
+dependant|n|a person who relies on another for money and care|người phụ thuộc|Each dependant adds to the family budget.|The form asks about every dependant.|A child who relies on parents for support is a ____.
+longevity|n|long life|sự trường thọ|A healthy diet may support longevity.|The village is known for longevity.|Living to a very great age is called ____.
+migration|n|movement of people to live in another place|di cư|Migration to cities is common.|Migration can fill job vacancies.|The movement of people from one region or country to another is ____.
+decline|v|to become smaller or weaker|suy giảm|Sales may decline next year.|Memory can decline with age.|When numbers fall steadily, they ____.
+burden|n|a heavy responsibility that causes difficulty|gánh nặng|Debt is a heavy burden.|Care costs can be a burden.|A duty that is hard to carry is a ____.
+fertility|n|the ability to have children, or the number born per woman|mức sinh|Fertility has fallen in many countries.|Doctors study human fertility.|The average number of children born to each woman measures ____.
+isolation|n|the state of being alone and apart from others|sự cô lập|Isolation can harm mental health.|Clubs help to reduce isolation.|Living with little contact with other people leads to ____.
+caregiver|n|a person who looks after someone who needs help|người chăm sóc|A caregiver visits twice a day.|Being a caregiver is demanding.|Someone who looks after a sick relative is a ____.
+[C]
+ageing population|a population with a growing share of old people|dân số già|Japan has an ageing population.|An ageing population changes spending.|When the share of older people keeps rising, a country has an ____.
+working age|the years when people usually work|độ tuổi lao động|Most adults of working age have jobs.|The number of people of working age is falling.|Adults who are neither children nor retired are of ____.
+care home|a place where old people live and are looked after|viện dưỡng lão|The care home has a garden.|Fees at a care home can be high.|An old person who needs help day and night may move to a ____.
+health care system|the services that look after people’s health|hệ thống y tế|The health care system is under pressure.|A strong health care system saves lives.|Hospitals, clinics and doctors form the ____.
+family planning|the control of how many children to have|kế hoạch hoá gia đình|Family planning is taught at clinics.|Family planning affects the birth rate.|Deciding when to have children is part of ____.
+[X]
+medicine|y học
+taxpayers|người nộp thuế
+grandparents|ông bà
+volunteers|tình nguyện viên
+savings|tiền tiết kiệm
+experience|kinh nghiệm
+[P]
+In much of the world, people are living longer than ever before.|Ở phần lớn thế giới, con người đang sống lâu hơn bao giờ hết.
+Better food, cleaner water and modern ~medicine~ have raised *life expectancy*, and *longevity* is rightly seen as a success.|Thức ăn tốt hơn, nước sạch hơn và ~y học~ hiện đại đã nâng *tuổi thọ trung bình*, và *sự trường thọ* được xem là một thành tựu.
+At the same time, the *birth rate* in many countries is falling.|Đồng thời, *tỷ lệ sinh* ở nhiều nước đang giảm.
+Family planning, late marriage and the high cost of raising children have reduced *fertility*.|Kế hoạch hoá gia đình, kết hôn muộn và chi phí nuôi con cao đã làm giảm *mức sinh*.
+The result is an ageing population.|Kết quả là dân số già.
+As more people reach *retirement*, the number of people of working age may *decline*.|Khi nhiều người đến tuổi *nghỉ hưu*, số người trong độ tuổi lao động có thể *suy giảm*.
+A smaller *workforce* must then support each *dependant*, and ~taxpayers~ carry the *burden* of every *pension*.|Khi đó một *lực lượng lao động* nhỏ hơn phải nuôi mỗi *người phụ thuộc*, và ~người nộp thuế~ gánh *gánh nặng* của từng khoản *lương hưu*.
+The health care system also faces greater demand, especially for care home places.|Hệ thống y tế cũng đối mặt với nhu cầu lớn hơn, nhất là chỗ ở trong viện dưỡng lão.
+Nevertheless, *elderly* citizens should not be treated only as a problem.|Tuy nhiên, không nên coi người *cao tuổi* chỉ là một vấn đề.
+Many are active ~volunteers~, share valuable ~experience~ or serve as a *caregiver* for grandchildren.|Nhiều người là ~tình nguyện viên~ tích cực, chia sẻ ~kinh nghiệm~ quý báu hoặc làm *người chăm sóc* cháu.
+Sensible policies include flexible working hours, incentives for personal ~savings~, controlled *migration* and community activities that prevent *isolation*.|Các chính sách hợp lý gồm giờ làm linh hoạt, khuyến khích ~tiết kiệm~ cá nhân, *di cư* có kiểm soát và hoạt động cộng đồng ngăn *sự cô lập*.
+A *population* that grows old can still grow well.|Một *dân số* già đi vẫn có thể phát triển tốt.
+Towns can be designed with this in mind, with safe pavements, accessible buses and places where different generations are able to meet.|Đô thị có thể được thiết kế với điều này trong đầu, với vỉa hè an toàn, xe buýt dễ tiếp cận và những nơi các thế hệ có thể gặp gỡ.
+Lifelong training also allows those who wish to continue working to learn new skills and stay useful.|Đào tạo suốt đời cũng giúp những ai muốn tiếp tục làm việc học thêm kỹ năng mới và tiếp tục có ích.
+[S]
+People now live longer because of better food, water and medical care. Meanwhile, fewer [children=trẻ em] are being born, partly because raising them has a high [cost=chi phí]. With more retired people, fewer workers may have to pay for each [pension=lương hưu]. Older people are not simply a problem, since many look after [grandchildren=cháu] or work as [volunteers=tình nguyện viên].
+[MC]
+life expectancy|birth rate;working age;fertility
+birth rate|life expectancy;workforce;longevity
+pension|mortgage;discount;wage
+workforce|population;dependant;caregiver
+dependant|caregiver;tenant;landlord
+migration|isolation;retirement;decline
+isolation|migration;longevity;fertility
+caregiver|dependant;entrepreneur;retailer
+ageing population|working age;family planning;birth rate
+care home|high-rise block;health care system;gallery
+[F]
+A country with an {ageing population} has to plan carefully. When {life expectancy} rises and the {birth rate} falls, the {workforce} becomes smaller. More money is then needed for each {pension} and for the {health care system}. Families may look for a {care home} or a paid {caregiver}. Meeting neighbours reduces {isolation}, and {migration} can bring in people of working age.
+[WR]
+population / grow|The population of the region continues to grow.
+life expectancy / increase|Medical progress has increased life expectancy.
+retirement / save|People should save money for retirement.
+elderly / care|Society has a duty to care for elderly people.
+workforce / skilled|A skilled workforce attracts foreign firms.
+decline / birth|The number of births may decline further.
+burden / cost|The cost of care can be a heavy burden.
+isolation / old|Many old people suffer from isolation.
+ageing population / challenge|An ageing population is a challenge for governments.
+working age / support|People of working age support the young and the old.

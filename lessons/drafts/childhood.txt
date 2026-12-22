@@ -1,0 +1,73 @@
+32|childhood|Childhood and Parenting|Tuổi thơ và Nuôi dạy con|The Early Years|Những năm đầu đời|Children playing in a neighbourhood park
+[W]
+childhood|n|the time when a person is a child|tuổi thơ|The writer had a happy childhood.|Play is an important part of childhood.|The years before a person becomes an adult are ____.
+parenting|n|the work of raising a child|việc nuôi dạy con|Good parenting takes patience.|The course gives advice on parenting.|The way mothers and fathers raise children is called ____.
+upbringing|n|the way a child is cared for and taught|sự dạy dỗ, nền nếp gia đình|A strict upbringing shaped the artist.|Upbringing affects later behaviour.|The care and training received as a child is a person’s ____.
+discipline|n|training that teaches people to follow rules|kỷ luật|Children need gentle discipline.|The school is known for discipline.|Teaching a child to obey reasonable rules is ____.
+independence|n|the ability to do things without help|tính tự lập|Cooking teaches independence.|Teenagers want more independence.|The freedom to act and decide alone is ____.
+responsibility|n|a duty to look after something or make decisions|trách nhiệm|Feeding a pet teaches responsibility.|Parents have a great responsibility.|A task that a person is trusted to take care of is a ____.
+behaviour|n|the way a person acts|cách cư xử|The teacher praised the pupil’s behaviour.|Poor sleep can affect behaviour.|The way someone acts towards others is their ____.
+guidance|n|advice and help|sự chỉ dẫn|Young people need guidance.|The counsellor offers guidance on careers.|Helpful advice from an experienced person is ____.
+nurture|v|to care for and help to grow|nuôi dưỡng|Good teachers nurture talent.|Parents nurture a love of reading.|To care for a child’s growth and abilities is to ____ them.
+encourage|v|to give support or hope|khuyến khích|Coaches encourage every player.|Parents should encourage questions.|To give someone the confidence to try is to ____ them.
+supervise|v|to watch and direct|trông nom, giám sát|An adult should supervise the swimmers.|Staff supervise the playground.|To watch over children to keep them safe is to ____ them.
+affection|n|a warm feeling of love|tình yêu thương|The child needs affection.|The family shows affection openly.|A gentle feeling of love and care is ____.
+confidence|n|belief in one’s own ability|sự tự tin|Praise builds confidence.|The speaker lacked confidence.|A firm belief that a task can be done is ____.
+obedient|adj|willing to do what one is told|vâng lời|The dog is very obedient.|An obedient pupil follows instructions.|A child who always does as asked is ____.
+curious|adj|eager to know or learn|tò mò, ham hiểu biết|Young children are naturally curious.|The curious girl opened the box.|A person who wants to find out about everything is ____.
+[C]
+role model|a person whose behaviour others copy|tấm gương|An older sister can be a role model.|The athlete is a role model for pupils.|Someone admired and copied by others is a ____.
+peer pressure|the influence of people of the same age|áp lực bạn bè|Peer pressure can lead to smoking.|Teenagers often feel peer pressure.|Doing something because friends do it is a result of ____.
+set boundaries|to make clear limits on behaviour|đặt ra giới hạn|Wise adults set boundaries.|It is important to set boundaries early.|To tell a child clearly what is not allowed is to ____.
+family values|beliefs that a family considers important|giá trị gia đình|Respect is one of many family values.|Family values differ between households.|Ideas about right and wrong taught at home are ____.
+outdoor play|games and activities in the open air|vui chơi ngoài trời|Outdoor play keeps children fit.|The school day includes outdoor play.|Running and climbing in the park are forms of ____.
+[X]
+patience|sự kiên nhẫn
+relationships|các mối quan hệ
+honesty|tính trung thực
+screens|màn hình
+meals|bữa ăn
+effort|sự cố gắng
+[P]
+*Childhood* is a short period, but it leaves a lasting mark on adult life.|*Tuổi thơ* là quãng thời gian ngắn, nhưng để lại dấu ấn lâu dài trong đời người lớn.
+A child’s *upbringing* influences health, *behaviour* and the ability to form ~relationships~.|*Sự dạy dỗ* ảnh hưởng đến sức khoẻ, *cách cư xử* và khả năng xây dựng ~các mối quan hệ~ của trẻ.
+Good *parenting* does not require great wealth.|*Nuôi dạy con* tốt không đòi hỏi phải giàu có.
+It begins with *affection*, ~patience~ and time.|Nó bắt đầu từ *tình yêu thương*, ~sự kiên nhẫn~ và thời gian.
+Parents who listen carefully *nurture* a *curious* mind and help a child to develop *confidence*.|Cha mẹ biết lắng nghe sẽ *nuôi dưỡng* trí óc *ham hiểu biết* và giúp con hình thành *sự tự tin*.
+At the same time, children need *discipline*.|Đồng thời, trẻ cũng cần *kỷ luật*.
+When adults set boundaries and explain the reasons for them, young people learn *responsibility*.|Khi người lớn đặt ra giới hạn và giải thích lý do, trẻ học được *trách nhiệm*.
+Rules that are too strict may produce an *obedient* child who is afraid to make decisions, while having no rules at all can leave a child confused.|Luật lệ quá khắt khe có thể tạo ra đứa trẻ *vâng lời* nhưng sợ quyết định, còn không có luật lệ nào lại khiến trẻ lúng túng.
+Balance is therefore essential.|Vì vậy, cân bằng là điều cốt yếu.
+Adults should *supervise* young children closely and then allow more *independence* as they grow.|Người lớn nên *trông nom* sát trẻ nhỏ rồi cho trẻ thêm *tính tự lập* khi lớn dần.
+They should also *encourage* ~effort~ rather than praise only success.|Họ cũng nên *khuyến khích* ~sự cố gắng~ thay vì chỉ khen thành công.
+Because children copy what they see, every parent is a role model.|Vì trẻ bắt chước những gì nhìn thấy, mỗi cha mẹ đều là một tấm gương.
+Family values such as ~honesty~ and respect are learned mainly through daily example.|Những giá trị gia đình như ~trung thực~ và tôn trọng được học chủ yếu qua tấm gương hằng ngày.
+Modern families face new challenges, including long working hours, ~screens~ and peer pressure.|Gia đình hiện đại đối mặt với những thách thức mới, gồm giờ làm dài, ~màn hình~ và áp lực bạn bè.
+Outdoor play, shared ~meals~ and calm conversation offer simple protection.|Vui chơi ngoài trời, ~bữa ăn~ chung và trò chuyện nhẹ nhàng là những cách bảo vệ giản dị.
+Teachers and grandparents can add valuable *guidance*, but they cannot completely take the place of caring parents.|Thầy cô và ông bà có thể góp thêm *sự chỉ dẫn* quý báu, nhưng không thể thay thế hoàn toàn cha mẹ tận tâm.
+[S]
+The way a child is raised affects health and the ability to form [relationships=các mối quan hệ]. Good parenting needs affection, patience and [time=thời gian] rather than money. Clear rules teach [responsibility=trách nhiệm], although very strict ones may make a child afraid to make [decisions=quyết định]. Because children copy adults, parents should show honesty and [respect=sự tôn trọng] in daily life.
+[MC]
+upbringing|guidance;independence;affection
+discipline|affection;confidence;independence
+independence|discipline;obedience;childhood
+responsibility|confidence;behaviour;guidance
+nurture|supervise;discard;violate
+supervise|encourage;nurture;pursue
+curious|obedient;confident;hazardous
+role model|peer pressure;family values;influencer
+peer pressure|role model;outdoor play;screen time
+set boundaries|set a goal;make ends meet;break the law
+[F]
+A secure {childhood} begins with {affection}. Sensible {parenting} also means that adults {set boundaries} and teach {responsibility}. Children who receive praise for effort gain {confidence}. Time for {outdoor play} helps them to stay healthy and {curious}. A parent who is a good {role model} passes on good habits, which later help a teenager to resist {peer pressure}.
+[WR]
+childhood / memory|Many adults have warm memories of childhood.
+parenting / patience|Parenting requires a great deal of patience.
+discipline / school|Discipline is necessary in every school.
+independence / teach|Housework can teach children independence.
+behaviour / influence|Television may influence a child’s behaviour.
+encourage / read|Parents should encourage children to read.
+confidence / build|Sport helps to build confidence.
+role model / teacher|A good teacher can be a role model.
+peer pressure / teenager|Many teenagers find peer pressure hard to resist.
+outdoor play / health|Outdoor play is good for children’s health.

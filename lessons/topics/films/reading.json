@@ -1,0 +1,35 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "A writer prepares the ____ for a film.",
+    "script",
+    "“a writer prepares the script”"
+   ],
+   [
+    "Big productions hope to do well at the box ____.",
+    "office",
+    "“succeed at the box office”"
+   ],
+   [
+    "Television stations still broadcast news and ____.",
+    "sport",
+    "“broadcast news and sport”"
+   ],
+   [
+    "Some content is not suitable for ____.",
+    "children",
+    "“unsuitable for children”"
+   ],
+   [
+    "Parents should set sensible ____ on viewing time.",
+    "limits",
+    "“set sensible limits”"
+   ]
+  ]
+ }
+]

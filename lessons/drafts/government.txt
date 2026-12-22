@@ -1,0 +1,70 @@
+14|government|Government and Public Spending|Chính phủ và Chi tiêu công|Where Public Money Goes|Tiền công đi về đâu|A parliament building lit up at night
+[W]
+budget|n|a plan of how much money will be received and spent|ngân sách|The school has a small budget for books.|The city’s budget is published every year.|A plan that shows expected income and spending is a ____.
+taxation|n|the system of collecting money from people and firms for the government|việc đánh thuế|High taxation pays for free services.|The party promised to reform taxation.|Roads and schools are largely paid for through ____.
+revenue|n|the money that a government or company receives|nguồn thu|Tourism provides valuable revenue.|The tax raises a large amount of revenue.|Fuel duty is a major source of ____ for the state.
+expenditure|n|the total amount of money spent|chi tiêu|Public expenditure on health has risen.|The firm must reduce its expenditure.|When income falls, a family may have to cut its ____.
+allocate|v|to give money or time for a particular purpose|phân bổ|The council will allocate money to parks.|Teachers allocate ten minutes to each task.|The minister decided to ____ more funds to rural clinics.
+priority|n|something more important than other things|ưu tiên|Safety is the first priority.|Housing should be a priority for the city.|If education matters most, it should be given ____.
+welfare|n|help given by the state to people in need|phúc lợi|The country has a generous welfare system.|Welfare payments support families without work.|Money and services for people in difficulty are known as ____.
+infrastructure|n|basic systems such as roads, bridges and power supply|cơ sở hạ tầng|New infrastructure attracts business.|The storm damaged the infrastructure.|Bridges and railways are part of the national ____.
+defence|n|the protection of a country against attack|quốc phòng|The budget for defence has increased.|The army is responsible for national defence.|Soldiers and naval ships are paid for from the ____ budget.
+subsidise|v|to pay part of the cost of something|trợ giá|Some states subsidise public transport.|The government may subsidise solar panels.|To keep bus tickets cheap, the city can ____ the service.
+debt|n|money that is owed|nợ|The country has a large public debt.|The firm is struggling to repay its debt.|Borrowing year after year adds to the national ____.
+corruption|n|dishonest behaviour by people with power|tham nhũng|Corruption wastes public money.|The new law aims to fight corruption.|Taking bribes is a serious form of ____.
+transparency|n|being open so that people can see what is done|sự minh bạch|Voters demand transparency.|Transparency helps to build trust.|Publishing every contract increases ____.
+policy|n|a plan of action agreed by a government or organisation|chính sách|The new housing policy was announced today.|The school has a strict policy on phones.|A government’s official plan on a subject is its ____.
+citizen|n|a person who belongs to a country and has rights there|công dân|Every citizen has the right to vote.|A responsible citizen obeys the law.|Each ____ should be able to see how taxes are spent.
+[C]
+public services|services provided by the state for everyone|dịch vụ công|Public services include schools and hospitals.|Cuts have damaged public services.|The police and the fire brigade are ____.
+public spending|money spent by the government|chi tiêu công|Public spending rises before elections.|The report examines public spending.|The money a state pays out each year is called ____.
+income tax|a tax on the money that people earn|thuế thu nhập|Income tax is taken from salaries.|The rate of income tax was lowered.|Part of each monthly salary goes to the state as ____.
+the private sector|businesses not owned by the government|khu vực tư nhân|Many graduates work in the private sector.|The private sector builds most new homes.|Companies owned by individuals belong to ____.
+long-term benefit|a good result that lasts many years|lợi ích lâu dài|Clean energy brings a long-term benefit.|Early education has a long-term benefit.|A healthier population is a ____ of spending on prevention.
+[X]
+taxpayers|người nộp thuế
+borrow|vay
+elderly|cao tuổi
+disasters|thảm hoạ
+wasteful|lãng phí
+officials|quan chức
+[P]
+Every government has to decide how to use a limited amount of money.|Chính phủ nào cũng phải quyết định cách dùng một lượng tiền có hạn.
+Its *revenue* comes mainly from *taxation*, including income tax paid by workers and taxes paid by the private sector.|*Nguồn thu* chủ yếu đến từ *thuế*, gồm thuế thu nhập do người lao động nộp và thuế của khu vực tư nhân.
+The annual *budget* shows how ministers plan to *allocate* these funds.|*Ngân sách* hằng năm cho thấy các bộ trưởng định *phân bổ* số tiền này ra sao.
+Public services such as education, health care and *welfare* usually take a large share.|Các dịch vụ công như giáo dục, y tế và *phúc lợi* thường chiếm phần lớn.
+Money is also needed for *infrastructure* and national *defence*.|Cũng cần tiền cho *cơ sở hạ tầng* và *quốc phòng*.
+Choosing a *priority* is rarely easy.|Chọn *ưu tiên* hiếm khi dễ dàng.
+A ~policy~ that helps the ~elderly~ today may leave less for young families, while ~disasters~ can suddenly increase *expenditure*.|Một ~chính sách~ giúp người ~cao tuổi~ hôm nay có thể làm phần dành cho gia đình trẻ ít đi, còn ~thảm hoạ~ có thể đột ngột làm tăng *chi tiêu*.
+When income is too low, governments ~borrow~, and the national *debt* grows.|Khi thu không đủ, chính phủ đi ~vay~, và *nợ* công tăng lên.
+Some people therefore argue that the state should not *subsidise* services which private companies can provide.|Vì vậy, một số người cho rằng nhà nước không nên *trợ giá* những dịch vụ mà doanh nghiệp tư nhân cung cấp được.
+Others reply that public spending on schools and clinics offers a long-term benefit to the whole society.|Người khác đáp lại rằng chi tiêu công cho trường học và phòng khám đem lại lợi ích lâu dài cho cả xã hội.
+Whatever the choice, *transparency* is essential.|Dù chọn thế nào, *minh bạch* là điều thiết yếu.
+When ~taxpayers~ can see where their money goes, *corruption* and ~wasteful~ projects are easier to expose.|Khi ~người nộp thuế~ thấy được tiền của mình đi đâu, *tham nhũng* và dự án ~lãng phí~ dễ bị phơi bày hơn.
+Each *citizen* then has a better reason to trust the ~officials~ who spend public money.|Khi đó mỗi *công dân* có thêm lý do để tin các ~quan chức~ sử dụng tiền công.
+Public meetings and clear reports can also give ordinary people a voice before important decisions are made.|Họp công khai và báo cáo rõ ràng cũng có thể giúp người dân có tiếng nói trước khi quyết định quan trọng được đưa ra.
+Good planning, therefore, is not only a matter of numbers but also of fairness between different groups.|Vì vậy, lập kế hoạch tốt không chỉ là chuyện con số mà còn là sự công bằng giữa các nhóm khác nhau.
+[MC]
+budget|debt;corruption;citizen
+revenue|expenditure;priority;policy
+allocate|persuade;reoffend;recycle
+welfare|defence;revenue;taxation
+corruption|transparency;priority;budget
+transparency|corruption;debt;defence
+subsidise|ban;tax;export
+income tax|public spending;long-term benefit;public services
+public services|income tax;the private sector;free trade
+the private sector|public services;public spending;income tax
+[F]
+Suppose a city receives more {revenue} than expected. Leaders could {allocate} the extra money to {public services}, repair old {infrastructure}, or reduce the city’s {debt}. They might also lower bus fares. The best choice depends on which {priority} residents share. Publishing the {budget} in full builds trust, limits {corruption} and allows each resident to see whether {public spending} brings a {long-term benefit}.
+[WR]
+budget / plan|The government plans the budget every year.
+taxation / pay for|Taxation pays for schools and hospitals.
+revenue / increase|Tourism can increase government revenue.
+allocate / health|More money should be allocated to health care.
+welfare / support|Welfare programmes support poor families.
+debt / reduce|The country needs to reduce its debt.
+corruption / damage|Corruption damages public trust.
+public services / improve|Higher taxes may improve public services.
+income tax / high|Income tax is high in some countries.
+long-term benefit / invest|Investing in education brings a long-term benefit.

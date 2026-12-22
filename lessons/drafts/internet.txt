@@ -1,0 +1,78 @@
+31|internet|The Internet and Social Media|Internet và Mạng xã hội|Always Connected|Luôn kết nối|A laptop and a smartphone on a desk
+[W]
+platform|n|a website or app where people share things|nền tảng|The platform has millions of users.|The school uses a learning platform.|A website or app that lets users share videos is a ____.
+content|n|the text, pictures and videos on a site|nội dung|The site publishes new content daily.|Some content is not suitable for children.|Words, photos and videos on a website are its ____.
+network|n|a group of people or things linked together|mạng lưới|A wide network helps job seekers.|The network of friends keeps growing.|A group of connected people or computers is a ____.
+influencer|n|a person who affects what followers buy or think online|người có ảnh hưởng trên mạng|The influencer advertises skin care products.|A young influencer can reach millions.|Someone paid to promote goods to online followers is an ____.
+misinformation|n|wrong information that is passed around|thông tin sai lệch|Misinformation spreads quickly during a crisis.|Schools warn pupils about misinformation.|False facts shared as if they were true are ____.
+cyberbullying|n|hurting someone repeatedly through digital messages|bắt nạt trên mạng|Cyberbullying can cause deep distress.|The school has rules against cyberbullying.|Sending cruel messages online again and again is ____.
+addiction|n|being unable to stop doing something harmful|chứng nghiện|Game addiction affects study.|Doctors treat phone addiction.|When a person cannot stop, even though it causes harm, this is an ____.
+anonymity|n|the state of not being known by name|sự ẩn danh|Anonymity protects some whistle-blowers.|The website allows anonymity.|Writing without revealing who the writer is gives ____.
+connect|v|to link or get in touch|kết nối|Phones connect distant families.|The app helps students connect with tutors.|Video calls let relatives ____ from anywhere.
+access|v|to reach and use information or a service|truy cập|Students access books from home.|Users can access the site for free.|To open and use online information is to ____ it.
+post|v|to put a message or picture on a website|đăng tải|Many people post holiday photos.|Think carefully before you post a comment.|To put a photo on a social site is to ____ it.
+verify|v|to check that something is true|xác minh|Reporters verify every fact.|The bank will verify the address.|To make sure a story is true is to ____ it.
+online|adj|connected to or done on the internet|trực tuyến|The shop offers online ordering.|An online course saves travel time.|A lesson taken over the internet is an ____ lesson.
+distraction|n|something that takes attention away|sự xao nhãng|Noise is a distraction for readers.|The phone is a distraction at dinner.|Anything that stops a person concentrating is a ____.
+viral|adj|spreading very quickly online|lan truyền chóng mặt|The clip went viral in a day.|A viral post reaches huge numbers.|A video shared by millions within hours has gone ____.
+[C]
+social media|websites and apps for sharing and communicating|mạng xã hội|Social media shapes public opinion.|Teenagers spend much time on social media.|Apps for sharing news with friends are called ____.
+screen time|time spent looking at a phone or computer|thời gian dùng màn hình|Parents limit screen time.|Too much screen time tires the eyes.|The hours spent looking at devices are ____.
+personal information|facts about a particular person|thông tin cá nhân|Never give personal information to strangers.|The company protects personal information.|A name, address and date of birth are ____.
+digital literacy|the ability to use online information wisely|năng lực số|Digital literacy is taught in schools.|Older people may need digital literacy lessons.|Knowing how to find and judge online information is ____.
+face-to-face contact|meeting in person|gặp gỡ trực tiếp|Babies need face-to-face contact.|Messages cannot replace face-to-face contact.|Talking with someone in the same room is ____.
+[X]
+followers|người theo dõi
+drawbacks|mặt hạn chế
+corrections|bản đính chính
+accounts|tài khoản
+limits|giới hạn
+harmful|có hại
+[P]
+Few inventions have changed daily life as quickly as the internet.|Ít phát minh nào thay đổi đời sống hằng ngày nhanh như internet.
+Within seconds, people can *access* news, study a course or *connect* with relatives on the other side of the world.|Chỉ trong vài giây, con người có thể *truy cập* tin tức, học một khoá học hoặc *kết nối* với người thân ở bên kia thế giới.
+Social media has made this even easier.|Mạng xã hội khiến việc này càng dễ hơn.
+On a popular *platform*, anyone can *post* photographs and opinions, and a clever video may become *viral* overnight.|Trên một *nền tảng* phổ biến, ai cũng có thể *đăng* ảnh và ý kiến, và một video hay có thể *lan truyền chóng mặt* chỉ sau một đêm.
+A large *network* of ~followers~ can turn an ordinary user into an *influencer*.|Một *mạng lưới* ~người theo dõi~ lớn có thể biến người dùng bình thường thành *người có ảnh hưởng*.
+Small firms also benefit, since *online* promotion costs little.|Doanh nghiệp nhỏ cũng được lợi, vì quảng bá *trực tuyến* tốn rất ít.
+The ~drawbacks~, however, are serious.|Tuy nhiên, những ~mặt hạn chế~ rất đáng lo.
+Endless *content* encourages long hours of screen time, and some users develop an *addiction* that harms sleep.|*Nội dung* vô tận khuyến khích thời gian dùng màn hình kéo dài, và một số người mắc *chứng nghiện* gây hại cho giấc ngủ.
+A phone is a constant *distraction* during lessons or work.|Điện thoại là *sự xao nhãng* thường trực trong giờ học hay giờ làm.
+*Anonymity* allows some people to behave cruelly, which leads to *cyberbullying*.|*Sự ẩn danh* khiến một số người cư xử tàn nhẫn, dẫn đến *bắt nạt trên mạng*.
+False stories and *misinformation* also spread faster than ~corrections~.|Chuyện bịa đặt và *thông tin sai lệch* cũng lan nhanh hơn ~lời đính chính~.
+Careless sharing of personal information may put privacy at risk.|Chia sẻ thông tin cá nhân bất cẩn có thể đe doạ quyền riêng tư.
+For these reasons, digital literacy is essential.|Vì những lý do đó, năng lực số là thiết yếu.
+Young users should learn to *verify* a claim before sharing it and to protect their ~accounts~.|Người dùng trẻ nên học cách *xác minh* thông tin trước khi chia sẻ và bảo vệ ~tài khoản~ của mình.
+Families can set sensible ~limits~ and make time for face-to-face contact.|Gia đình có thể đặt ra những ~giới hạn~ hợp lý và dành thời gian gặp gỡ trực tiếp.
+Technology companies, for their part, should remove ~harmful~ material quickly.|Về phần mình, các công ty công nghệ nên nhanh chóng gỡ bỏ nội dung ~độc hại~.
+Used with care, the internet remains a remarkable tool for learning and friendship, but it cannot replace real life.|Nếu dùng cẩn thận, internet vẫn là công cụ tuyệt vời để học hỏi và kết bạn, nhưng không thể thay thế đời thực.
+[TF]
+The internet allows people to reach relatives who live far away.|TRUE|“connect with relatives on the other side of the world”
+Advertising on the internet is expensive for small companies.|FALSE|Bài nói quảng bá trực tuyến tốn rất ít.
+Teenagers use social media more than adults do.|NOT GIVEN|Bài không so sánh.
+Hiding a person’s identity may encourage unkind behaviour.|TRUE|“Anonymity allows some people to behave cruelly”
+Most technology companies already remove harmful material quickly.|NOT GIVEN|Bài chỉ nói họ nên làm vậy.
+[MC]
+platform|content;account;influencer
+influencer|consumer;tenant;astronaut
+misinformation|anonymity;privacy;evidence
+cyberbullying|addiction;distraction;discrimination
+addiction|anonymity;distraction;isolation
+verify|post;access;replace
+viral|online;biodegradable;obedient
+screen time|social media;personal information;time management
+digital literacy|screen time;face-to-face contact;family planning
+face-to-face contact|screen time;social media;peer pressure
+[F]
+Many teenagers spend hours on {social media}. Too much {screen time} can become an {addiction} and a {distraction} from study. Before believing a {viral} story, a careful reader should {verify} it, because {misinformation} is common. It is also unwise to share {personal information} with strangers. Schools can teach {digital literacy} to reduce {cyberbullying}.
+[WR]
+platform / share|The platform allows users to share short videos.
+content / suitable|Parents should check that content is suitable for children.
+connect / abroad|The internet helps students connect with friends abroad.
+access / information|People can access information at any time.
+verify / news|Readers should verify news before sharing it.
+addiction / health|Phone addiction can damage mental health.
+distraction / study|A mobile phone can be a distraction from study.
+social media / influence|Social media has a strong influence on young people.
+screen time / reduce|Families should reduce screen time at night.
+personal information / protect|Everyone should protect personal information online.

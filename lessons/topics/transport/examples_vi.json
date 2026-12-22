@@ -1,0 +1,82 @@
+{
+ "congestion": [
+  "Ùn tắc giao thông làm lãng phí nhiều giờ mỗi tuần.",
+  "Cây cầu mới đã làm giảm ùn tắc trong khu vực."
+ ],
+ "commuter": [
+  "Một người đi làm xa trung bình mất một giờ trên đường.",
+  "Mỗi người đi làm hằng ngày tiết kiệm được tiền khi đi tàu."
+ ],
+ "vehicle": [
+  "Không phương tiện nào được đỗ trước cổng trường.",
+  "Số lượng từng loại phương tiện đều được ghi lại."
+ ],
+ "infrastructure": [
+  "Chính phủ đang chi nhiều hơn cho cơ sở hạ tầng.",
+  "Cơ sở hạ tầng kém làm chậm hoạt động thương mại."
+ ],
+ "emission": [
+  "Mỗi lượt xả khí từ động cơ đều làm không khí bẩn thêm.",
+  "Luật quy định giới hạn mức khí thải."
+ ],
+ "pedestrian": [
+  "Người đi bộ nên sang đường ở vạch kẻ dành cho người đi bộ.",
+  "Khu trung tâm thị trấn chỉ dành cho người đi bộ."
+ ],
+ "fare": [
+  "Giá vé xe buýt đã tăng trong năm nay.",
+  "Trẻ em trả nửa giá vé trên tuyến này."
+ ],
+ "route": [
+  "Tuyến đường này đi ngang qua nhà ga.",
+  "Công ty đã mở một đường bay mới đến Nhật Bản."
+ ],
+ "accident": [
+  "Một vụ tai nạn ô tô làm tắc đường suốt một giờ.",
+  "Đội mũ bảo hiểm giúp giảm chấn thương khi tai nạn."
+ ],
+ "subsidy": [
+  "Công ty xe buýt nhận trợ cấp từ nhà nước.",
+  "Trợ cấp làm cho vé tàu rẻ hơn."
+ ],
+ "convenient": [
+  "Vé trực tuyến rất tiện lợi cho hành khách.",
+  "Khách sạn nằm ở vị trí thuận tiện gần sân bay."
+ ],
+ "reliable": [
+  "Thành phố cần một dịch vụ xe buýt đáng tin cậy.",
+  "Tàu cũ không phải lúc nào cũng đáng tin cậy."
+ ],
+ "journey": [
+  "Chuyến đi ra biển mất ba giờ.",
+  "Đường hầm mới đã rút ngắn hành trình đi rất nhiều."
+ ],
+ "overcrowded": [
+  "Các chuyến tàu buổi sáng thường quá đông.",
+  "Xe buýt chở quá đông vừa khó chịu vừa không an toàn."
+ ],
+ "cyclist": [
+  "Người đi xe đạp nên mặc quần áo sáng màu vào ban đêm.",
+  "Làn đường mới cho mỗi người đi xe đạp thêm không gian."
+ ],
+ "public transport": [
+  "Giao thông công cộng giá rẻ có lợi cho người thu nhập thấp.",
+  "Nhiều thành phố khuyến khích người dân dùng phương tiện công cộng."
+ ],
+ "rush hour": [
+  "Đường sá kẹt cứng vào giờ cao điểm.",
+  "Một số công ty cho nhân viên đi lại ngoài giờ cao điểm."
+ ],
+ "traffic jam": [
+  "Kẹt xe đã khiến xe cứu thương đến muộn.",
+  "Các tài xế ngồi chờ kẹt xe suốt hai giờ."
+ ],
+ "road safety": [
+  "Trường học dạy an toàn giao thông cho trẻ nhỏ.",
+  "Chiếu sáng tốt hơn đã cải thiện an toàn đường bộ."
+ ],
+ "ease the pressure on": [
+  "Một sân bay thứ hai sẽ giảm áp lực cho sân bay cũ.",
+  "Giờ làm linh hoạt có thể giảm áp lực cho đường sá."
+ ]
+}

@@ -1,0 +1,35 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "In one city, a slum may stand beside wealthy ____.",
+    "districts",
+    "“beside wealthy districts”"
+   ],
+   [
+    "A failed ____ can also cause poverty.",
+    "harvest",
+    "“a failed harvest”"
+   ],
+   [
+    "Poor children may leave ____ early.",
+    "school",
+    "“leave school early”"
+   ],
+   [
+    "Lasting progress needs education, small loans and fair access to ____.",
+    "work",
+    "“fair access to work”"
+   ],
+   [
+    "Such measures give each person a chance to live with ____.",
+    "dignity",
+    "“live with dignity”"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,70 @@
+26|gender|Gender Equality|Bình đẳng giới|Equal Chances|Cơ hội ngang nhau|A woman and two men working together outdoors
+[W]
+equality|n|the state of having the same rights and chances|sự bình đẳng|The law promises equality.|Equality benefits the whole society.|Giving people the same rights is a matter of ____.
+discrimination|n|unfair treatment of a person because of what group they belong to|sự phân biệt đối xử|The company forbids discrimination.|Age discrimination is illegal in many places.|Refusing someone a job because of gender is ____.
+stereotype|n|a fixed and often unfair idea about a type of person|khuôn mẫu, định kiến|The advert repeats an old stereotype.|The idea that boys cannot cook is a stereotype.|An oversimple belief about a whole group is a ____.
+role|n|the job or part that someone has|vai trò|Parents play an important role.|The role of teachers has changed.|The duties expected of a person form that person’s ____.
+promotion|n|a move to a higher position at work|sự thăng chức|The manager earned a promotion.|Promotion should depend on ability.|Moving up to a senior job is a ____.
+salary|n|money paid for work, usually every month|tiền lương|The post offers a good salary.|The salary is paid monthly.|The fixed monthly pay of an office worker is a ____.
+leadership|n|the ability or position of guiding a group|khả năng lãnh đạo|Good leadership unites a team.|More women now hold leadership posts.|The skill of guiding others towards a goal is ____.
+participation|n|the act of taking part|sự tham gia|Voter participation was high.|The club encourages participation.|Joining in an activity is called ____.
+maternity|adj|connected with being or becoming a mother|thuộc thai sản|The firm offers maternity leave.|The hospital has a maternity ward.|Leave taken by a mother around a birth is ____ leave.
+paternity|adj|connected with being a father|dành cho người cha khi vợ sinh|Paternity leave helps new families.|The policy includes paternity leave.|Time off given to a new father is ____ leave.
+tradition|n|a custom passed on over many years|truyền thống|The tradition is slowly changing.|Every region has its own tradition.|A habit handed down through generations is a ____.
+prejudice|n|an unfair opinion formed without good reason|thành kiến|Education can reduce prejudice.|Some applicants face prejudice.|Judging a person before knowing the facts shows ____.
+qualify|v|to have the skills or right to do something|đủ điều kiện|Graduates qualify for the post.|The athlete hopes to qualify.|Passing the exam will allow a student to ____ as a nurse.
+achieve|v|to succeed in doing something after effort|đạt được|Hard work helps to achieve goals.|The team managed to achieve success.|With patience it is possible to ____ almost any aim.
+contribute|v|to give something in order to help|đóng góp|All members contribute ideas.|Workers contribute to the economy.|Every family member can ____ to the housework.
+[C]
+pay gap|the difference in average pay between two groups|khoảng cách tiền lương|The pay gap has narrowed.|The report measures the pay gap.|The difference between the average earnings of men and women is the ____.
+parental leave|time off work to care for a new child|nghỉ phép chăm con|Parental leave is paid in many countries.|Both partners may take parental leave.|Time off shared by mothers and fathers after a birth is ____.
+equal opportunity|the same chance for everyone|cơ hội bình đẳng|Schools should give equal opportunity.|The company promotes equal opportunity.|When every applicant is judged fairly, there is ____.
+glass ceiling|an unseen barrier that stops some people reaching top jobs|rào cản vô hình|Many managers deny that a glass ceiling exists.|The glass ceiling still exists in some fields.|A hidden limit on promotion is called a ____.
+domestic duties|work done to run a home|việc nhà|Domestic duties take much time.|Partners should share domestic duties.|Cooking and cleaning are ____.
+[X]
+employers|người sử dụng lao động
+childcare|việc trông trẻ
+nursing|nghề điều dưỡng
+engineering|ngành kỹ thuật
+talent|tài năng
+progress|tiến bộ
+[P]
+Over the past century, great ~progress~ has been made towards *equality* between men and women.|Trong một thế kỷ qua, đã có những ~tiến bộ~ lớn hướng tới *bình đẳng* giữa nam và nữ.
+Girls in many countries now attend school in equal numbers, and female *participation* in paid work has risen sharply.|Ở nhiều nước, trẻ em gái nay đi học với số lượng ngang bằng, và *sự tham gia* lao động được trả lương của phụ nữ đã tăng mạnh.
+Nevertheless, serious differences remain.|Tuy vậy, vẫn còn những khác biệt đáng kể.
+A pay gap still exists, partly because women often receive a lower *salary* and wait longer for *promotion*.|Khoảng cách tiền lương vẫn tồn tại, một phần vì phụ nữ thường nhận *tiền lương* thấp hơn và phải chờ lâu hơn để được *thăng chức*.
+Some face a glass ceiling that keeps them out of senior *leadership*, or direct *discrimination* by ~employers~.|Một số gặp rào cản vô hình ngăn họ đến vị trí *lãnh đạo* cấp cao, hoặc bị ~người sử dụng lao động~ *phân biệt đối xử* trực tiếp.
+An old *stereotype* suggests that ~engineering~ suits men while ~nursing~ suits women.|Một *định kiến* cũ cho rằng ~kỹ thuật~ hợp với nam còn ~điều dưỡng~ hợp với nữ.
+Such *prejudice* wastes ~talent~.|*Thành kiến* như vậy làm lãng phí ~tài năng~.
+*Tradition* also shapes the *role* that each person plays at home.|*Truyền thống* cũng định hình *vai trò* của mỗi người trong nhà.
+In many families, women still carry most domestic duties, even when both partners work.|Ở nhiều gia đình, phụ nữ vẫn gánh phần lớn việc nhà, dù cả hai cùng đi làm.
+Better policies can help.|Chính sách tốt hơn có thể giúp.
+Generous *maternity* and *paternity* benefits, shared parental leave and affordable ~childcare~ allow both parents to continue their careers.|Phúc lợi *thai sản* và phúc lợi *cho người cha* hậu hĩnh, nghỉ chăm con chia sẻ và ~dịch vụ trông trẻ~ giá phải chăng giúp cả cha lẫn mẹ tiếp tục sự nghiệp.
+Equal opportunity does not mean that everyone must make the same choices.|Cơ hội bình đẳng không có nghĩa là ai cũng phải lựa chọn giống nhau.
+It means that anyone who can *qualify* for a job has a fair chance to *achieve* success and *contribute* to society.|Nó có nghĩa là bất cứ ai *đủ điều kiện* cho một công việc đều có cơ hội công bằng để *đạt được* thành công và *đóng góp* cho xã hội.
+Schools can help by encouraging every pupil to study the subjects that suit personal interests, whether these are science, art or caring work.|Nhà trường có thể giúp bằng cách khuyến khích mỗi học sinh học môn hợp với sở thích của mình, dù là khoa học, nghệ thuật hay công việc chăm sóc.
+Fairness of this kind benefits men too, many of whom wish to spend more time with their children.|Sự công bằng như vậy cũng có lợi cho nam giới, nhiều người trong số đó muốn dành thêm thời gian cho con.
+[MC]
+discrimination|equality;promotion;participation
+stereotype|salary;leadership;maternity
+promotion|prejudice;discrimination;tradition
+leadership|stereotype;salary;paternity
+prejudice|equality;participation;promotion
+contribute|demolish;deplete;neglect
+pay gap|glass ceiling;parental leave;domestic duties
+glass ceiling|pay gap;equal opportunity;parental leave
+parental leave|domestic duties;pay gap;health care system
+domestic duties|parental leave;equal opportunity;public services
+[F]
+Real {equal opportunity} begins at home. When partners share {domestic duties}, both have more time for work, and either may win a {promotion}. Paid {parental leave} also helps. At the office, managers should fight any {stereotype} or {discrimination}, publish the {pay gap} and remove the {glass ceiling}. Then talented people can show {leadership} and {contribute} fully.
+[WR]
+equality / promote|Schools can promote equality from an early age.
+discrimination / face|Many applicants still face discrimination.
+stereotype / challenge|The media should challenge every harmful stereotype.
+salary / same|Men and women should receive the same salary for the same work.
+leadership / skill|Leadership is a skill that can be learned.
+prejudice / overcome|Education helps to overcome prejudice.
+contribute / society|Everyone can contribute to society.
+pay gap / narrow|Stronger laws may narrow the pay gap.
+parental leave / take|Fathers should be encouraged to take parental leave.
+equal opportunity / provide|Employers must provide equal opportunity.

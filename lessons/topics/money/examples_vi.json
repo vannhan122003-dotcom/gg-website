@@ -1,0 +1,82 @@
+{
+ "income": [
+  "Thu nhập hằng tháng của gia đình còn thấp.",
+  "Làm thêm một việc có thể tăng thu nhập."
+ ],
+ "expense": [
+  "Tiền nhà là khoản chi lớn nhất của nhiều sinh viên.",
+  "Đi lại là một khoản chi bất ngờ."
+ ],
+ "budget": [
+  "Sinh viên lập kế hoạch chi tiêu hằng tuần.",
+  "Một kế hoạch rõ ràng cho thấy tiền đi đâu."
+ ],
+ "savings": [
+  "Đôi vợ chồng dùng tiền tiết kiệm để mua ô tô.",
+  "Tiền tiết kiệm rất hữu ích khi khẩn cấp."
+ ],
+ "debt": [
+  "Người đàn ông vẫn đang trả một món nợ lớn.",
+  "Tiêu xài bất cẩn có thể dẫn đến nợ nần."
+ ],
+ "loan": [
+  "Ngân hàng cho người nông dân vay một khoản.",
+  "Khoản vay sinh viên giúp trang trải học đại học."
+ ],
+ "interest": [
+  "Ngân hàng trả lãi cho tiền gửi.",
+  "Thẻ tín dụng thường tính lãi cao."
+ ],
+ "investment": [
+  "Mua cổ phiếu là khoản đầu tư rủi ro.",
+  "Giáo dục là một khoản đầu tư quý giá."
+ ],
+ "bill": [
+  "Hoá đơn tiền điện cao hơn vào mùa hè.",
+  "Khách hàng có thể trả hoá đơn qua mạng."
+ ],
+ "salary": [
+  "Công việc mới trả lương cao hơn.",
+  "Một phần tiền lương được đưa vào tiết kiệm."
+ ],
+ "afford": [
+  "Nhiều cặp vợ chồng trẻ không đủ tiền mua nhà.",
+  "Trường không đủ kinh phí mua máy tính mới."
+ ],
+ "spend": [
+  "Thiếu niên thường tiêu tiền vào quần áo.",
+  "Các gia đình chi tiêu nhiều hơn vào dịp Tết."
+ ],
+ "earn": [
+  "Một số sinh viên kiếm tiền bằng việc dạy kèm.",
+  "Y tá nhận mức lương khiêm tốn."
+ ],
+ "impulsive": [
+  "Mua sắm bốc đồng làm phí tiền.",
+  "Người mua bốc đồng hiếm khi so sánh giá."
+ ],
+ "financial": [
+  "Gia đình đang gặp khó khăn tài chính.",
+  "Ngân hàng có tư vấn tài chính."
+ ],
+ "make ends meet": [
+  "Một số công nhân chật vật trang trải cuộc sống.",
+  "Làm hai việc giúp gia đình đủ sống."
+ ],
+ "save up": [
+  "Trẻ có thể dành dụm để mua xe đạp.",
+  "Đôi vợ chồng dành dụm mua nhà mới."
+ ],
+ "pocket money": [
+  "Cậu bé được cho tiền tiêu vặt mỗi tuần.",
+  "Tiền tiêu vặt dạy trẻ biết lựa chọn."
+ ],
+ "cost of living": [
+  "Chi phí sinh hoạt ở thành phố lớn rất cao.",
+  "Lương không tăng kịp chi phí sinh hoạt."
+ ],
+ "credit card": [
+  "Thẻ tín dụng tiện lợi nhưng rủi ro.",
+  "Khách sạn chấp nhận mọi loại thẻ tín dụng."
+ ]
+}

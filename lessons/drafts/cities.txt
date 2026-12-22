@@ -1,0 +1,78 @@
+8|cities|Cities and Urbanisation|Đô thị và Đô thị hoá|The Growing City|Thành phố đang lớn dần|A city skyline at dusk
+[W]
+urbanisation|n|the growth of towns and cities as more people live there|đô thị hoá|Urbanisation has changed the face of the country.|Rapid urbanisation puts pressure on services.|The movement of people into towns and the growth of cities is called ____.
+population|n|the number of people living in a place|dân số|The city has a population of nine million.|The world population is still growing.|A census counts the ____ of a country.
+migration|n|movement of people from one place to another to live|sự di cư|Migration from villages to cities is increasing.|The study looks at migration between provinces.|Seasonal ____ brings many farm workers to town after the harvest.
+housing|n|houses and flats for people to live in|nhà ở|The city needs more low-cost housing.|Poor housing can harm children’s health.|Young families struggle to find suitable ____.
+resident|n|a person who lives in a particular place|cư dân|Every resident has the right to clean water.|A local resident complained about the noise.|Each ____ of the building has a parking card.
+suburb|n|an area on the edge of a city where people live|vùng ngoại ô|Many families move to a suburb for more space.|The new suburb has its own school and market.|Every morning, people travel into the centre from a ____ ten kilometres away.
+skyscraper|n|a very tall building|nhà chọc trời|The bank is building a skyscraper in the centre.|From the top of the skyscraper, the whole city is visible.|A ____ of eighty floors towers over the old market.
+amenity|n|a useful feature of a place, such as a park or library|tiện ích công cộng|A swimming pool is a popular amenity.|The area lacks even one basic amenity.|The new library is a valuable ____ for the neighbourhood.
+slum|n|a very poor, crowded area with bad houses|khu ổ chuột|Thousands of people live in the slum beside the river.|The government plans to improve the slum.|Without clean water or sanitation, the ____ is a dangerous place to live.
+densely|adv|with many people or things close together|dày đặc|Singapore is a densely populated country.|The hills are densely covered with trees.|The old quarter is so ____ populated that streets are always busy.
+rural|adj|connected with the countryside|thuộc nông thôn|Rural schools often have fewer teachers.|Many rural families depend on farming.|In ____ areas, fields surround the villages.
+urban|adj|connected with a town or city|thuộc đô thị|Urban life can be fast and noisy.|Most new jobs are found in urban areas.|Traffic and high-rise buildings are typical of ____ districts.
+sanitation|n|systems for removing waste and keeping places clean|hệ thống vệ sinh môi trường|Good sanitation prevents disease.|The village still lacks proper sanitation.|Toilets and drains are basic parts of ____.
+expansion|n|the process of becoming larger|sự mở rộng|The expansion of the city has swallowed farmland.|The airport is planning a major expansion.|The rapid ____ of the town has doubled its area.
+overpopulation|n|having more people than a place can support|tình trạng quá tải dân số|Overpopulation can lead to water shortages.|Some experts see overpopulation as a threat.|Too many people and too few resources are signs of ____.
+[C]
+cost of living|the money needed to pay for basic daily needs|chi phí sinh hoạt|The cost of living is higher in large cities.|Rising rents increase the cost of living.|Food, rent and transport all affect the ____.
+quality of life|how comfortable and satisfying daily life is|chất lượng cuộc sống|Green parks improve the quality of life.|A high income does not always mean a good quality of life.|Clean air and safe streets raise the ____.
+green space|an area of grass and trees in a town|không gian xanh|The plan protects every green space in the district.|Children need green space for outdoor play.|A small park provides welcome ____ among the towers.
+employment opportunities|chances to get a job|cơ hội việc làm|Factories create employment opportunities.|Young people move in search of employment opportunities.|A new business park will bring more ____.
+urban planning|deciding how land in a city should be used|quy hoạch đô thị|Good urban planning reduces traffic.|The university offers a degree in urban planning.|The layout of roads and parks is the job of ____.
+[X]
+rents|tiền thuê nhà
+pollution|ô nhiễm
+drainage|thoát nước
+planners|nhà quy hoạch
+villagers|dân làng
+[P]
+*Urbanisation* is one of the most striking changes of modern times.|*Đô thị hoá* là một trong những thay đổi nổi bật nhất của thời hiện đại.
+Every year, large numbers of ~villagers~ leave *rural* areas in search of employment opportunities.|Mỗi năm, rất nhiều ~người dân làng~ rời vùng *nông thôn* để tìm cơ hội việc làm.
+This *migration* increases the *urban* *population* and drives the *expansion* of cities.|Sự *di cư* này làm tăng *dân số* *đô thị* và thúc đẩy các thành phố *mở rộng*.
+A new *suburb* or a shining *skyscraper* may suggest success,|Một *khu ngoại ô* mới hay một *toà nhà chọc trời* bóng loáng có thể gợi cảm giác thành công,
+but rapid growth also brings problems.|nhưng tăng trưởng nhanh cũng kéo theo nhiều vấn đề.
+When *housing* is scarce, ~rents~ rise and so does the cost of living.|Khi *nhà ở* khan hiếm, ~tiền thuê~ tăng và chi phí sinh hoạt cũng tăng.
+The poorest families may be forced into a *slum* without clean water or proper *sanitation*.|Những gia đình nghèo nhất có thể buộc phải sống trong *khu ổ chuột* thiếu nước sạch và *hệ thống vệ sinh* đúng chuẩn.
+In *densely* populated districts, traffic, ~pollution~ and noise affect each *resident*.|Ở các quận đông dân *dày đặc*, giao thông, ~ô nhiễm~ và tiếng ồn ảnh hưởng đến mọi *cư dân*.
+Some people describe this situation as *overpopulation*.|Một số người gọi tình trạng này là *quá tải dân số*.
+Careful urban planning can prevent much of the harm.|Quy hoạch đô thị cẩn thận có thể ngăn được phần lớn tác hại.
+~Planners~ need to provide every *amenity* that people use daily, such as schools, clinics and markets.|Các ~nhà quy hoạch~ cần cung cấp mọi *tiện ích* người dân dùng hằng ngày, như trường học, phòng khám và chợ.
+Each neighbourhood also needs green space and good ~drainage~.|Mỗi khu dân cư cũng cần không gian xanh và hệ thống ~thoát nước~ tốt.
+If jobs are created in smaller towns as well, fewer people will have to move, and the quality of life can improve everywhere.|Nếu việc làm được tạo ra ở cả các thị trấn nhỏ, sẽ ít người phải chuyển đi hơn, và chất lượng cuộc sống ở mọi nơi có thể được cải thiện.
+Reliable public transport between the centre and the outer districts is equally important, because long journeys waste time and money.|Giao thông công cộng đáng tin cậy nối trung tâm với các quận ngoài cũng quan trọng không kém, vì những chặng đường dài tốn thời gian và tiền bạc.
+Residents themselves can help by looking after shared spaces and taking part in local decisions.|Bản thân cư dân có thể góp sức bằng cách giữ gìn không gian chung và tham gia vào các quyết định của địa phương.
+A growing city can then remain a pleasant place to live.|Khi đó, một thành phố đang lớn lên vẫn có thể là nơi đáng sống.
+[TF]
+Many people move to cities to look for work.|TRUE|“large numbers of villagers leave rural areas in search of employment opportunities”
+Most new city residents come from other countries.|NOT GIVEN|Bài không nói về người đến từ nước khác.
+A shortage of housing causes rents to fall.|FALSE|Bài nói khi thiếu nhà ở, tiền thuê tăng.
+Slum residents earn more than farmers.|NOT GIVEN|Bài không so sánh thu nhập.
+Creating jobs in smaller towns could reduce movement to cities.|TRUE|“If jobs are created in smaller towns as well, fewer people will have to move”
+[S]
+People leave the countryside to find work, so cities keep growing. A lack of homes pushes up [rents=tiền thuê nhà], and some families live without clean [water=nước]. Crowded districts suffer from traffic, pollution and [noise=tiếng ồn]. Planners should provide schools, clinics and [markets=chợ], and creating [jobs=việc làm] in smaller places would also help.
+[MC]
+urbanisation|sanitation;amenity;skyscraper
+population|resident;suburb;housing
+suburb|skyscraper;slum;resident
+skyscraper|suburb;sanitation;amenity
+densely|rural;urban;seriously
+rural|urban;dense;industrial
+sanitation|migration;expansion;population
+cost of living|quality of life;green space;urban planning
+green space|urban planning;cost of living;employment opportunities
+urban planning|cost of living;green space;quality of life
+[F]
+Many young people leave {rural} villages for the city because of its {employment opportunities}. Life there can be exciting, but the {cost of living} is high and cheap {housing} is hard to find. Some rent a room on the edge of town. A {densely} built district with no {green space} can also lower the {quality of life}. Good {urban planning} should therefore give every {resident} easy access to at least one park, school or other {amenity} nearby.
+[WR]
+urbanisation / cause|Urbanisation can cause serious traffic problems.
+population / increase|The population of the city has increased rapidly.
+housing / shortage|A shortage of housing leads to higher rents.
+rural / move|Many workers move from rural areas to large towns.
+resident / noise|Residents often complain about noise at night.
+cost of living / high|The cost of living in the capital is very high.
+green space / need|Every district needs more green space.
+slum / improve|The government should improve living conditions in the slum.
+sanitation / disease|Poor sanitation can spread disease.
+urban planning / solve|Good urban planning can solve many city problems.

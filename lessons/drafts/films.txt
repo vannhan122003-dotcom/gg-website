@@ -1,0 +1,101 @@
+48|films|Films and Television|Phim ảnh và Truyền hình|Stories on Screen|Những câu chuyện trên màn ảnh|Rows of empty cinema seats
+[W]
+cinema|n|a building where films are shown|rạp chiếu phim|The new cinema has six screens.|Tickets at the cinema are cheaper on Tuesdays.|A building where people watch films on a large screen is a ____.
+director|n|a person who guides the making of a film|đạo diễn|The director spent a year on the film.|A good director gets the best from actors.|The person who controls how a film is made is the ____.
+actor|n|a person who performs in films or plays|diễn viên|The actor learned to ride a horse for the part.|A famous actor visited the school.|A person who plays a part in a film is an ____.
+script|n|the written words of a film or play|kịch bản|The script is based on a true story.|Each actor received a copy of the script.|The written text that performers learn is the ____.
+scene|n|one part of a film in one place or time|cảnh phim|The final scene is very moving.|The rain scene took two days to film.|A short part of a film set in one place is a ____.
+documentary|n|a film that gives facts about real life|phim tài liệu|The documentary shows life in the rainforest.|Pupils watched a documentary about space.|A factual film about real people or events is a ____.
+series|n|a set of programmes with the same subject or characters|loạt phim, phim nhiều tập|The series has ten episodes.|Millions of viewers follow the series.|A set of related programmes shown one after another is a ____.
+episode|n|one programme in a set|tập phim|The next episode will be shown on Sunday.|Each episode lasts forty minutes.|One part of a television series is an ____.
+viewer|n|a person who watches television or films|người xem|Every viewer can vote by phone.|A young viewer may copy what appears on screen.|A person who watches a programme is a ____.
+animation|n|films made from drawings or computer images|phim hoạt hình|Children love colourful animation.|The studio is famous for computer animation.|The art of making drawings appear to move is ____.
+subtitles|n|translated words shown at the bottom of the screen|phụ đề|English subtitles help learners to follow the story.|The film is shown with Vietnamese subtitles.|The written words at the bottom of the screen are ____.
+broadcast|v|to send out programmes by radio or television|phát sóng|The station will broadcast the match live.|Several channels broadcast the news at seven.|To send a programme out on television or radio is to ____ it.
+entertain|v|to amuse and interest people|giải trí, làm vui|Comedies entertain people of all ages.|The clown was hired to entertain the children.|To amuse an audience is to ____ it.
+violent|adj|showing actions intended to hurt|bạo lực|Some violent films are unsuitable for children.|The violent scene was cut.|A film full of fighting and injury is ____.
+educational|adj|giving knowledge or information|mang tính giáo dục|The channel shows educational programmes.|A visit to the studio was very educational.|Something that teaches useful knowledge is ____.
+[C]
+box office|the money taken from cinema ticket sales|doanh thu phòng vé|The film broke box office records.|The comedy was a success at the box office.|The total money earned from ticket sales is called the ____.
+special effects|unusual images or sounds created for a film|kỹ xảo|The special effects cost millions of dollars.|Modern special effects look very real.|Images created by computers or tricks in a film are ____.
+reality show|a programme showing ordinary people in real situations|chương trình truyền hình thực tế|The reality show follows ten young cooks.|A reality show can make ordinary people famous.|A programme that films ordinary people without a written story is a ____.
+prime time|the hours when most people watch television|giờ vàng|Advertisements cost more in prime time.|The series is shown in prime time.|The evening hours with the largest audience are ____.
+streaming service|a company that sends films over the internet|dịch vụ xem phim trực tuyến|The family pays monthly for a streaming service.|A streaming service offers thousands of films.|A company that lets people watch films online for a fee is a ____.
+[X]
+language|ngôn ngữ
+habits|thói quen
+parents|cha mẹ
+screen|màn hình
+[P]
+Films and television are among the most popular forms of culture.|Phim ảnh và truyền hình là những loại hình văn hoá được ưa chuộng nhất.
+They *entertain*, inform and shape ~habits~.|Chúng *giải trí*, cung cấp thông tin và định hình ~thói quen~.
+Making a film needs many skills: a writer prepares the *script*, a *director* plans each *scene*, and every *actor* brings a character to life.|Làm một bộ phim cần nhiều kỹ năng: người viết chuẩn bị *kịch bản*, *đạo diễn* sắp đặt từng *cảnh*, và mỗi *diễn viên* thổi hồn vào nhân vật.
+Large productions use special effects and hope to succeed at the box office.|Các phim lớn dùng kỹ xảo và kỳ vọng thắng lớn ở phòng vé.
+Audiences now have more choice than before.|Khán giả nay có nhiều lựa chọn hơn trước.
+People can visit a *cinema*, follow a *series* in prime time or watch one *episode* after another on a streaming service.|Người ta có thể đến *rạp*, theo dõi một *bộ phim dài tập* vào giờ vàng hoặc xem hết *tập* này đến tập khác trên dịch vụ trực tuyến.
+Stations still *broadcast* news and sport, but the young *viewer* often prefers a reality show, *animation* or short clips.|Các đài vẫn *phát sóng* tin tức và thể thao, nhưng *người xem* trẻ thường thích chương trình thực tế, *hoạt hình* hoặc các đoạn ngắn.
+The screen can also teach.|Màn ảnh còn có thể dạy học.
+A good *documentary* is highly *educational*, and foreign films with *subtitles* help with ~language~ learning.|Một *phim tài liệu* hay mang tính *giáo dục* cao, và phim nước ngoài có *phụ đề* giúp học ~ngoại ngữ~.
+However, some content is *violent* or unsuitable for children.|Tuy nhiên, một số nội dung *bạo lực* hoặc không phù hợp với trẻ em.
+~Parents~ should therefore choose programmes carefully, talk about them and set sensible limits on viewing time.|Vì vậy ~cha mẹ~ nên chọn chương trình cẩn thận, trò chuyện về nội dung và đặt giới hạn hợp lý cho thời gian xem.
+Watching together can also be a pleasant family activity.|Xem cùng nhau cũng có thể là một hoạt động gia đình thú vị.
+Afterwards, a short conversation about the story, the choices of the main characters and the difference between fiction and real life helps young people to think for themselves.|Sau đó, một cuộc trò chuyện ngắn về câu chuyện, lựa chọn của các nhân vật chính và sự khác nhau giữa hư cấu và đời thực giúp người trẻ tự suy nghĩ.
+Screens are most useful when people choose what to watch.|Màn ảnh có ích nhất khi người ta biết chọn thứ để xem.
+[TF]
+A film director plans the scenes.|TRUE|“a director plans each scene”
+Viewers today have fewer choices than in the past.|FALSE|“Audiences now have more choice than before”
+Films with translated text can help people learn languages.|TRUE|“films with subtitles help with language learning”
+Cinema tickets cost more than streaming services.|NOT GIVEN|Bài không so sánh giá.
+Most documentaries are made in Europe.|NOT GIVEN|Bài không nói nơi sản xuất.
+[R]
+{"type":"completion","items":[["A writer prepares the ____ for a film.","script","“a writer prepares the script”"],["Big productions hope to do well at the box ____.","office","“succeed at the box office”"],["Television stations still broadcast news and ____.","sport","“broadcast news and sport”"],["Some content is not suitable for ____.","children","“unsuitable for children”"],["Parents should set sensible ____ on viewing time.","limits","“set sensible limits”"]]}
+[MC]
+cinema|studio;library;museum
+director|viewer;audience;customer
+script|scene;subtitles;episode
+documentary|animation;comedy;cartoon
+episode|script;cinema;channel
+subtitles|scripts;scenes;effects
+violent|educational;gentle;factual
+box office|prime time;price tag;ticket queue
+special effects|prime time;subtitles;reality shows
+prime time|spare time;running time;closing time
+[F]
+The family pays for a {streaming service}. On Saturdays they watch one {episode} of a {series}, or a {documentary} that is truly {educational}. The younger child prefers {animation} with {subtitles}. The parents avoid {violent} films. Sometimes they visit a {cinema} to see the {special effects} in the latest work of a favourite director.
+[WR]
+cinema / weekend|Many families go to the cinema at the weekend.
+director / famous|The director became famous after one film.
+actor / role|The actor prepared carefully for the role.
+script / write|It takes months to write a good script.
+scene / exciting|The most exciting scene comes at the end.
+documentary / nature|A documentary can teach viewers about nature.
+series / popular|The series is popular with young adults.
+viewer / advertisement|A viewer can easily ignore an advertisement.
+animation / child|Animation can hold the attention of a child.
+subtitles / learn|Subtitles help students to learn new words.
+broadcast / live|The channel will broadcast the concert live.
+violent / influence|Violent programmes may influence young children.
+educational / programme|An educational programme can widen knowledge.
+special effects / film|Special effects make the film more attractive.
+reality show / real|A reality show does not always present real life.
+[EV]
+Rạp chiếu phim mới có sáu phòng chiếu.|Vé xem phim rẻ hơn vào thứ Ba.
+Đạo diễn đã dành một năm cho bộ phim.|Đạo diễn giỏi biết khai thác tốt nhất khả năng của diễn viên.
+Diễn viên đã tập cưỡi ngựa cho vai diễn.|Một diễn viên nổi tiếng đã đến thăm trường.
+Kịch bản dựa trên một câu chuyện có thật.|Mỗi diễn viên nhận được một bản kịch bản.
+Cảnh cuối rất xúc động.|Cảnh mưa phải quay mất hai ngày.
+Phim tài liệu cho thấy đời sống trong rừng mưa.|Học sinh đã xem một phim tài liệu về vũ trụ.
+Bộ phim có mười tập.|Hàng triệu khán giả theo dõi bộ phim này.
+Tập tiếp theo sẽ chiếu vào Chủ nhật.|Mỗi tập dài bốn mươi phút.
+Mọi người xem đều có thể bình chọn qua điện thoại.|Người xem nhỏ tuổi có thể bắt chước những gì thấy trên màn hình.
+Trẻ em thích hoạt hình nhiều màu sắc.|Hãng phim nổi tiếng về hoạt hình máy tính.
+Phụ đề tiếng Anh giúp người học theo dõi câu chuyện.|Phim được chiếu kèm phụ đề tiếng Việt.
+Đài sẽ truyền hình trực tiếp trận đấu.|Nhiều kênh phát bản tin lúc bảy giờ.
+Phim hài đem lại tiếng cười cho mọi lứa tuổi.|Chú hề được thuê để làm trò cho trẻ em.
+Một số phim bạo lực không phù hợp với trẻ em.|Cảnh bạo lực đã bị cắt.
+Kênh này chiếu các chương trình giáo dục.|Chuyến thăm trường quay rất bổ ích.
+Bộ phim đã phá kỷ lục phòng vé.|Phim hài này thành công về doanh thu.
+Phần kỹ xảo tốn hàng triệu đô la.|Kỹ xảo hiện đại trông rất chân thực.
+Chương trình thực tế theo chân mười đầu bếp trẻ.|Truyền hình thực tế có thể khiến người bình thường trở nên nổi tiếng.
+Quảng cáo vào giờ vàng đắt hơn.|Bộ phim được chiếu vào giờ vàng.
+Gia đình trả phí hằng tháng cho một dịch vụ xem phim trực tuyến.|Dịch vụ trực tuyến cung cấp hàng nghìn bộ phim.

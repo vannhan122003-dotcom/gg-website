@@ -1,0 +1,35 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "Friendship and family protect people against ____.",
+    "loneliness",
+    "“protect against loneliness”"
+   ],
+   [
+    "Exercise and enough ____ support mental health.",
+    "sleep",
+    "“enough sleep”"
+   ],
+   [
+    "A good work-life balance leaves time to relax and enjoy ____.",
+    "hobbies",
+    "“enjoy hobbies”"
+   ],
+   [
+    "Gratitude and ____ help people to value what they have.",
+    "optimism",
+    "“Gratitude and optimism”"
+   ],
+   [
+    "Nobody is able to fulfil every ____.",
+    "wish",
+    "“fulfil every wish”"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,101 @@
+44|leisure|Leisure and Hobbies|Giải trí và Sở thích|Time Well Spent|Thời gian rảnh đáng giá|Pieces on a chess board
+[W]
+leisure|n|time when one is free from work or study|thời gian rảnh|City workers have little leisure.|The town needs more leisure facilities.|Time that is free from work and duties is ____.
+hobby|n|an activity done regularly for enjoyment|sở thích|Gardening is a relaxing hobby.|The boy's hobby is collecting stamps.|An activity that someone enjoys doing in free time is a ____.
+pastime|n|an enjoyable way of spending time|trò tiêu khiển|Fishing is a popular pastime.|Reading was once the main pastime in winter.|Something done to pass time pleasantly is a ____.
+craft|n|a skill of making things by hand|nghề thủ công|Pottery is an old craft.|The centre teaches a different craft each month.|The skill of making objects by hand is a ____.
+gardening|n|the activity of growing plants|làm vườn|Gardening keeps older people active.|The family spends Sunday gardening.|Growing flowers and vegetables for enjoyment is ____.
+photography|n|the art of taking pictures with a camera|nhiếp ảnh|Photography trains the eye to notice detail.|The course in photography lasts eight weeks.|The activity of taking pictures with a camera is ____.
+club|n|a group of people who share an interest|câu lạc bộ|The chess club meets on Fridays.|Joining a club is a good way to make friends.|A group that meets to enjoy a shared interest is a ____.
+relaxation|n|rest and freedom from worry|sự thư giãn|Music is a good source of relaxation.|The garden is used for relaxation.|The state of resting and feeling calm is ____.
+entertainment|n|activities that amuse people|giải trí|The hotel offers live entertainment.|Television is a cheap form of entertainment.|Films, shows and games that amuse people are ____.
+creativity|n|the ability to produce new ideas|óc sáng tạo|Painting encourages creativity.|The task requires patience and creativity.|The ability to make something new and original is ____.
+pursue|v|to spend time doing an interest|theo đuổi|Retired people have time to pursue new interests.|It is hard to pursue a hobby during exams.|To keep doing an activity or aim over time is to ____ it.
+unwind|v|to relax after work or worry|xả hơi|Many people unwind with a warm drink.|A short walk helps to unwind after school.|To relax after a tiring day is to ____.
+collect|v|to gather things of one kind as a hobby|sưu tầm|Some people collect old coins.|Children often collect shells on the beach.|To gather many things of one type for interest is to ____ them.
+indoor|adj|done or used inside a building|trong nhà|Table tennis is a popular indoor game.|The school has an indoor pool.|An activity that takes place inside a building is an ____ activity.
+rewarding|adj|giving a feeling of satisfaction|bổ ích, đáng công|Learning an instrument is slow but rewarding.|Volunteer work can be very rewarding.|An activity that makes a person feel satisfied is ____.
+[C]
+spare time|time that is not used for work|thời gian rảnh rỗi|The nurse paints during spare time.|Students have less spare time before exams.|Hours that are not needed for work are ____.
+take up|to start a new activity|bắt đầu chơi, bắt đầu học|Many adults take up swimming.|It is never too late to take up a new hobby.|To begin a new sport or hobby is to ____ it.
+switch off|to stop thinking about work|tạm gác công việc|A good film helps the mind to switch off.|Some workers cannot switch off at night.|To stop thinking about work and relax is to ____.
+keep fit|to stay healthy through exercise|giữ dáng, giữ sức khoẻ|Cycling is an easy way to keep fit.|Older residents dance to keep fit.|To stay in good physical condition is to ____.
+screen time|time spent looking at a screen|thời gian dùng thiết bị|Too much screen time tires the eyes.|The family limits screen time at weekends.|Hours spent on phones and computers are called ____.
+[X]
+balance|sự cân bằng
+devices|thiết bị
+pressure|áp lực
+talents|năng khiếu
+[P]
+Modern life is busy, so *leisure* is more valuable than ever.|Cuộc sống hiện đại bận rộn, nên *thời gian rảnh* quý hơn bao giờ hết.
+How people use their spare time affects both health and mood.|Cách người ta dùng thời gian rảnh ảnh hưởng đến cả sức khoẻ lẫn tâm trạng.
+For many, the first choice of *entertainment* is a phone or television.|Với nhiều người, lựa chọn *giải trí* đầu tiên là điện thoại hoặc ti vi.
+These ~devices~ can help the mind to switch off, but long screen time rarely brings real *relaxation*.|Những ~thiết bị~ này có thể giúp đầu óc tạm gác công việc, nhưng dùng lâu hiếm khi đem lại *sự thư giãn* thật sự.
+An active *hobby* often gives more.|Một *sở thích* năng động thường mang lại nhiều hơn.
+*Gardening* and other outdoor activities help people to keep fit, while an *indoor* *pastime*, such as a *craft* or cooking, develops *creativity*.|*Làm vườn* và các hoạt động ngoài trời giúp giữ sức khoẻ, còn một *thú tiêu khiển* *trong nhà*, như *nghề thủ công* hay nấu ăn, phát triển *óc sáng tạo*.
+Some people *collect* stamps, others study *photography* or join a sports *club*, where they meet new friends.|Có người *sưu tầm* tem, người khác học *nhiếp ảnh* hoặc tham gia *câu lạc bộ* thể thao, nơi gặp thêm bạn mới.
+It is not necessary to have special ~talents~ before deciding to take up an interest.|Không cần có ~năng khiếu~ đặc biệt mới bắt đầu một sở thích.
+Progress may be slow, yet it is deeply *rewarding*.|Tiến bộ có thể chậm, nhưng rất *bổ ích*.
+A short time each week is enough to *unwind* and reduce ~pressure~.|Một chút thời gian mỗi tuần là đủ để *xả hơi* và giảm ~áp lực~.
+Employers and schools should respect this need.|Người sử dụng lao động và nhà trường nên tôn trọng nhu cầu này.
+When people are free to *pursue* their own interests, they return to work or study with more energy and a better ~balance~ in life.|Khi được tự do *theo đuổi* sở thích riêng, người ta quay lại công việc hay học tập với nhiều năng lượng hơn và cuộc sống ~cân bằng~ hơn.
+Cost does not have to be a barrier.|Chi phí không nhất thiết là rào cản.
+Walking, drawing or borrowing books needs very little money, and many towns provide free parks and classes for people of all ages.|Đi bộ, vẽ hay mượn sách tốn rất ít tiền, và nhiều thị trấn có công viên và lớp học miễn phí cho mọi lứa tuổi.
+[TF]
+Phones and television are a common form of entertainment.|TRUE|“the first choice of entertainment is a phone or television”
+Long hours in front of a screen usually give deep rest.|FALSE|“long screen time rarely brings real relaxation”
+A special talent is needed to begin a hobby.|FALSE|“It is not necessary to have special talents”
+Photography is the most expensive hobby.|NOT GIVEN|Bài không nói về chi phí.
+Older people have more spare time than students.|NOT GIVEN|Bài không so sánh.
+[R]
+{"type":"endings","items":[["The way spare time is used","affects health and mood.","“affects both health and mood”"],["Outdoor activities","help people to keep fit.","“help people to keep fit”"],["A craft or cooking","develops creativity.","“develops creativity”"],["A sports club","is a place to meet new friends.","“where they meet new friends”"],["A short time each week","is enough to reduce pressure.","“enough to unwind and reduce pressure”"]],"extra":["replaces the need for sleep.","always costs a lot of money."]}
+[MC]
+hobby|duty;shift;subject
+craft|club;leisure;entertainment
+photography|gardening;cookery;pottery
+club|craft;hobby;pastime
+unwind|compete;collect;commute
+collect|unwind;pursue;relax
+indoor|outdoor;seasonal;commercial
+rewarding|tiring;pointless;stressful
+take up|give up;put off;wear out
+keep fit|switch off;fall ill;stay up
+[F]
+After a long week, people need {leisure}. Some choose an active {hobby} such as {gardening}, which helps them {keep fit}. Others {take up} {photography} or join a {club}. A quiet indoor {pastime} is also a good way to {unwind}. In any case, less {screen time} is wise.
+[WR]
+leisure / city|People in a big city often lack leisure.
+hobby / relax|A simple hobby helps people to relax.
+pastime / popular|Fishing is a popular pastime in the countryside.
+craft / learn|Visitors can learn a traditional craft.
+gardening / exercise|Gardening is a gentle form of exercise.
+photography / memory|Photography helps to keep a happy memory.
+club / friend|A club is a good place to find a friend.
+relaxation / weekend|The weekend is a time for relaxation.
+entertainment / cheap|Public parks provide cheap entertainment.
+creativity / art|Art classes develop the creativity of children.
+unwind / music|Soft music helps many people to unwind.
+collect / stamp|Some children collect stamps from many countries.
+rewarding / skill|Learning a new skill is rewarding.
+spare time / read|Some students read in their spare time.
+switch off / holiday|A holiday helps workers to switch off.
+[EV]
+Người đi làm ở thành phố có rất ít thời gian rảnh.|Thị trấn cần thêm các cơ sở vui chơi giải trí.
+Làm vườn là một sở thích giúp thư giãn.|Sở thích của cậu bé là sưu tầm tem.
+Câu cá là thú tiêu khiển được ưa chuộng.|Đọc sách từng là trò giải khuây chính vào mùa đông.
+Làm gốm là một nghề thủ công lâu đời.|Trung tâm dạy một nghề thủ công khác nhau mỗi tháng.
+Làm vườn giúp người lớn tuổi vận động.|Cả nhà dành ngày Chủ nhật để làm vườn.
+Nhiếp ảnh rèn con mắt chú ý đến chi tiết.|Khoá học nhiếp ảnh kéo dài tám tuần.
+Câu lạc bộ cờ vua sinh hoạt vào thứ Sáu.|Tham gia câu lạc bộ là cách hay để kết bạn.
+Âm nhạc là nguồn thư giãn tuyệt vời.|Khu vườn được dùng làm nơi nghỉ ngơi.
+Khách sạn có chương trình giải trí trực tiếp.|Ti vi là hình thức giải trí rẻ tiền.
+Vẽ tranh khuyến khích óc sáng tạo.|Công việc này đòi hỏi kiên nhẫn và sáng tạo.
+Người nghỉ hưu có thời gian theo đuổi sở thích mới.|Khó mà duy trì một sở thích trong mùa thi.
+Nhiều người xả hơi bằng một ly nước ấm.|Đi bộ một chút giúp thư giãn sau giờ học.
+Một số người sưu tầm tiền xu cổ.|Trẻ em thường nhặt vỏ sò trên bãi biển.
+Bóng bàn là môn chơi trong nhà phổ biến.|Trường có hồ bơi trong nhà.
+Học nhạc cụ tuy lâu nhưng rất đáng công.|Công việc tình nguyện có thể rất ý nghĩa.
+Cô y tá vẽ tranh bất cứ khi nào rảnh.|Sinh viên ít thời gian rảnh hơn trước kỳ thi.
+Nhiều người lớn bắt đầu học bơi.|Không bao giờ là quá muộn để bắt đầu một sở thích mới.
+Một bộ phim hay giúp đầu óc tạm quên công việc.|Một số người đi làm tối đến vẫn không dứt được chuyện công việc.
+Đạp xe là cách dễ dàng để giữ sức khoẻ.|Người lớn tuổi nhảy múa để giữ dáng.
+Dùng thiết bị quá nhiều làm mỏi mắt.|Gia đình giới hạn thời gian dùng thiết bị vào cuối tuần.

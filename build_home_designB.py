@@ -233,7 +233,7 @@ html{overflow-x:clip}
 msgs = [("Chào mừng bạn đến với GG Academy", "Welcome to GG Academy"), ("Luyện thi IELTS &amp; TOEIC - Đà Nẵng", "IELTS &amp; TOEIC prep - Da Nang"),
         ("GG Academy - Đối tác Bạc của IDP IELTS", "GG Academy - IDP IELTS Silver Partner"), ("Thực hành Reading miễn phí", "Free Reading practice")]
 one = "".join(f'<span class="vi">{a}</span><span class="en">{b}</span><b></b>' for a, b in msgs)
-NAV = [("Trang chủ", SITE), ("Về GG", SITE + "ve-gg/"), ("Khóa học", SITE + "khoa-hoc/"), ("Góc học viên", SITE + "goc-hoc-vien/"), ("Liên hệ", SITE + "lien-he/"), ("Kiến thức Quan trọng", SITE + "on-bai-cu/")]
+NAV = [("Trang chủ", SITE), ("Về GG", SITE + "ve-gg/"), ("Khóa học", SITE + "khoa-hoc/"), ("Góc học viên", SITE + "goc-hoc-vien/"), ("Liên hệ", SITE + "lien-he/"), ("Kiến thức Quan trọng", SITE + "kien-thuc-quan-trong/")]
 HAT = ('<svg class="hat" viewBox="0 0 64 56" aria-hidden="true">'
        '<path d="M8 44 C14 22 28 6 46 8 C56 9 60 18 58 30 C54 24 48 22 44 26 C38 32 40 40 40 44 Z" fill="#d62828"/>'
        '<path d="M46 8 C52 9 57 14 58 22 C54 18 50 17 46 18 Z" fill="#a51d1d" opacity=".55"/>'
@@ -274,7 +274,7 @@ TOP = CSS + f"""
         <p class="tryline">Thực hành Reading miễn phí – làm bài ngay:</p>
         <a class="rbtn ielts" href="{IELTS_R}" target="_blank" rel="noopener">{HAT}Thực hành IELTS Reading</a>
         <a class="rbtn toeic" href="{TOEIC_R}" target="_blank" rel="noopener">{HAT}Thực hành TOEIC Reading</a>
-        <a class="rbtn vocab" href="{SITE}on-bai-cu/#vocabulary">{HAT}Học từ vựng theo chủ đề</a>
+        <a class="rbtn vocab" href="{SITE}vocabulary/">{HAT}Học từ vựng theo chủ đề</a>
         <a class="consult" href="#dang-ky">Đăng ký tư vấn &amp; kiểm tra trình độ miễn phí →</a>
       </div>
       {wotd.HTML}
@@ -349,28 +349,13 @@ ADDR = """<div class="ggb"><p class="boxh">Địa chỉ liên hệ</p>
 
 TOP = TOP + "<style>" + wotd.CSS + "</style>" + wotd.js() + STICKY + LANG + SNOW_JS
 
-# RED + GREEN CHRISTMAS theme (17/12/2026). After Christmas: delete this block and rerun.
-XMAS_THEME = """<style>
-body.page-id-1448,body.page-id-1448 #page,body.page-id-1448 .site-content,body.page-id-1448 #content,body.page-id-1448 .ast-container{background:#FBF6EE!important}
-.ggb{--g:#14503a;--g2:#b3202a;--lime:#e0b354;--ink:#1d2a22;--mut:#665f57}
-.ggb h1 em{background:linear-gradient(90deg,#b3202a,#d9483b);-webkit-background-clip:text;background-clip:text}
-.ggb .hsky{background:linear-gradient(180deg,#0c3a29,#14503a)!important}
-.ggb .hsky::after{background:radial-gradient(28px 9px at 30px 12px,#FBF6EE 98%,transparent) 0 0/60px 12px repeat-x!important}
-.ggb .hdr .lock small{color:#f3e4bd}.ggb .hdr .nav a:hover{color:#ffd76a}
-.ggb .card,html body.page-id-1448 #page .ggb-box.ggb-box{border:1.5px solid #ead9ad}
-.ggb .pic .arch{background:linear-gradient(160deg,#c9333d,#a81d28 55%,#86141f)!important}
-.ggb .consult{background:#14503a!important;border:2px solid #e0b354}
-.ggb .mq{border-color:#ead9ad}.ggb .mq .en{color:#14503a}
-.ggb .rbtn.ielts,.ggb .rbtn.ielts:hover{background:#b3202a!important}.ggb .rbtn.toeic,.ggb .rbtn.toeic:hover{background:#14503a!important}.ggb .rbtn.vocab,.ggb .rbtn.vocab:hover{background:#9a6b14!important}.ggb .rbtn{border:2px solid #e8c56c}body.page-id-1448 .ggb-box .wpcf7 input[type=submit]{background:#b3202a!important}
-</style>"""
-TOP = TOP + XMAS_THEME
 
 # Tabs on the SAME line as logo, IDP badge and flags above phone width (17/12/2026): everything shrinks, nothing wraps.
 ONE_LINE = """<style>@media(min-width:761px) and (max-width:1220px){
 html body .ggb .hdr{flex-wrap:nowrap!important;gap:10px!important}
 html body .ggb .hdr .nav{display:flex!important;flex:0 0 auto;gap:9px!important;font-size:13px!important}
 html body .ggb .hdr .burger,html body .ggb .mnav{display:none!important}
-html body .ggb .hdr .nav a[href$="/on-bai-cu/"]{padding:6px 10px!important}
+html body .ggb .hdr .nav a[href$="/kien-thuc-quan-trong/"]{padding:6px 10px!important}
 html body .ggb .hdr .logo{font-size:14px!important;gap:6px;padding:4px 10px 4px 4px}
 html body .ggb .hdr .logo img{height:32px!important;width:auto!important}
 html body .ggb .hdr .lock{zoom:.68!important;margin-left:auto;flex:none}
@@ -389,6 +374,16 @@ html body .ggb .hdr{justify-content:center!important}
 html body .ggb .hdr>:not(.hsky){margin-left:0!important;margin-right:0!important}
 @media(min-width:1221px){html body .ggb .hdr{gap:32px!important}}</style>"""
 TOP = TOP + CENTER
+
+# Tapping pointer on the yellow tab, HOMEPAGE ONLY (19/12/2026).
+POINTER = r"""<style>
+:is(.ggb,.ggb-site,.ggs) a[href$="/kien-thuc-quan-trong/"]{position:relative}
+:is(.ggb,.ggb-site,.ggs) a[href$="/kien-thuc-quan-trong/"]:not(.on)::after{content:"";position:absolute;right:-9px;bottom:-12px;width:26px;height:26px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-2 -2 28 28'%3E%3Cg transform='rotate(-28 12 12)'%3E%3Cpath d='M9 11V4.3a1.7 1.7 0 013.4 0V10l5.3 1c1.4.3 2.3 1.6 2.1 3l-.8 5.6c-.2 1.4-1.4 2.4-2.9 2.4h-5c-.9 0-1.8-.4-2.4-1.1L4.3 15.9c-.7-.9-.6-2 .2-2.6.8-.6 1.9-.5 2.6.3L9 15.6z' fill='%23fff' stroke='%23111' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cpath d='M12.4 10v3.5M15 10.6v3.2M17.6 11v3' fill='none' stroke='%23111' stroke-width='1.1' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;pointer-events:none;z-index:5;animation:ggtap 1.1s ease-in-out infinite}
+@keyframes ggtap{0%,100%{transform:translate(5px,6px)}50%{transform:translate(-3px,-1px)}}
+@media (prefers-reduced-motion:reduce){:is(.ggb,.ggb-site,.ggs) a[href$="/kien-thuc-quan-trong/"]::after{animation:none}}
+</style>"""
+TOP = TOP + POINTER
 
 def W(i, html): return {"id": i, "elType": "widget", "widgetType": "html", "isInner": False, "elements": [], "settings": {"html": html}}
 def C(i, els, **st):

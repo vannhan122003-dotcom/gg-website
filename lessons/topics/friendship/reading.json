@@ -1,0 +1,35 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "completion",
+  "items": [
+   [
+    "Good relationships are vital to health and ____.",
+    "happiness",
+    "“vital to health and happiness”"
+   ],
+   [
+    "A reliable friend keeps ____.",
+    "promises",
+    "“keeps promises”"
+   ],
+   [
+    "Gossip and jealousy can lead to an ____.",
+    "argument",
+    "“can lead to an argument”"
+   ],
+   [
+    "A shared meal or a ____ can say a great deal.",
+    "walk",
+    "“A shared meal, a walk”"
+   ],
+   [
+    "Getting along with people is a skill that lasts for ____.",
+    "life",
+    "“lasts for life”"
+   ]
+  ]
+ }
+]

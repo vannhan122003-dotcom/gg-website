@@ -1,0 +1,101 @@
+36|water|Water Resources|Tài nguyên nước|Every Drop Counts|Quý từng giọt nước|A river flowing past rocks and autumn trees
+[W]
+reservoir|n|a large lake where water is stored for use|hồ chứa nước|The city takes drinking water from a large reservoir.|The reservoir was almost empty by April.|A lake used to store water for a city is a ____.
+groundwater|n|water held under the ground|nước ngầm|Many villages rely on groundwater in the dry season.|Factory waste can pollute groundwater.|Water found beneath the soil and rocks is ____.
+rainfall|n|the amount of rain that falls|lượng mưa|Annual rainfall is very low in the desert.|Heavy rainfall filled the rivers.|The total amount of rain in a place is its ____.
+supply|n|an amount that is provided for use|nguồn cung cấp|The storm cut off the water supply.|The island has a limited supply of fresh water.|The amount of water sent to homes is the water ____.
+demand|n|the need or wish for something|nhu cầu|The demand for water rises in hot weather.|New farms have increased the demand for water.|The quantity that people want to use is the ____.
+drought|n|a long period with little or no rain|hạn hán|The drought lasted for nearly a year.|Farmers lost their crops in the drought.|A long time without enough rain is a ____.
+leak|n|a hole or crack that lets liquid escape|chỗ rò rỉ|A small leak can waste many litres a day.|Workers repaired a leak in the main pipe.|Water escaping through a crack in a pipe is a ____.
+purify|v|to make something clean by removing harmful things|lọc sạch|Special filters purify water for drinking.|The plant can purify river water in a few hours.|To remove dirt and germs from water is to ____ it.
+contaminate|v|to make something dirty or harmful|làm ô nhiễm|Chemicals from farms may contaminate wells.|Dirty flood water can contaminate food.|To make clean water unsafe is to ____ it.
+conserve|v|to protect something and avoid wasting it|tiết kiệm, bảo tồn|Short showers help to conserve water.|Schools teach pupils to conserve natural resources.|To use something carefully so that it lasts is to ____ it.
+irrigation|n|supplying water to farmland|tưới tiêu|Irrigation allows rice to grow in dry months.|Modern irrigation uses much less water.|Bringing water to fields through pipes or canals is ____.
+sewage|n|waste water from homes and buildings|nước thải|Untreated sewage flows into the river.|The town built a plant to treat sewage.|Dirty water carried away from toilets and drains is ____.
+scarce|adj|not enough to meet the need|khan hiếm|Clean water is scarce in some regions.|Fresh vegetables become scarce after a flood.|Something that is hard to get because there is little of it is ____.
+access|n|the chance or right to use something|sự tiếp cận|Millions of people lack access to safe water.|The pipe gives the village access to clean water.|Being able to get and use something is having ____ to it.
+sanitation|n|systems that keep places clean and healthy|hệ thống vệ sinh|Poor sanitation spreads disease.|The project improves sanitation in rural schools.|Toilets, drains and waste removal are part of ____.
+[C]
+fresh water|water that is not salty|nước ngọt|Only a small part of the water on Earth is fresh water.|The fish can only live in fresh water.|Water from rivers and lakes that is not salty is ____.
+drinking water|water that is safe to drink|nước uống|Every school should provide drinking water.|The flood left the area without drinking water.|Water that is clean enough to drink is ____.
+water shortage|a situation where there is not enough water|tình trạng thiếu nước|The region faces a serious water shortage.|A water shortage forced farms to close.|A time when there is less water than people need is a ____.
+run out of|to have no more of something|cạn kiệt, hết|Some cities may run out of water.|Wells can run out of water in summer.|To use all of something so that none is left is to ____ it.
+climate change|long-term change in weather patterns|biến đổi khí hậu|Climate change affects rainfall around the world.|Scientists study the effects of climate change.|A lasting shift in the weather of the planet is ____.
+[X]
+planet|hành tinh
+pipes|đường ống
+households|các hộ gia đình
+pollution|sự ô nhiễm
+[P]
+Water covers most of the planet, but only a small part of it is fresh water that people can use.|Nước bao phủ phần lớn hành tinh, nhưng chỉ một phần nhỏ là nước ngọt mà con người dùng được.
+This comes from rivers, lakes and *groundwater*, which are refilled by *rainfall*.|Nước này đến từ sông, hồ và *nước ngầm*, được bổ sung nhờ *lượng mưa*.
+Today, the *demand* for water is rising as cities, farms and factories grow.|Ngày nay, *nhu cầu* dùng nước đang tăng khi thành phố, trang trại và nhà máy phát triển.
+At the same time, climate change makes each *drought* longer in many areas, so the *supply* in every *reservoir* can fall quickly.|Cùng lúc đó, biến đổi khí hậu làm mỗi đợt *hạn hán* ở nhiều nơi kéo dài hơn, nên *nguồn nước* trong mỗi *hồ chứa* có thể sụt giảm nhanh.
+Where water is *scarce*, families may run out of it for days.|Ở nơi nước *khan hiếm*, các gia đình có thể hết nước trong nhiều ngày.
+Quality is another problem.|Chất lượng là một vấn đề khác.
+Untreated *sewage* and farm chemicals *contaminate* rivers and wells, and millions still lack *access* to safe drinking water.|*Nước thải* chưa xử lý và hoá chất nông nghiệp *làm ô nhiễm* sông và giếng, và hàng triệu người vẫn chưa được *tiếp cận* nước uống an toàn.
+Better *sanitation* reduces this ~pollution~, while modern treatment plants *purify* water before it reaches ~households~.|*Hệ thống vệ sinh* tốt hơn làm giảm ~sự ô nhiễm~ này, còn các nhà máy xử lý hiện đại *lọc sạch* nước trước khi đến ~các hộ gia đình~.
+Saving water matters too.|Tiết kiệm nước cũng quan trọng.
+Old ~pipes~ often have a *leak*, and careless *irrigation* wastes huge amounts.|~Đường ống~ cũ thường có *chỗ rò rỉ*, và việc *tưới tiêu* bất cẩn làm lãng phí lượng nước rất lớn.
+By repairing pipes and changing daily habits, communities can *conserve* this precious resource and avoid a serious water shortage.|Bằng cách sửa đường ống và thay đổi thói quen hằng ngày, cộng đồng có thể *bảo tồn* nguồn tài nguyên quý này và tránh tình trạng thiếu nước nghiêm trọng.
+Every person has a part to play.|Mỗi người đều có phần trách nhiệm.
+Governments can help by setting fair prices and protecting forests near rivers, because trees hold rain in the soil and reduce erosion.|Chính phủ có thể góp phần bằng cách định giá hợp lý và bảo vệ rừng ven sông, vì cây giữ nước mưa trong đất và giảm xói mòn.
+At home, simple actions such as turning off the tap while brushing teeth can save many litres each day.|Ở nhà, những việc đơn giản như khoá vòi khi đánh răng có thể tiết kiệm nhiều lít nước mỗi ngày.
+[TF]
+Most of the water on Earth can be used by people.|FALSE|“only a small part of it is fresh water that people can use”
+Rain helps to refill underground water.|TRUE|“groundwater, which are refilled by rainfall”
+Factories use more water than farms.|NOT GIVEN|Bài không so sánh nhà máy với trang trại.
+Treatment plants clean water before homes receive it.|TRUE|“purify water before it reaches households”
+Bottled water is safer than tap water.|NOT GIVEN|Bài không nói về nước đóng chai.
+[R]
+{"type":"completion","items":[["As cities and farms grow, the ____ for water increases.","demand","“the demand for water is rising”"],["Droughts in many areas last longer because of climate ____.","change","“climate change makes each drought longer”"],["Rivers are polluted by untreated sewage and farm ____.","chemicals","“sewage and farm chemicals contaminate rivers”"],["Much water is lost through old ____ that leak.","pipes","“Old pipes often have a leak”"],["Communities can save water by changing daily ____.","habits","“changing daily habits”"]]}
+[MC]
+reservoir|leak;drought;demand
+groundwater|sewage;rainfall;irrigation
+rainfall|supply;sanitation;leak
+drought|reservoir;leak;supply
+purify|contaminate;conserve;drain
+contaminate|purify;conserve;repair
+sewage|rainfall;groundwater;irrigation
+sanitation|irrigation;rainfall;drought
+water shortage|drinking water;climate change;fresh water
+run out of|look after;take up;keep up with
+[F]
+A dry season without {rainfall} can soon become a {drought}. The water level in the {reservoir} falls, and clean water becomes {scarce}. Many families lose {access} to {drinking water}. Some dig wells to reach {groundwater}, but {sewage} can {contaminate} it. For this reason, every community should {conserve} water carefully.
+[WR]
+reservoir / city|A large reservoir supplies water to the whole city.
+demand / summer|The demand for water increases in summer.
+drought / farmer|A long drought causes great losses for farmers.
+leak / waste|A leak in a pipe can waste a lot of water.
+purify / filter|Modern filters purify water quickly.
+contaminate / factory|Waste from a factory may contaminate a river.
+conserve / habit|Simple habits help to conserve water.
+irrigation / crop|Good irrigation keeps crops healthy.
+sewage / treat|Cities must treat sewage carefully.
+scarce / region|Water is scarce in many desert regions.
+access / village|Many villages still lack access to clean water.
+sanitation / disease|Better sanitation prevents the spread of disease.
+drinking water / safe|Everyone needs safe drinking water.
+run out of / well|Some wells run out of water in the dry season.
+climate change / rainfall|Climate change makes rainfall harder to predict.
+[EV]
+Thành phố lấy nước uống từ một hồ chứa lớn.|Hồ chứa gần như cạn khô vào tháng Tư.
+Nhiều ngôi làng dựa vào nước ngầm trong mùa khô.|Chất thải nhà máy có thể làm ô nhiễm nước ngầm.
+Lượng mưa hằng năm ở sa mạc rất thấp.|Mưa lớn đã làm các con sông đầy nước.
+Cơn bão làm gián đoạn nguồn cấp nước.|Hòn đảo có nguồn nước ngọt hạn chế.
+Nhu cầu dùng nước tăng khi trời nóng.|Các trang trại mới làm tăng nhu cầu nước.
+Đợt hạn hán kéo dài gần một năm.|Nông dân mất mùa vì hạn hán.
+Một chỗ rò nhỏ có thể làm phí nhiều lít nước mỗi ngày.|Công nhân đã sửa chỗ rò ở đường ống chính.
+Bộ lọc đặc biệt làm sạch nước để uống.|Nhà máy có thể lọc sạch nước sông trong vài giờ.
+Hoá chất từ trang trại có thể làm ô nhiễm giếng.|Nước lũ bẩn có thể làm thực phẩm nhiễm bẩn.
+Tắm nhanh giúp tiết kiệm nước.|Trường học dạy học sinh gìn giữ tài nguyên thiên nhiên.
+Tưới tiêu giúp lúa phát triển trong những tháng khô.|Công nghệ tưới hiện đại dùng ít nước hơn nhiều.
+Nước thải chưa xử lý đang chảy ra sông.|Thị trấn đã xây nhà máy xử lý nước thải.
+Nước sạch khan hiếm ở một số vùng.|Rau tươi trở nên khan hiếm sau lũ.
+Hàng triệu người không được tiếp cận nước sạch.|Đường ống giúp ngôi làng có nước sạch để dùng.
+Vệ sinh kém làm lây lan bệnh tật.|Dự án cải thiện hệ thống vệ sinh ở các trường nông thôn.
+Chỉ một phần nhỏ nước trên Trái Đất là nước ngọt.|Loài cá này chỉ sống được ở nước ngọt.
+Trường học nào cũng nên có nước uống.|Lũ khiến khu vực không còn nước uống.
+Khu vực đang đối mặt với tình trạng thiếu nước nghiêm trọng.|Thiếu nước buộc các trang trại phải đóng cửa.
+Một số thành phố có thể cạn kiệt nước.|Giếng có thể cạn nước vào mùa hè.
+Biến đổi khí hậu ảnh hưởng đến lượng mưa trên toàn thế giới.|Các nhà khoa học nghiên cứu tác động của biến đổi khí hậu.

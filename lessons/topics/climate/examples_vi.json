@@ -1,0 +1,82 @@
+{
+ "climate": [
+  "Khí hậu của Đồng bằng sông Cửu Long nóng và ẩm.",
+  "Các nhà khoa học nghiên cứu khí hậu đang thay đổi như thế nào."
+ ],
+ "temperature": [
+  "Nhiệt độ trung bình của Trái Đất đang tăng.",
+  "Nhiệt độ giảm xuống dưới 0 độ vào ban đêm."
+ ],
+ "drought": [
+  "Đợt hạn hán đã phá hủy nhiều mùa màng.",
+  "Nông dân chịu nhiều thiệt hại trong thời gian hạn hán."
+ ],
+ "flood": [
+  "Mưa lớn đã gây ra lũ lụt trong thung lũng.",
+  "Trận lụt làm hư hại hàng trăm ngôi nhà."
+ ],
+ "glacier": [
+  "Sông băng đã thu hẹp trong thế kỷ qua.",
+  "Nước từ mỗi sông băng cung cấp cho dòng sông vào mùa hè."
+ ],
+ "pollution": [
+  "Ô nhiễm không khí là vấn đề nghiêm trọng ở các thành phố lớn.",
+  "Nhựa gây ô nhiễm đại dương."
+ ],
+ "fossil fuels": [
+  "Đốt nhiên liệu hóa thạch thải ra khí CO2.",
+  "Nhiều nước vẫn phụ thuộc vào nhiên liệu hóa thạch để phát điện."
+ ],
+ "renewable": [
+  "Điện mặt trời là nguồn năng lượng tái tạo.",
+  "Đất nước đang xây dựng thêm nhiều dự án năng lượng tái tạo."
+ ],
+ "carbon": [
+  "Rừng lưu trữ một lượng lớn carbon.",
+  "Các nhà máy được yêu cầu giảm lượng khí thải carbon."
+ ],
+ "ecosystem": [
+  "Rạn san hô là một hệ sinh thái phong phú.",
+  "Ô nhiễm có thể làm mất cân bằng hệ sinh thái."
+ ],
+ "species": [
+  "Nhiều loài đang mất nơi sinh sống.",
+  "Công viên bảo vệ một loài khỉ quý hiếm."
+ ],
+ "extinction": [
+  "Nạn săn bắn đã đẩy một số loài động vật đến bờ vực tuyệt chủng.",
+  "Sự tuyệt chủng của chim dodo được nhiều người biết đến."
+ ],
+ "recycle": [
+  "Nhiều hộ gia đình tái chế thủy tinh và giấy.",
+  "Tái chế nhôm tốn ít năng lượng hơn sản xuất kim loại mới."
+ ],
+ "consequence": [
+  "Lũ lụt là một hậu quả của việc chặt phá rừng.",
+  "Mọi lựa chọn về năng lượng đều có hệ quả."
+ ],
+ "heatwave": [
+  "Đợt nắng nóng kéo dài hơn một tuần.",
+  "Người cao tuổi dễ gặp nguy hiểm trong đợt nắng nóng."
+ ],
+ "global warming": [
+  "Sự nóng lên toàn cầu đang làm tan băng ở hai cực.",
+  "Hầu hết các nhà khoa học đồng ý rằng hoạt động của con người gây ra nóng lên toàn cầu."
+ ],
+ "carbon footprint": [
+  "Đạp xe đi làm giúp giảm lượng khí thải carbon của mỗi người.",
+  "Đi máy bay tạo ra lượng khí thải carbon lớn."
+ ],
+ "rising sea levels": [
+  "Mực nước biển dâng đe dọa các thành phố ven biển.",
+  "Các đảo nhỏ đang gặp nguy hiểm do nước biển dâng."
+ ],
+ "take action": [
+  "Chính phủ phải hành động để bảo vệ rừng.",
+  "Vẫn chưa quá muộn để hành động."
+ ],
+ "cut down on": [
+  "Nhiều gia đình cố gắng hạn chế dùng túi nhựa.",
+  "Các nhà máy đang được yêu cầu cắt giảm chất thải."
+ ]
+}

@@ -1,0 +1,69 @@
+29|history|History and Museums|Lịch sử và Bảo tàng|Why the Past Matters|Vì sao quá khứ quan trọng|Display cases in a museum hall
+[W]
+ancestor|n|a person in your family who lived long ago|tổ tiên|The family honours each ancestor.|The bird’s ancestor was much larger.|A relative from many generations ago is an ____.
+civilisation|n|a society with an organised way of life and culture|nền văn minh|Ancient Egypt was a great civilisation.|The river helped an early civilisation to grow.|A highly developed society, such as that of ancient Greece, is a ____.
+monument|n|a building or statue built to remember a person or event|công trình tưởng niệm, di tích|The monument honours the soldiers.|Visitors photograph the monument.|A large stone column built to remember an event is a ____.
+artefact|n|an old object made by people and of historical interest|hiện vật|The artefact is two thousand years old.|Workers found an artefact in the field.|A very old tool or pot kept for study is an ____.
+archaeologist|n|a person who studies history by digging up old things|nhà khảo cổ|The archaeologist examined the bones.|An archaeologist works with great care.|A scientist who digs up ancient sites is an ____.
+museum|n|a building where important objects are shown|bảo tàng|The museum is closed on Mondays.|The city opened a science museum.|A place that keeps and displays historical objects is a ____.
+century|n|a period of one hundred years|thế kỷ|The temple dates from the last century.|Much changed in the twentieth century.|One hundred years make a ____.
+ancient|adj|belonging to a time very long ago|cổ đại|The city has ancient walls.|The ancient script is hard to read.|Something thousands of years old is ____.
+excavate|v|to dig carefully to find old objects|khai quật|Teams excavate the site each summer.|The plan is to excavate the tomb.|To uncover buried remains by careful digging is to ____ them.
+restore|v|to repair something so that it looks as it did before|phục chế, trùng tu|Experts restore old paintings.|The town hopes to restore the gate.|To return a damaged building to its former condition is to ____ it.
+preserve|v|to keep something in its original state|bảo tồn|Dry air helps to preserve paper.|Laws preserve historic sites.|To protect something from damage or decay is to ____ it.
+exhibit|n|an object shown to the public|hiện vật trưng bày|Please do not touch the exhibit.|The oldest exhibit is a bronze drum.|A single item displayed in a museum is an ____.
+historian|n|a person who studies the past|nhà sử học|The historian wrote about village life.|A historian compares many sources.|An expert who studies and writes about the past is a ____.
+identity|n|the qualities that make a person or group different from others|bản sắc|History shapes national identity.|The festival expresses local identity.|The sense of who a people are is their ____.
+evidence|n|facts that show whether something is true|bằng chứng|The coin is evidence of early trade.|There is little written evidence.|Facts or objects that support a claim are ____.
+[C]
+historic site|a place where something important happened in the past|di tích lịch sử|The historic site is open daily.|Tourists damaged the historic site.|An old fortress that people visit to learn about the past is a ____.
+primary source|a record made at the time being studied|nguồn sử liệu gốc|A diary can be a primary source.|The book quotes a primary source.|A letter written during the events it describes is a ____.
+guided tour|a visit led by a person who explains things|tham quan có hướng dẫn|The museum offers a guided tour.|The guided tour lasts an hour.|Visitors who want explanations can join a ____.
+pass down|to give knowledge or objects to younger people|truyền lại|Families pass down recipes.|Old songs help to pass down local history.|Grandparents often ____ stories to children.
+entrance fee|money paid to go into a place|phí vào cửa|The entrance fee is small.|Students pay a lower entrance fee.|The money charged at the door of a museum is the ____.
+[X]
+tombs|lăng mộ
+coins|tiền xu
+pottery|đồ gốm
+displays|khu trưng bày
+mistakes|sai lầm
+funds|kinh phí
+[P]
+History is more than a list of dates and rulers.|Lịch sử không chỉ là danh sách niên đại và vua chúa.
+It explains how each *ancestor* lived and how a *civilisation* rose or fell.|Nó giải thích mỗi *tổ tiên* đã sống ra sao và một *nền văn minh* hưng thịnh hay suy tàn thế nào.
+To understand a distant *century*, a *historian* studies every primary source that survives.|Để hiểu một *thế kỷ* xa xôi, *nhà sử học* nghiên cứu mọi nguồn sử liệu gốc còn lại.
+Where written records are missing, an *archaeologist* may *excavate* old ~tombs~ or houses.|Nơi không còn ghi chép, *nhà khảo cổ* có thể *khai quật* ~lăng mộ~ hoặc nhà cũ.
+~Pottery~, ~coins~ and tools then provide *evidence* of daily life and trade.|Khi đó ~đồ gốm~, ~tiền xu~ và công cụ cung cấp *bằng chứng* về đời sống và buôn bán.
+Many an *artefact* ends up in a *museum*, where experts work to *preserve* it.|Nhiều *hiện vật* được đưa về *bảo tàng*, nơi chuyên gia tìm cách *bảo tồn* chúng.
+A well-chosen *exhibit* can make the *ancient* world seem close, especially when a guided tour or lively ~displays~ tell its story.|Một *hiện vật trưng bày* chọn lọc có thể khiến thế giới *cổ đại* trở nên gần gũi, nhất là khi có hướng dẫn viên hoặc ~khu trưng bày~ sinh động kể câu chuyện của nó.
+Outside, a *monument* or historic site strengthens a sense of national *identity*.|Bên ngoài, một *di tích* hay địa điểm lịch sử làm mạnh thêm ý thức về *bản sắc* dân tộc.
+Looking after such places is costly.|Gìn giữ những nơi như vậy rất tốn kém.
+Money is needed to *restore* damaged walls, and an entrance fee alone rarely provides enough ~funds~.|Cần tiền để *trùng tu* tường thành hư hại, và chỉ riêng phí vào cửa hiếm khi đủ ~kinh phí~.
+Yet the effort is worthwhile.|Nhưng công sức đó đáng giá.
+Societies that pass down their history can learn from past ~mistakes~ and take pride in what was achieved.|Những xã hội truyền lại lịch sử của mình có thể học từ ~sai lầm~ đã qua và tự hào về những gì đã đạt được.
+Schools can make the subject more attractive by taking pupils to real places, inviting older residents to speak and encouraging them to ask questions.|Trường học có thể làm môn này hấp dẫn hơn bằng cách đưa học sinh đến địa điểm thật, mời người lớn tuổi đến nói chuyện và khuyến khích các em đặt câu hỏi.
+Digital tours also allow people who live far away to discover collections that they could not otherwise see.|Tham quan trực tuyến cũng giúp người ở xa khám phá những bộ sưu tập mà nếu không thì họ không thể xem.
+[MC]
+ancestor|historian;archaeologist;tenant
+monument|artefact;exhibit;century
+archaeologist|historian;architect;astronaut
+century|civilisation;identity;evidence
+excavate|restore;preserve;exhibit
+restore|excavate;demolish;replace
+historian|archaeologist;ancestor;retailer
+primary source|historic site;guided tour;entrance fee
+guided tour|primary source;historic site;package holiday
+entrance fee|guided tour;pay gap;property prices
+[F]
+A visit to a {historic site} can bring the past to life. After paying the {entrance fee}, people may join a {guided tour} and see how experts {restore} a damaged {monument}. In the nearby {museum}, each {artefact} tells something about an {ancient} {civilisation}. Such places help to {pass down} knowledge to the young.
+[WR]
+ancestor / respect|It is common to respect every ancestor.
+civilisation / develop|The first civilisation developed beside great rivers.
+monument / build|The monument was built to remember the victims.
+museum / visit|Schools should take pupils to visit a museum.
+ancient / attract|Ancient temples attract millions of visitors.
+restore / building|It costs a lot to restore an old building.
+preserve / history|Museums help to preserve history.
+historic site / protect|Each historic site should be protected by law.
+pass down / generation|Skills are passed down from one generation to the next.
+entrance fee / free|Some museums charge no entrance fee.

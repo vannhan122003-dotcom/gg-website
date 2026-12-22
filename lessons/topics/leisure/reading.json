@@ -1,0 +1,39 @@
+[
+ {
+  "type": "tf"
+ },
+ {
+  "type": "endings",
+  "items": [
+   [
+    "The way spare time is used",
+    "affects health and mood.",
+    "“affects both health and mood”"
+   ],
+   [
+    "Outdoor activities",
+    "help people to keep fit.",
+    "“help people to keep fit”"
+   ],
+   [
+    "A craft or cooking",
+    "develops creativity.",
+    "“develops creativity”"
+   ],
+   [
+    "A sports club",
+    "is a place to meet new friends.",
+    "“where they meet new friends”"
+   ],
+   [
+    "A short time each week",
+    "is enough to reduce pressure.",
+    "“enough to unwind and reduce pressure”"
+   ]
+  ],
+  "extra": [
+   "replaces the need for sleep.",
+   "always costs a lot of money."
+  ]
+ }
+]

@@ -1,0 +1,70 @@
+34|law|Law and Order|Pháp luật và Trật tự|Rules We Live By|Những luật lệ quanh ta|The front of a supreme court building
+[W]
+legislation|n|a law or set of laws made by a government|luật pháp, văn bản luật|New legislation protects tenants.|The parliament passed legislation on safety.|Laws officially made by a parliament are called ____.
+law|n|an official rule that everyone must follow|luật|The law forbids smoking here.|Everyone is equal before the law.|An official rule of a country is a ____.
+regulation|n|an official rule about a particular activity|quy định|A new regulation limits noise at night.|Restaurants must follow every hygiene regulation.|A detailed rule that controls an activity is a ____.
+enforce|v|to make sure a rule is obeyed|thi hành, bảo đảm thực thi|Officers enforce the speed limit.|It is hard to enforce the ban.|To make people follow a rule is to ____ it.
+citizen|n|a member of a country with rights and duties|công dân|Every citizen may vote.|A good citizen respects others.|A person who legally belongs to a country is a ____.
+obey|v|to do what a rule or person says|tuân theo|Drivers must obey traffic signs.|Soldiers obey orders.|To do what the law requires is to ____ it.
+penalty|n|a punishment for breaking a rule|hình phạt|The penalty for speeding is high.|Late payment carries a penalty.|A punishment given for breaking a rule is a ____.
+offence|n|an act that breaks the law|hành vi vi phạm|Parking here is an offence.|It was a first offence.|An illegal act is an ____.
+court|n|the place where legal cases are decided|toà án|The case went to court.|The court heard three witnesses.|The place where a legal case is heard is a ____.
+judge|n|the person who makes decisions in a court|thẩm phán|The judge asked for more details.|A judge must be neutral.|The official who decides cases in court is a ____.
+justice|n|fair treatment according to the law|công lý|The family is seeking justice.|Courts should deliver justice.|Fairness in the way people are treated by law is ____.
+fair|adj|treating everyone equally and reasonably|công bằng|Every suspect deserves a fair trial.|The decision seems fair.|A process that favours neither side is ____.
+deterrent|n|something that discourages people from doing wrong|biện pháp răn đe|Cameras act as a deterrent.|A heavy fine is a strong deterrent.|Anything that puts people off committing a crime is a ____.
+violate|v|to break a law or right|vi phạm|Some firms violate safety rules.|It is illegal to violate a person’s privacy.|To act against a law is to ____ it.
+offender|n|a person who breaks the law|người phạm tội, người vi phạm|The young offender received help.|A repeat offender may face prison.|Someone who commits a crime is an ____.
+[C]
+law enforcement|the work of making sure laws are obeyed|công tác thực thi pháp luật|Law enforcement officers patrol the area.|Good law enforcement reduces theft.|The police are responsible for ____.
+break the law|to do something illegal|phạm luật|Drivers who drink and drive break the law.|Few people mean to break the law.|To do something illegal is to ____.
+community service|unpaid work ordered as a punishment|lao động công ích|The court ordered community service.|Community service may include cleaning parks.|Unpaid useful work given instead of prison is ____.
+legal rights|what the law allows a person to have or do|quyền hợp pháp|Workers should know their legal rights.|The poster explains tenants’ legal rights.|The freedoms and protections given by law are ____.
+public safety|the protection of people from danger|an toàn công cộng|Street lights improve public safety.|The rule exists for public safety.|Protecting the whole community from harm is a matter of ____.
+[X]
+violence|bạo lực
+property|tài sản
+trial|phiên toà
+victim|nạn nhân
+punishment|sự trừng phạt
+wrongdoing|hành vi sai trái
+[P]
+A society without rules would soon become unsafe.|Một xã hội không có luật lệ sẽ sớm trở nên bất an.
+For this reason, every country makes *legislation* to protect people and ~property~.|Vì lẽ đó, mỗi quốc gia ban hành *luật pháp* để bảo vệ con người và ~tài sản~.
+A *law* may forbid ~violence~, while a *regulation* may control matters such as parking or food hygiene.|*Luật* có thể cấm ~bạo lực~, còn *quy định* có thể điều chỉnh những việc như đỗ xe hay vệ sinh thực phẩm.
+Rules, however, are useful only when they are applied.|Tuy nhiên, luật lệ chỉ có ích khi được áp dụng.
+The police and other law enforcement bodies *enforce* them, and each *citizen* has a duty to *obey* them.|Cảnh sát và các cơ quan thực thi pháp luật khác *thi hành* chúng, và mỗi *công dân* có nghĩa vụ *tuân theo*.
+People who break the law may receive a *penalty*.|Người phạm luật có thể phải chịu *hình phạt*.
+For a minor *offence*, such as dropping litter, this is often a sum of money or community service.|Với *vi phạm* nhỏ như xả rác, đó thường là một khoản tiền phạt hoặc lao động công ích.
+More serious cases are heard in *court*, where a *judge* listens to both sides before reaching a decision.|Những vụ nghiêm trọng hơn được xử tại *toà án*, nơi *thẩm phán* nghe cả hai phía trước khi quyết định.
+The aim is *justice*, not simply ~punishment~.|Mục đích là *công lý*, chứ không chỉ là ~trừng phạt~.
+A *fair* ~trial~ respects the legal rights of the accused as well as those of the ~victim~.|Một ~phiên toà~ *công bằng* tôn trọng quyền hợp pháp của bị cáo cũng như của ~nạn nhân~.
+Strict penalties can act as a *deterrent*, yet they are not enough on their own.|Hình phạt nghiêm khắc có thể là *biện pháp răn đe*, nhưng tự nó chưa đủ.
+Many people *violate* rules because of poverty, poor education or bad influences.|Nhiều người *vi phạm* luật lệ vì nghèo, ít học hoặc bị ảnh hưởng xấu.
+Education and job training can therefore help an *offender* to begin again.|Vì vậy giáo dục và dạy nghề có thể giúp *người vi phạm* làm lại từ đầu.
+Public safety also improves when officials are honest and rules are clear.|An toàn công cộng cũng được cải thiện khi cán bộ trung thực và luật lệ rõ ràng.
+When people trust the system, they are more willing to report ~wrongdoing~ and to support those who keep order.|Khi người dân tin vào hệ thống, họ sẵn lòng hơn trong việc tố giác ~hành vi sai trái~ và ủng hộ những người giữ gìn trật tự.
+[MC]
+legislation|court;justice;penalty
+enforce|obey;violate;persuade
+obey|enforce;violate;discard
+offence|penalty;justice;deterrent
+judge|offender;victim;witness
+deterrent|reward;permission;compost
+offender|judge;citizen;victim
+community service|law enforcement;public safety;health care system
+legal rights|family values;material possessions;public services
+break the law|obey the law;set boundaries;make ends meet
+[F]
+A responsible {citizen} tries to {obey} the rules. People who {break the law} may be taken to {court}. For a minor {offence}, the {judge} may order {community service}. A clear {penalty} works as a {deterrent} to others. Honest policing is essential for {public safety}.
+[WR]
+legislation / protect|New legislation protects children from harm.
+regulation / follow|Every factory must follow the regulation.
+enforce / police|The police enforce traffic rules.
+citizen / duty|It is the duty of every citizen to pay tax.
+penalty / drink|The penalty for drink driving should be severe.
+justice / victim|Victims of crime deserve justice.
+deterrent / camera|A camera can be a deterrent to thieves.
+break the law / young|Some young people break the law without thinking.
+community service / instead|Community service may be better than prison.
+public safety / improve|Better lighting can improve public safety.

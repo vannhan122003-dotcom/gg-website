@@ -232,7 +232,7 @@ html{overflow-x:clip}
 msgs = [("Chào mừng bạn đến với GG Academy", "Welcome to GG Academy"), ("Luyện thi IELTS &amp; TOEIC - Đà Nẵng", "IELTS &amp; TOEIC prep - Da Nang"),
         ("GG Academy - Đối tác Bạc của IDP IELTS", "GG Academy - IDP IELTS Silver Partner"), ("Thực hành Reading miễn phí", "Free Reading practice")]
 one = "".join(f'<span class="vi">{a}</span><span class="en">{b}</span><b></b>' for a, b in msgs)
-NAV = [("Trang chủ", SITE), ("Về GG", SITE + "ve-gg/"), ("Khóa học", SITE + "khoa-hoc/"), ("Góc học viên", SITE + "goc-hoc-vien/"), ("Liên hệ", SITE + "lien-he/"), ("Ôn bài cũ", SITE + "on-bai-cu/")]
+NAV = [("Trang chủ", SITE), ("Về GG", SITE + "ve-gg/"), ("Khóa học", SITE + "khoa-hoc/"), ("Góc học viên", SITE + "goc-hoc-vien/"), ("Liên hệ", SITE + "lien-he/"), ("Ôn bài cũ", SITE + "kien-thuc-quan-trong/")]
 HAT = ('<svg class="hat" viewBox="0 0 64 56" aria-hidden="true">'
        '<path d="M8 44 C14 22 28 6 46 8 C56 9 60 18 58 30 C54 24 48 22 44 26 C38 32 40 40 40 44 Z" fill="#d62828"/>'
        '<path d="M46 8 C52 9 57 14 58 22 C54 18 50 17 46 18 Z" fill="#a51d1d" opacity=".55"/>'

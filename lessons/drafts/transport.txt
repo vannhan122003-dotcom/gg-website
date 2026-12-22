@@ -1,0 +1,78 @@
+6|transport|Transport|Giao thông|Moving Around the City|Đi lại trong thành phố|Motorbikes on a busy city road
+[W]
+congestion|n|too many vehicles, so traffic moves slowly|sự ùn tắc|Traffic congestion wastes hours every week.|A new bridge has eased congestion in the area.|At rush hour, ____ on the main road is severe.
+commuter|n|a person who travels regularly to work or study|người đi làm hằng ngày|The average commuter spends an hour on the road.|Each commuter saves money by taking the train.|A ____ who lives outside the city often leaves home early.
+vehicle|n|a machine such as a car, bus or lorry that carries people or goods|phương tiện, xe cộ|No vehicle may park in front of the school gate.|The number of each type of vehicle is recorded.|A bicycle is the cheapest ____ for short trips.
+infrastructure|n|basic systems such as roads, bridges and railways|cơ sở hạ tầng|The government is spending more on infrastructure.|Poor infrastructure slows down trade.|Roads, ports and railways are all part of a country’s ____.
+emission|n|a gas sent out into the air|khí thải|Each emission from an engine adds to dirty air.|The law sets a limit on emission levels.|Electric buses help to reduce harmful ____ levels.
+pedestrian|n|a person walking in a street|người đi bộ|A pedestrian should use the zebra crossing.|The centre of the town is for pedestrian use only.|The driver stopped to let a ____ cross the road.
+fare|n|the money paid to travel on a bus, train or plane|tiền vé|The bus fare has risen this year.|Children pay half the fare on this line.|The ____ for a single journey is very low.
+route|n|a way from one place to another|tuyến đường|This route passes the railway station.|The company has opened a new air route to Japan.|Drivers took another ____ because the bridge was closed.
+accident|n|an unwanted event that causes damage or injury|tai nạn|A car accident blocked the road for an hour.|Wearing a helmet reduces injury in an accident.|Speeding greatly increases the risk of an ____.
+subsidy|n|money from a government to keep a price low|tiền trợ cấp|The bus company receives a public subsidy.|A subsidy makes train tickets cheaper.|Without a government ____, the ticket would cost twice as much.
+convenient|adj|easy to use and saving time or effort|thuận tiện|Online tickets are convenient for travellers.|The hotel is in a convenient place near the airport.|A station near home makes train travel very ____.
+reliable|adj|that can be trusted to work well and on time|đáng tin cậy|The city needs a reliable bus service.|Old trains are not always reliable.|A service that is always on time is considered ____.
+journey|n|the act of travelling from one place to another|chuyến đi, hành trình|The journey to the coast takes three hours.|A new tunnel has made the journey much shorter.|The ____ from Hue to Da Nang by road is very scenic.
+overcrowded|adj|containing too many people|quá đông đúc|Morning trains are often overcrowded.|An overcrowded bus is uncomfortable and unsafe.|With twice the normal number of passengers, the carriage was badly ____.
+cyclist|n|a person who rides a bicycle|người đi xe đạp|A cyclist should wear bright clothes at night.|The new lane gives each cyclist more space.|The ____ pedalled slowly up the hill.
+[C]
+public transport|buses and trains that anyone can use|giao thông công cộng|Cheap public transport benefits people with low incomes.|Many cities encourage residents to use public transport.|Buses, trams and metro trains are forms of ____.
+rush hour|the busiest time of day for traffic|giờ cao điểm|The roads are jammed during rush hour.|Some firms let staff travel outside rush hour.|Traffic is heaviest at ____, when people go to and from work.
+traffic jam|a long line of vehicles that cannot move|kẹt xe|A traffic jam made the ambulance late.|Drivers sat in a traffic jam for two hours.|The lorry broke down and caused a long ____.
+road safety|the prevention of accidents on the road|an toàn giao thông|Schools teach road safety to young children.|Better lighting has improved road safety.|The campaign on ____ reminds drivers not to use phones.
+ease the pressure on|to make a problem less serious for something|giảm áp lực cho|A second airport would ease the pressure on the old one.|Flexible hours can ease the pressure on roads.|A new metro line could ____ city buses.
+[X]
+metro|tàu điện ngầm
+lanes|làn đường
+private|cá nhân, riêng
+helmets|mũ bảo hiểm
+planners|nhà quy hoạch
+tolls|phí đường bộ
+[P]
+In many growing cities, getting from home to work has become a daily struggle.|Ở nhiều thành phố đang phát triển, việc đi từ nhà đến nơi làm đã trở thành cuộc vật lộn hằng ngày.
+During rush hour, each *commuter* may face a traffic jam and a long, tiring *journey*.|Trong giờ cao điểm, mỗi *người đi làm* có thể gặp kẹt xe và một *hành trình* dài, mệt mỏi.
+The main cause of *congestion* is the rising number of ~private~ cars and motorbikes.|Nguyên nhân chính của *ùn tắc* là số ô tô và xe máy ~cá nhân~ ngày càng tăng.
+Every extra *vehicle* adds noise, raises *emission* levels and increases the risk of an *accident*.|Mỗi *phương tiện* tăng thêm đều gây thêm tiếng ồn, làm tăng lượng *khí thải* và nguy cơ *tai nạn*.
+One solution is better public transport.|Một giải pháp là giao thông công cộng tốt hơn.
+A bus or ~metro~ system attracts passengers when it is *reliable*, *convenient* and not *overcrowded*.|Hệ thống xe buýt hay ~tàu điện ngầm~ thu hút hành khách khi nó *đáng tin cậy*, *thuận tiện* và không *quá đông*.
+A government *subsidy* can also keep each *fare* affordable.|*Trợ cấp* của chính phủ cũng giúp mỗi *tiền vé* ở mức vừa túi tiền.
+~Planners~ should think about people who do not drive as well.|Các ~nhà quy hoạch~ cũng nên nghĩ đến những người không lái xe.
+Wide pavements protect the *pedestrian*, while separate ~lanes~ make each *route* safer for the *cyclist*.|Vỉa hè rộng bảo vệ *người đi bộ*, còn ~làn đường~ riêng làm mỗi *tuyến đường* an toàn hơn cho *người đi xe đạp*.
+Such *infrastructure* is expensive, but it can ease the pressure on crowded streets.|*Cơ sở hạ tầng* như vậy tốn kém, nhưng có thể giảm áp lực cho những con đường đông đúc.
+Some cities also charge ~tolls~ to drivers who enter the centre.|Một số thành phố còn thu ~phí~ đối với người lái xe vào trung tâm.
+Finally, road safety depends on behaviour.|Cuối cùng, an toàn giao thông phụ thuộc vào hành vi.
+Clear rules, ~helmets~ and careful driving save many lives every year.|Luật rõ ràng, ~mũ bảo hiểm~ và lái xe cẩn thận cứu sống nhiều người mỗi năm.
+A city that moves well is therefore not one with the most cars, but one that offers its residents a real choice.|Vì vậy, một thành phố đi lại tốt không phải là nơi có nhiều ô tô nhất, mà là nơi cho cư dân sự lựa chọn thật sự.
+Such a choice allows people to select the cheapest and safest way to travel for each trip, whether on foot, by bicycle or by bus.|Sự lựa chọn đó cho phép người dân chọn cách đi rẻ và an toàn nhất cho mỗi chuyến, dù là đi bộ, đi xe đạp hay đi xe buýt.
+[TF]
+More private cars and motorbikes are the main cause of congestion.|TRUE|“The main cause of congestion is the rising number of private cars and motorbikes”
+Motorbikes produce more noise than cars.|NOT GIVEN|Bài không so sánh tiếng ồn của xe máy và ô tô.
+A government subsidy can make fares cheaper.|TRUE|“A government subsidy can also keep each fare affordable”
+The suggested infrastructure costs very little.|FALSE|Bài nói cơ sở hạ tầng này tốn kém.
+Road tolls have ended congestion in several cities.|NOT GIVEN|Bài chỉ nói một số thành phố thu phí, không nói kết quả.
+[S]
+Too many private vehicles cause crowded roads and raise the risk of an [accident=tai nạn]. People are more willing to travel by bus or train if the service is dependable and not [overcrowded=quá đông]. Wider [pavements=vỉa hè] help walkers, and separate lanes protect cyclists. Safety also depends on careful [driving=lái xe]. A good city gives people a real [choice=sự lựa chọn].
+[MC]
+congestion|infrastructure;subsidy;fare
+fare|route;journey;pedestrian
+pedestrian|vehicle;route;fare
+subsidy|emission;accident;congestion
+reliable|overcrowded;private;expensive
+accident|emission;infrastructure;route
+overcrowded|convenient;reliable;affordable
+rush hour|road safety;public transport;traffic jam
+public transport|rush hour;road safety;traffic jam
+traffic jam|rush hour;public transport;road safety
+[F]
+Life in a big city depends on {public transport}. A {commuter} who takes the bus avoids the stress of driving and helps to {ease the pressure on} busy roads. However, the service must be {reliable} and the {fare} must be low. It should also offer a {convenient} {route} to schools and offices. When buses are {overcrowded} or late, many people return to the motorbike, and {congestion} grows worse, especially during {rush hour}.
+[WR]
+congestion / waste|Traffic congestion wastes a great deal of time.
+commuter / travel|Every commuter has to travel to work during busy hours.
+vehicle / increase|The number of private vehicles has increased rapidly.
+public transport / encourage|Governments should encourage people to use public transport.
+emission / reduce|Electric cars can reduce harmful emission levels.
+pedestrian / safe|Wide pavements keep pedestrians safe.
+fare / cheap|A cheap fare attracts more passengers.
+infrastructure / invest|The city needs to invest in modern infrastructure.
+road safety / improve|Stricter laws can improve road safety.
+cyclist / lane|Each cyclist needs a safe lane on main roads.
