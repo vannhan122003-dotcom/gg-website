@@ -343,11 +343,11 @@ E4 = [  # data, good overview, too detailed, cause/opinion, wrong feature
   "Overall, the government was the main source of the university's income."),
 ]
 EX = [
- ("Exercise 1", "Đọc số liệu và chọn cách diễn đạt đúng.", [(f"{d} {s}", [c, w1, w2, w3], why) for d, s, c, w1, w2, w3, why in E1]),
+ ("Exercise 1", "Xem biểu đồ và chọn cách diễn đạt đúng.", [(s, [c, w1, w2, w3], why) for d, s, c, w1, w2, w3, why in E1]),
  ("Exercise 2", "Chọn từ đúng.", [(s, [c, w1, w2, w3], why) for s, c, w1, w2, w3, why in E2]),
  ("Exercise 3", "Chọn câu đúng.", [("", [c, w1, w2, w3], why) for c, w1, w2, w3, why in E3]),
- ("Exercise 4", "Đọc số liệu và chọn câu tổng quan (overview) tốt nhất.",
-  [(d, [g, det, cau, wr], "Câu đúng nêu điểm so sánh nổi bật nhất, không có con số. Các câu còn lại liệt kê số liệu, nêu ý kiến hoặc nguyên nhân không có trong biểu đồ, hoặc mô tả sai biểu đồ (ví dụ dùng ngôn ngữ xu hướng cho biểu đồ một năm).") for d, g, det, cau, wr in E4]),
+ ("Exercise 4", "Xem biểu đồ và chọn câu tổng quan (overview) tốt nhất.",
+  [("", [g, det, cau, wr], "Câu đúng nêu điểm so sánh nổi bật nhất, không có con số. Các câu còn lại liệt kê số liệu, nêu ý kiến hoặc nguyên nhân không có trong biểu đồ, hoặc mô tả sai biểu đồ (ví dụ dùng ngôn ngữ xu hướng cho biểu đồ một năm).") for d, g, det, cau, wr in E4]),
 ]
 GAPS = ("Exercise 5", "Hoàn thành hai bài mô tả biểu đồ bằng các từ trong khung. Mỗi từ dùng một lần.", [
  (["accounted", "illustrates", "largest", "made", "only", "overall", "respectively", "smallest", "twice", "whereas"],
@@ -380,13 +380,93 @@ Q6 = ["Housing: 34% of household spending (2020)",
       "Online sales: 52% of revenue; shop sales: 48%",
       "Tuition fees: 55% of a university's income"]
 
+from minichart import mini, data_text
+
 if __name__ == "__main__":
+    # the figures of Exercises 1, 4 and 6 as charts
+    def one(kind, title, unit, xs, vs): return (kind, title, unit, [str(x) for x in xs], [("", vs)])
+    def pc(title, names, vs): return one("pie", title, "%", names, vs)
+    def two(kind, title, unit, xs, a, va, b, vb): return (kind, title, unit, xs, [(a, va), (b, vb)])
+    AB = ["Country A", "Country B"]; WM = ["Women", "Men"]
+    REASONS = ["Quality", "Location", "Cost", "Reputation", "Friends"]; RV = [38, 22, 20, 15, 5]
+    TRAVEL = ["Car", "Bus", "Motorbike", "Bicycle", "Walking"]
+    C1 = [
+     pc("Students by gender", WM, [52, 48]),
+     pc("Household spending", ["Housing", "Food", "Transport", "Other"], [34, 25, 15, 26]),
+     one("bar", "Sources of electricity", "%", ["Coal", "Gas", "Hydro", "Solar", "Wind"], [40, 25, 20, 10, 5]),
+     one("hbar", "Figure by country", "%", AB, [62, 31]),
+     one("bar", "Figure by country", "%", AB, [30, 60]),
+     one("hbar", "Reasons for a choice", "%", ["Location", "Cost"], [22, 20]),
+     one("donut", "Students who walk to school", "percentage", ["Walk"], [25]),
+     one("donut", "Adults who own a smartphone", "percentage", ["Adults"], [76]),
+     pc("Visitors to a museum", ["Home country", "Europe", "America", "Asia"], [67, 14, 10, 9]),
+     pc("Total spending", ["Food", "Housing", "Transport", "Other"], [45, 25, 20, 10]),
+     pc("Primary school teachers", ["Female", "Male"], [91, 9]),
+     one("donut", "Workers who cycle to work", "percentage", ["Workers"], [33]),
+     one("hbar", "Reasons for choosing a university", "%", REASONS, RV),
+     one("hbar", "Household spending", "%", ["Housing", "Food", "Transport", "Leisure"], [34, 25, 15, 11]),
+     one("table", "Unemployment rate", "%", AB, [4.2, 4.2]),
+     one("bar", "Share of crops", "%", ["Rice", "Wheat", "Maize"], [38, 37, 25]),
+     one("donut", "Homes with a car", "percentage", ["Homes"], [64]),
+     one("bar", "Way of travelling", "%", ["Car", "Bus", "Motorbike"], [28, 27, 20]),
+     pc("Revenue", ["Online sales", "Shop sales"], [52, 48]),
+     pc("Jobs by sector", ["Services", "Industry", "Agriculture"], [70, 20, 10]),
+    ]
+    C4 = [
+     pc("Household spending, 2020", ["Housing", "Food", "Transport", "Leisure", "Clothing", "Education"], [34, 25, 15, 11, 8, 7]),
+     pc("Electricity sources, 2022", ["Coal", "Natural gas", "Hydropower", "Solar", "Wind"], [40, 25, 20, 10, 5]),
+     two("bar", "Teachers, 2021", "%", ["Primary", "Secondary", "University"], "Female", [91, 58, 42], "Male", [9, 42, 58]),
+     one("hbar", "Reasons for choosing a university, 2023", "%", REASONS, RV),
+     two("bar", "Travel to work, 2023", "%", TRAVEL, "Men", [35, 20, 20, 15, 10], "Women", [28, 27, 20, 10, 15]),
+     one("hbar", "Students by faculty", "students", ["Business", "Engineering", "Medicine", "Law", "Arts"], [3000, 2500, 1200, 800, 500]),
+     pc("Water use in a city, 2022", ["Industry", "Homes", "Farming", "Other"], [55, 30, 10, 5]),
+     one("bar", "Weekly hours of TV, 2023", "hours", ["16–30", "31–50", "Over 50"], [6, 9, 18]),
+     pc("Waste in a city, 2021", ["Food", "Paper", "Plastic", "Glass", "Metal"], [40, 25, 20, 10, 5]),
+     one("bar", "Smartphone ownership by age, 2022", "%", ["18–29", "30–49", "50–64", "65+"], [96, 92, 79, 61]),
+     pc("Museum visitors, 2023", ["Home country", "Asia", "Europe", "America", "Other"], [60, 15, 12, 9, 4]),
+     pc("Employment in Country P, 2020", ["Services", "Industry", "Agriculture"], [70, 20, 10]),
+     one("table", "Average monthly rent, 2022", "US dollars", ["City A", "City B", "City C", "City D"], [1800, 1750, 900, 600]),
+     one("hbar", "Reasons for using the internet, 2023", "%", ["Social media", "Study", "Shopping", "News", "Other"], [35, 25, 20, 15, 5]),
+     pc("University income, 2022", ["Tuition fees", "Government", "Research", "Donations"], [55, 30, 10, 5]),
+    ]
+    C6 = [
+     pc("Household spending, 2020", ["Housing", "Other"], [34, 66]),
+     pc("Students at a university", WM, [60, 40]),
+     one("bar", "Sources of electricity, 2022", "%", ["Coal", "Wind"], [40, 5]),
+     two("bar", "Primary school teachers", "%", ["Teachers"], "Female", [91], "Male", [9]),
+     one("hbar", "Reasons for choosing a university", "%", ["Location", "Cost"], [22, 20]),
+     one("bar", "Adults who exercise weekly", "%", AB, [62, 31]),
+     one("donut", "Students who walk to school", "percentage", ["Walk"], [25]),
+     pc("Spending by category", ["Food", "Housing", "Transport", "Other"], [45, 25, 20, 10]),
+     one("hbar", "Spending by category", "%", ["Housing", "Food", "Education"], [34, 25, 7]),
+     one("table", "Electricity", "%", ["Solar", "Wind"], [10, 5]),
+     one("donut", "Museum visitors from Asia", "percentage", ["Asia"], [9]),
+     one("table", "Rent", "US dollars", ["City A", "City B"], [1800, 1750]),
+     one("bar", "Students by faculty", "students", ["Business", "Arts"], [3000, 500]),
+     one("hbar", "Smartphone owners by age", "%", ["18–29", "65+"], [96, 61]),
+     pc("Water use", ["Industry", "Homes", "Other"], [55, 30, 15]),
+     one("table", "Unemployment rate", "%", AB, [4.2, 4.2]),
+     pc("Jobs by sector", ["Services", "Industry", "Agriculture"], [70, 20, 10]),
+     one("bar", "TV per week", "hours", ["16–30", "Over 50"], [6, 18]),
+     pc("Revenue", ["Online sales", "Shop sales"], [52, 48]),
+     pc("University income", ["Tuition fees", "Other sources"], [55, 45]),
+    ]
+    def with_charts(block, specs):
+        parts = block.split('<div class="q" ')
+        assert len(parts) - 1 == len(specs), (len(parts), len(specs))
+        out = parts[0]
+        for part, sp in zip(parts[1:], specs):
+            out += '<div class="q hc" ' + part.replace('<p class="s">', mini(sp) + f'<p class="s"><span hidden>{html.escape(data_text(sp))} </span>', 1)
+        return out
     EXS = shuffle(EX, 20261215)
-    prac = "".join(render_mc(*e) for e in EXS) + render_gap(*GAPS)
+    blocks = [render_mc(*e) for e in EXS]
+    blocks[0] = with_charts(blocks[0], C1); blocks[3] = with_charts(blocks[3], C4)
+    prac = "".join(blocks) + render_gap(*GAPS)
     total = sum(len(e[2]) for e in EXS)
-    items6 = "".join(f'<div class="wq"><p class="s">{i+1}. {html.escape(q)}</p><textarea class="wa" rows="2" data-k="a-{i+1}" data-q="{i+1}. {html.escape(q)}"></textarea></div>' for i, q in enumerate(Q6))
+    assert len(C6) == len(Q6)
+    items6 = '<div class="wgrid">' + "".join(f'<div class="wq hc"><p class="s">{i+1}.</p>{mini(c)}<textarea class="wa" rows="2" data-k="a-{i+1}" data-q="{i+1}. {html.escape(q)}"></textarea></div>' for i, (q, c) in enumerate(zip(Q6, C6))) + '</div>' 
     wr, wjs = writing("gg_t1n_", "Writing Task 1: Charts without a Trend", "Exercise 6", "Viết câu so sánh số liệu", "Exercise 7", "Viết bài Task 1 hoàn chỉnh", items6,
-      '<p>Viết một câu mô tả mỗi số liệu dưới đây. Dùng động từ chỉ tỉ lệ, cấu trúc so sánh, phân số hoặc số lần.</p><div class="note"><p><b>Ví dụ:</b> Housing: 34%; food: 25% → <i>Housing accounted for 34% of spending, while food came second at 25%.</i></p></div>',
+      '<p>Viết một câu mô tả số liệu trong mỗi biểu đồ dưới đây. Dùng động từ chỉ tỉ lệ, cấu trúc so sánh, phân số hoặc số lần.</p><div class="note"><p><b>Ví dụ:</b> Housing: 34%; food: 25% → <i>Housing accounted for 34% of spending, while food came second at 25%.</i></p></div>',
       '<p>Viết bài mô tả biểu đồ dưới đây, ít nhất 150 từ, theo bố cục bốn đoạn: mở bài, tổng quan, hai đoạn chi tiết.</p>',
       '<div class="box" style="font-weight:400"><i>The chart below shows the main ways in which men and women travelled to work in City Y in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</i></div>' + CH_TRAVEL)
     prac += wr

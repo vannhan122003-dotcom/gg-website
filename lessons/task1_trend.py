@@ -500,11 +500,11 @@ E4 = [  # data, good overview, too detailed, cause/opinion, wrong trend
   "Overall, Town H was larger than Town I throughout the period."),
 ]
 EX = [
- ("Exercise 1", "Đọc số liệu và chọn cách mô tả đúng.", [(f"{d} {s}", [c, w1, w2, w3], why) for d, s, c, w1, w2, w3, why in E1]),
+ ("Exercise 1", "Xem biểu đồ và chọn cách mô tả đúng.", [(s, [c, w1, w2, w3], why) for d, s, c, w1, w2, w3, why in E1]),
  ("Exercise 2", "Chọn giới từ đúng.", [(s, [c, w1, w2, w3], why) for s, c, w1, w2, w3, why in E2]),
  ("Exercise 3", "Chọn câu đúng.", [("", [c, w1, w2, w3], why) for c, w1, w2, w3, why in E3]),
- ("Exercise 4", "Đọc số liệu và chọn câu tổng quan (overview) tốt nhất.",
-  [(d, [g, det, cau, wr], "Câu đúng nêu xu hướng chính và điểm nổi bật, không có con số hay năm cụ thể. Các câu còn lại liệt kê số liệu, nêu ý kiến hoặc nguyên nhân không có trong biểu đồ, hoặc mô tả sai xu hướng.") for d, g, det, cau, wr in E4]),
+ ("Exercise 4", "Xem biểu đồ và chọn câu tổng quan (overview) tốt nhất.",
+  [("", [g, det, cau, wr], "Câu đúng nêu xu hướng chính và điểm nổi bật, không có con số hay năm cụ thể. Các câu còn lại liệt kê số liệu, nêu ý kiến hoặc nguyên nhân không có trong biểu đồ, hoặc mô tả sai xu hướng.") for d, g, det, cau, wr in E4]),
 ]
 GAPS = ("Exercise 5", "Hoàn thành hai bài mô tả biểu đồ bằng các từ trong khung. Mỗi từ dùng một lần.", [
  (["before", "between", "however", "illustrates", "of", "overall", "reaching", "rose", "sharply", "slightly"],
@@ -535,12 +535,97 @@ Q6 = ["Car sales, Country A: 45,000 (2019) → 20,000 (2020)",
       "Oil price per barrel: $40 (2000) → $100 (2010) → $60 (2020)",
       "Mobile phone users: 10 million (2000) → 90 million (2020)"]
 
+# the figures of Exercises 1, 4 and 6 as charts (same numbers as the notes above)
+from minichart import mini, data_text
+def Y(a, b): return [str(y) for y in range(a, b + 1)]
+def one(kind, title, unit, xs, vs): return (kind, title, unit, [str(x) for x in xs], [("", vs)])
+def two(kind, title, unit, xs, a, va, b, vb): return (kind, title, unit, [str(x) for x in xs], [(a, va), (b, vb)])
+DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri"]
+MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+C1 = [
+ one("bar", "Car sales", "cars", [2019, 2020], [45000, 20000]),
+ one("hbar", "Cinema visitors", "million", [2017, 2018], [1.20, 1.23]),
+ one("line", "Unemployment rate", "%", [2015, 2016], [9, 5]),
+ one("area", "Students", "students", Y(2016, 2020), [800, 860, 920, 980, 1040]),
+ one("table", "Ticket price", "US dollars", Y(2015, 2020), [15] * 6),
+ one("hbar", "House prices", "US dollars", [2008, 2009], [250000, 180000]),
+ one("bar", "Rainfall", "mm", ["June", "July"], [120, 118]),
+ one("hbar", "Newspaper sales", "copies", Y(2005, 2010), [500000, 470000, 440000, 410000, 380000, 350000]),
+ one("bar", "Tourists", "million", [2010, 2020], [2, 5]),
+ one("line", "Temperature", "°C", DAYS, [25, 31, 24, 30, 26]),
+ one("table", "Hospital beds", "beds", Y(2017, 2020), [5010, 4990, 5000, 5005]),
+ one("donut", "Online shoppers", "percentage", [2018, 2019], [40, 41]),
+ one("bar", "Members", "people", [2002, 2003], [25, 75]),
+ one("hbar", "Factory output", "units", [2020, 2021], [900, 300]),
+ one("area", "Mobile users", "million", Y(2016, 2020), [40, 45, 50, 55, 60]),
+ one("bar", "Energy use", "units", Y(2010, 2015), [400, 424, 448, 472, 496, 520]),
+ one("line", "Sales", "units", [2016, 2017, 2018], [60000, 90000, 70000]),
+ one("bar", "Profits", "$ million", [2010, 2011, 2012], [5, 2, 4]),
+ one("area", "Oil production", "million barrels", [2014, 2015, 2016], [3.2, 3.6, 4.0]),
+ one("line", "Sales", "units", Y(2015, 2020), [20000, 35000, 50000, 51000, 50000, 51000]),
+]
+C4 = [
+ two("line", "Bus and car users", "thousand", [2000, 2005, 2010, 2015, 2020], "Bus", [30, 38, 45, 52, 60], "Car", [80, 72, 65, 58, 50]),
+ two("bar", "Library borrowing", "books", Y(2015, 2020), "Printed", [4000, 6000, 8000, 5000, 2500, 1000], "E-books", [500, 1500, 2500, 3500, 4800, 6000]),
+ two("table", "Drink sales", "cups a day", [2010, 2013, 2015, 2018, 2020], "Coffee", [200, 240, 275, 310, 350], "Tea", [300] * 5),
+ one("line", "Unemployment rate", "%", Y(2012, 2017), [8, 5, 7, 5.5, 6.5, 6]),
+ two("line", "Daily internet use", "hours", Y(2010, 2015), "Teenagers", [1, 1.5, 2, 2.5, 3.5, 4], "Adults", [2, 2.2, 2.4, 2.6, 2.8, 3]),
+ two("bar", "Museum visitors", "thousand", [2000, 2005, 2010, 2015, 2020], "Museum X", [50, 42, 35, 27, 20], "Museum Y", [30, 40, 50, 60, 70]),
+ two("area", "Crop production", "million tonnes", [2000, 2005, 2010, 2015, 2020], "Rice", [10, 12, 14, 16, 18], "Wheat", [5] * 5),
+ two("bar", "Households with…", "%", [1990, 2000, 2010, 2020], "A car", [40, 52, 64, 75], "A bicycle", [60, 50, 40, 30]),
+ one("area", "Average house price", "US dollars", [2000, 2002, 2005, 2008, 2010, 2012], [100000, 150000, 200000, 250000, 210000, 180000]),
+ two("line", "Phone users", "million", [2000, 2005, 2010, 2015, 2020], "Mobile", [10, 35, 60, 75, 90], "Landline", [30, 24, 18, 11, 5]),
+ two("table", "Sources of electricity", "%", [2000, 2005, 2010, 2015, 2020], "Coal", [70, 62, 55, 48, 40], "Solar", [2, 7, 12, 18, 25]),
+ one("bar", "International students", "students", [2010, 2012, 2015, 2017, 2020], [2000, 3400, 5000, 4000, 3000]),
+ one("bar", "Monthly rainfall, City E", "mm", MONTHS, [20, 35, 60, 100, 160, 220, 270, 300, 220, 140, 70, 35]),
+ one("line", "Cinema tickets sold", "million", Y(2015, 2020), [5, 5.1, 4.9, 5, 5, 1]),
+ one("donut", "Waste recycled in Town F", "percentage", [2005, 2010, 2015, 2020], [10, 20, 31, 45]),
+ two("bar", "Share of the workforce", "%", [1980, 1990, 2000, 2010, 2020], "Women", [35, 39, 42, 45, 48], "Men", [65, 61, 58, 55, 52]),
+ one("area", "Temperature, City G", "°C", ["Jan", "Mar", "May", "Jul", "Sep", "Nov", "Dec"], [10, 15, 23, 30, 24, 15, 12]),
+ one("line", "Oil price per barrel", "US dollars", [2000, 2003, 2005, 2008, 2010, 2012, 2015, 2018, 2020], [40, 30, 55, 95, 100, 80, 50, 75, 60]),
+ one("donut", "Online share of retail sales", "2025 = predicted", [2010, 2015, 2020, 2025], [5, 12, 20, 30]),
+ two("table", "Population", "thousand", [2000, 2005, 2010, 2015, 2020], "Town H", [50, 50.5, 51, 51.5, 52], "Town I", [20, 30, 40, 50, 60]),
+]
+C6 = [
+ one("bar", "Car sales, Country A", "cars", [2019, 2020], [45000, 20000]),
+ one("hbar", "Price of a cinema ticket", "US dollars", [2015, 2016], [10, 10.5]),
+ one("area", "Students at a school", "students", Y(2016, 2020), [800, 860, 920, 980, 1040]),
+ one("line", "Unemployment rate", "%", Y(2015, 2018), [6] * 4),
+ one("line", "Visitors to a zoo", "visitors", [2010, 2012, 2014, 2016, 2018], [30000, 43000, 55000, 48000, 40000]),
+ one("donut", "Homes with solar panels", "percentage", [2010, 2020], [5, 20]),
+ one("bar", "Profits of a company", "$ million", [2010, 2011], [5, 2]),
+ one("table", "Bus passengers", "million", [2018, 2019], [2, 2.1]),
+ one("hbar", "Average house price", "US dollars", [2000, 2010], [150000, 300000]),
+ one("bar", "Number of tourists", "million (2030 = predicted)", [2020, 2030], [3, 5]),
+ one("line", "Temperature", "°C", DAYS[:4], [25, 31, 24, 30]),
+ one("area", "Coffee sales", "cups a day", [2010, 2015, 2020], [200, 270, 350]),
+ one("donut", "Adults who read a newspaper", "percentage", [2000, 2020], [60, 15]),
+ one("table", "Rice exports", "million tonnes", [2015, 2016], [4, 4]),
+ one("line", "Electric cars sold", "cars", Y(2018, 2022), [1000, 2000, 3500, 6000, 10000]),
+ one("bar", "Members of a club", "people", [2000, 2002, 2003], [50, 25, 75]),
+ one("area", "Water use per person", "litres", [2010, 2012, 2015, 2018, 2020], [150, 143, 136, 126, 120]),
+ one("donut", "Online shoppers", "percentage", [2018, 2019], [40, 41]),
+ one("line", "Oil price per barrel", "US dollars", [2000, 2010, 2020], [40, 100, 60]),
+ one("hbar", "Mobile phone users", "million", [2000, 2020], [10, 90]),
+]
+def with_charts(block, specs):
+    parts = block.split('<div class="q" ')
+    assert len(parts) - 1 == len(specs), (len(parts), len(specs))
+    out = parts[0]
+    for part, sp in zip(parts[1:], specs):
+        part = part.replace('<p class="s">', mini(sp) + f'<p class="s"><span hidden>{html.escape(data_text(sp))} </span>', 1)
+        out += '<div class="q hc" ' + part
+    return out
+
 EXS = shuffle(EX, 20261214)
-prac = "".join(render_mc(*e) for e in EXS) + render_gap(*GAPS)
+blocks = [render_mc(*e) for e in EXS]
+blocks[0] = with_charts(blocks[0], C1); blocks[3] = with_charts(blocks[3], C4)
+prac = "".join(blocks) + render_gap(*GAPS)
 total = sum(len(e[2]) for e in EXS)
-items6 = "".join(f'<div class="wq"><p class="s">{i+1}. {html.escape(q)}</p><textarea class="wa" rows="2" data-k="a-{i+1}" data-q="{i+1}. {html.escape(q)}"></textarea></div>' for i, q in enumerate(Q6))
+assert len(C6) == len(Q6)
+items6 = '<div class="wgrid">' + "".join(f'<div class="wq hc"><p class="s">{i+1}.</p>{mini(c)}<textarea class="wa" rows="2" data-k="a-{i+1}" data-q="{i+1}. {html.escape(q)}"></textarea></div>' for i, (q, c) in enumerate(zip(Q6, C6))) + '</div>' 
 wr, wjs = writing("gg_t1t_", "Writing Task 1: Charts with a Trend", "Exercise 6", "Viết câu mô tả số liệu", "Exercise 7", "Viết bài Task 1 hoàn chỉnh", items6,
-  '<p>Viết một câu mô tả mỗi số liệu dưới đây. Dùng động từ chỉ xu hướng, trạng từ chỉ mức độ và giới từ đúng.</p><div class="note"><p><b>Ví dụ:</b> Car sales, Country A: 45,000 (2019) → 20,000 (2020) → <i>Car sales in Country A fell sharply from 45,000 in 2019 to 20,000 in 2020.</i></p></div>',
+  '<p>Viết một câu mô tả số liệu trong mỗi biểu đồ dưới đây. Dùng động từ chỉ xu hướng, trạng từ chỉ mức độ và giới từ đúng.</p><div class="note"><p><b>Ví dụ:</b> Car sales, Country A: 45,000 (2019) → 20,000 (2020) → <i>Car sales in Country A fell sharply from 45,000 in 2019 to 20,000 in 2020.</i></p></div>',
   '<p>Viết bài mô tả biểu đồ dưới đây, ít nhất 150 từ, theo bố cục bốn đoạn: mở bài, tổng quan, hai đoạn chi tiết.</p>',
   '<div class="box" style="font-weight:400"><i>The graph below shows the unemployment rate in Country A and Country B from 2012 to 2017. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</i></div>' + CH_UNEMP)
 prac += wr

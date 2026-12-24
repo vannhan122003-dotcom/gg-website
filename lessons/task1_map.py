@@ -35,9 +35,10 @@ def house(x, y): return f'<rect x="{x-8}" y="{y-2}" width="16" height="11" fill=
 def houses(*pts): return "".join(house(*p) for p in pts)
 def compass(x=496, y=26): return f'<path d="M{x},{y-18} L{x+7},{y+4} L{x},{y-1} L{x-7},{y+4} Z" fill="#14231e"/>' + txt(x, y + 14, "N", 13, w=800)
 def svg(title, body, north=True, h=H, land="#f1f7e6"):
-    return (f'<svg viewBox="0 0 {W} {h+30}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="{html.escape(title)}" style="width:100%;height:auto;max-width:680px;display:block;margin:0 auto 10px;font-family:inherit">'
+    return (f'<svg viewBox="0 0 {W} {h+30}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="{html.escape(title)}" style="font-family:inherit">'
             + txt(W/2, 14, title, 16, w=700) + f'<svg x="0" y="30" width="{W}" height="{h}" viewBox="0 0 {W} {h}"><rect x="0" y="0" width="{W}" height="{h}" fill="{land}" stroke="#14231e" stroke-width="2"/>{body}{compass() if north else ""}</svg></svg>')
-def fig(*maps): return '<figure style="margin:14px 0 18px;padding:12px 8px;border:1px solid #e3e9ef;border-radius:14px;background:#fff">' + "".join(maps) + "</figure>"
+def fig(*maps): return '<figure class="pf mp" title="Bấm để phóng to · Click to enlarge" onclick="this.classList.toggle(\'big\')">' + "".join(maps) + "</figure>"
+def SIDE(f): return f.replace('class="pf mp"', 'class="pf side mp"')
 GREEN, FARM, FOREST, FLOW = "#cfe8b4", "#f4e3a1", "#b9dfae", "#f6cfe0"
 
 # compass rose
@@ -97,6 +98,110 @@ SB85 = bay("Sandy Bay in 1985", area(14, 20, 170, 112, "Forest", FOREST) + trees
 SB15 = bay("Sandy Bay in 2015", area(14, 20, 264, 112, "Houses", "#f8ead8", 76) + houses((36, 48), (76, 48), (116, 48), (176, 48), (216, 48), (256, 48), (36, 112), (76, 112), (116, 112), (176, 112), (216, 112), (256, 112)) + area(300, 20, 100, 112, "Golf|course", GREEN) + B(410, 50, 70, 80, "Hotel", "#dbeafe") + B(30, 172, 120, 44, "Restaurants", "#dbeafe") + B(30, 250, 120, 48, "Marina", "#dbeafe") + B(370, 186, 110, 50, "Car park", "#dbeafe"))
 M_SB = fig(SB85, SB15)
 
+# Exercise 6 maps: they show exactly the changes listed in Q6. Four different landscapes, picture buildings.
+def P(d, fill="none", stroke="none", w=1, extra=""): return f'<path d="{d}" fill="{fill}" stroke="{stroke}" stroke-width="{w}" {extra}/>'
+def R(x, y, w, h, fill, stroke="none", rx=2): return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fill}" stroke="{stroke}" stroke-width="1.4"/>'
+def C(x, y, r, fill, stroke="none"): return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{fill}" stroke="{stroke}" stroke-width="1.4"/>'
+def tag(x, y, s):
+    w = len(s) * 7.6 + 12
+    return f'<rect x="{x-w/2}" y="{y-10}" width="{w}" height="19" rx="9" fill="#fff" opacity=".93"/>' + txt(x, y, s, 13, w=700)
+def win(x, y, cols, rows): return "".join(R(x + 13*i, y + 12*j, 7, 7, "#bfe3fb", "#456", 1) for i in range(cols) for j in range(rows))
+def ic(kind, x, y):
+    """picture building centred on x, standing on the line y"""
+    ink = "#3c4a46"
+    if kind in ("school", "bigschool"):
+        n = 2 if kind == "school" else 5; w = 24 + 13*n
+        return (R(x-w/2, y-34, w, 34, "#f6c667", ink) + P(f"M{x-w/2-5},{y-34} L{x},{y-52} L{x+w/2+5},{y-34} Z", "#c0483a", ink)
+                + win(x-w/2+13, y-28, n, 1) + R(x-5, y-13, 10, 13, "#7a4a2a") + P(f"M{x},{y-52} L{x},{y-66} L{x+13},{y-62} L{x},{y-58}", "#1A5BD8", ink))
+    if kind == "house":
+        return R(x-10, y-13, 20, 13, "#fbe3c2", ink) + P(f"M{x-13},{y-13} L{x},{y-25} L{x+13},{y-13} Z", "#d9653b", ink) + R(x-3, y-8, 6, 8, "#7a4a2a")
+    if kind == "hotel":
+        return R(x-30, y-66, 60, 66, "#8fb8e8", ink) + R(x-34, y-72, 68, 8, "#2f5f9e") + win(x-22, y-56, 4, 3) + R(x-8, y-14, 16, 14, "#7a4a2a")
+    if kind == "cinema":
+        return R(x-32, y-40, 64, 40, "#a58ac4", ink) + R(x-38, y-50, 76, 13, "#5b3d85") + "".join(C(x-30+12*i, y-43.5, 2.4, "#ffe066") for i in range(6)) + R(x-8, y-18, 16, 18, "#3b2a57")
+    if kind == "market":
+        return (R(x-38, y-32, 76, 32, "#fff", ink) + "".join(P(f"M{x-42+14*i},{y-44} h14 v12 a7,7 0 0 1 -14,0 Z", "#e04b3f" if i % 2 == 0 else "#fff", ink) for i in range(6))
+                + R(x-28, y-20, 22, 14, "#bfe3fb", ink) + R(x+8, y-20, 14, 20, "#2f8a5b"))
+    if kind == "post":
+        return R(x-24, y-32, 48, 32, "#e8574a", ink) + P(f"M{x-28},{y-32} L{x},{y-46} L{x+28},{y-32} Z", "#a83228", ink) + R(x-13, y-24, 26, 16, "#fff", ink) + P(f"M{x-13},{y-24} L{x},{y-15} L{x+13},{y-24}", stroke=ink, w=1.4)
+    if kind in ("library", "biglibrary", "museum", "bank"):
+        n = {"library": 3, "biglibrary": 7, "museum": 5, "bank": 3}[kind]; w = 14*n + 10
+        col = {"museum": "#efe3c4", "bank": "#d8e6d0"}.get(kind, "#cfe0f7")
+        return (R(x-w/2, y-34, w, 34, col, ink) + P(f"M{x-w/2-6},{y-34} L{x},{y-54} L{x+w/2+6},{y-34} Z", "#8a9bb0", ink)
+                + "".join(R(x-w/2+8+14*i, y-30, 7, 26, "#fff", ink, 1) for i in range(n)) + R(x-w/2-4, y-4, w+8, 4, "#8a9bb0")
+                + (txt(x, y-41, "$", 12, w=800) if kind == "bank" else ""))
+    if kind == "hospital":
+        return R(x-34, y-46, 68, 46, "#fff", ink) + R(x-14, y-62, 28, 17, "#fff", ink) + R(x-3, y-59, 6, 12, "#d93a32", rx=0) + R(x-6, y-56, 12, 6, "#d93a32", rx=0) + win(x-26, y-36, 4, 1) + R(x-8, y-15, 16, 15, "#7a4a2a")
+    if kind == "warehouse":
+        return P(f"M{x-42},{y} V{y-30} Q{x},{y-58} {x+42},{y-30} V{y} Z", "#b9a58c", ink, 1.4) + R(x-20, y-24, 40, 24, "#6f5f4c", ink) + "".join(P(f"M{x-20},{y-18+6*i} h40", stroke="#b9a58c") for i in range(3))
+    if kind == "factory":
+        return (R(x+14, y-58, 9, 30, "#8c5a4a", ink) + C(x+22, y-66, 7, "#d5d9dd") + C(x+31, y-73, 9, "#d5d9dd")
+                + P(f"M{x-30},{y} V{y-30} l15,-10 v10 l15,-10 v10 l15,-10 v10 h15 V{y} Z", "#aab2bd", ink, 1.4) + win(x-22, y-18, 4, 1))
+    if kind == "bus":
+        return R(x-34, y-28, 62, 22, "#f2b632", ink, 6) + "".join(R(x-29+14*i, y-24, 10, 8, "#bfe3fb", ink, 1) for i in range(4)) + C(x-20, y-5, 5, "#333") + C(x+16, y-5, 5, "#333")
+    if kind == "sports":
+        return P(f"M{x-48},{y} V{y-24} Q{x},{y-56} {x+48},{y-24} V{y} Z", "#7fc7c0", ink, 1.4) + C(x, y-27, 9, "#f08a2c", ink) + R(x-9, y-14, 18, 14, "#2f5f5b")
+    if kind == "tennis":
+        return R(x-48, y-52, 96, 52, "#3f9a7a", "#fff") + R(x-40, y-45, 80, 38, "none", "#fff", 0) + P(f"M{x},{y-52} V{y}", stroke="#fff", w=3) + C(x+22, y-30, 4, "#e9f542", ink)
+    if kind == "carpark":
+        cars = "".join(R(x-38+27*i, y-40+22*j, 18, 13, c, ink, 4) for j, row in enumerate((("#e8574a", "#4a86d9", "#fff"), ("#f2b632", "#7a8a86", "#57a86b"))) for i, c in enumerate(row))
+        return R(x-48, y-48, 96, 48, "#c3c8ce", ink) + cars + R(x+40, y-62, 17, 17, "#1A5BD8") + txt(x+48.5, y-53, "P", 12, "#fff", w=800)
+    if kind == "statue":
+        return R(x-10, y-10, 20, 10, "#9aa3a0", ink) + P(f"M{x-6},{y-10} L{x-4},{y-30} L{x+4},{y-30} L{x+6},{y-10} Z", "#7a8a86", ink) + C(x, y-35, 5.5, "#7a8a86", ink) + P(f"M{x+3},{y-27} L{x+14},{y-38}", stroke="#7a8a86", w=4)
+    if kind == "fountain":
+        return (P(f"M{x-28},{y-12} Q{x},{y+10} {x+28},{y-12} Z", "#d5d9dd", ink, 1.4) + R(x-3, y-28, 6, 18, "#d5d9dd", ink)
+                + "".join(P(f"M{x},{y-28} q{d},-20 {2*d},12", stroke="#3fa0dd", w=2.4) for d in (-13, -7, 7, 13)))
+def paved(d, w): return P(d, stroke="#9aa0a8", w=w, extra='stroke-linecap="butt"') + P(d, stroke="#fff", w=2, extra='stroke-dasharray="11 9"')
+
+def W1(t, new):  # river valley
+    water = "M70,0 C130,80 20,150 80,230 S60,320 90,340"; road_d = "M0,196 C130,150 230,230 330,188 S470,150 520,168"
+    b = P(water, stroke="#8ecbee", w=30) + P("M400,0 q45,30 120,22 V0 Z", "#cfe0a8") + paved(road_d, 30 if new else 15) + txt(472, 188 if new else 180, "Main road", 12) + txt(72, 300, "River", 13, rot=-72)
+    if new:
+        b += R(14, 160, 96, 34, "#c79a63", "#7a5a30") + P("M14,160 q48,-22 96,0", stroke="#7a5a30", w=4) + tag(62, 135, "Bridge")
+        b += ic("bigschool", 175, 104) + tag(175, 118, "School") + "".join(ic("house", x, y) for x in (300, 334, 368, 402) for y in (60, 108)) + tag(350, 124, "Houses")
+        b += ic("market", 190, 292) + tag(190, 307, "Supermarket") + ic("post", 312, 292) + tag(312, 307, "Post office") + ic("hotel", 440, 292) + tag(440, 307, "Hotel")
+    else:
+        b += ic("school", 175, 104) + tag(175, 118, "School")
+        b += R(272, 34, 170, 92, "#f4e3a1", "#b89a3c") + "".join(P(f"M{282+18*i},42 v76", stroke="#c9ac4a", w=3) for i in range(9)) + tag(357, 80, "Farmland")
+        b += ic("cinema", 190, 292) + tag(190, 307, "Old cinema") + ic("post", 312, 292) + tag(312, 307, "Post office")
+        b += P("M378,230 q60,-30 132,4 v90 q-70,18 -132,-4 Z", "#b9dfae") + trees((398, 240), (432, 232), (468, 236), (496, 250), (392, 300), (424, 312), (462, 304), (492, 312), (400, 270), (490, 282)) + tag(445, 270, "Forest")
+    return svg(t, b, land="#eef6e2")
+
+def W2(t, new):  # town square with a crossroads and a roundabout
+    b = R(0, 0, 520, 340, "#f4efe3") + paved("M0,190 H520", 26) + paved("M260,0 V340", 20) + C(260, 190, 46, "#9aa0a8") + C(260, 190, 30, "#b7dc9b") + txt(64, 190, "Main road", 12)
+    b += ic("fountain" if new else "statue", 260, 204) + tag(260, 243, "Fountain" if new else "Statue")
+    b += P("M420,0 q10,60 100,66 V0 Z", "#cfe8b4")
+    if new:
+        b += ic("bus", 130, 78) + tag(130, 95, "Bus station") + ic("carpark", 110, 300) + tag(110, 316, "Car park") + ic("museum", 438, 298) + tag(438, 316, "Museum")
+        b += trees(*[(x, 157) for x in (20, 60, 100, 140, 180, 340, 380, 420, 460, 500)])
+    else:
+        b += ic("tennis", 110, 300) + tag(110, 316, "Tennis courts") + ic("bus", 330, 300) + tag(326, 316, "Bus station") + ic("warehouse", 438, 298) + tag(438, 316, "Warehouse")
+    return svg(t, b, land="#f4efe3")
+
+def W3(t, new):  # seaside town
+    b = P("M396,0 C366,80 440,130 404,200 S420,300 392,340 H520 V0 Z", "#f6dfa0") + P("M422,0 C394,80 466,130 430,200 S446,300 418,340 H520 V0 Z", "#8ecbee")
+    b += "".join(P(f"M{x},{y} q8,-7 16,0 t16,0", stroke="#fff", w=2.4) for x, y in ((462, 70), (466, 150), (470, 230), (456, 300))) + txt(482, 190, "Sea", 15, w=700)
+    b += P("M462,262 l34,0 -8,14 -20,0 Z", "#c0483a") + P("M478,262 v-30 l18,26 Z", "#fff", "#3c4a46") + paved("M0,176 C120,140 260,214 392,170", 18) + txt(52, 152, "Main road", 12)
+    if new:
+        b += ic("biglibrary", 108, 100) + tag(108, 114, "Library") + "".join(ic("house", x, y) for x in (244, 280, 316, 352) for y in (70, 116)) + tag(298, 132, "Houses")
+        b += ic("sports", 104, 290) + tag(104, 307, "Sports centre")
+    else:
+        b += ic("library", 108, 100) + tag(108, 114, "Library") + ic("factory", 254, 110) + ic("factory", 340, 110) + tag(297, 126, "Factories")
+        b += R(40, 236, 140, 66, "#cfe8b4", "#8fb873") + tag(110, 269, "Grass")
+    return svg(t, b, land="#f1f7e6")
+
+_town = P("M96,128 C130,80 250,104 330,92 S450,130 436,210 S390,330 270,320 S110,330 86,252 S70,164 96,128 Z", "#f7ddc0", "#c99a6b", 2, 'stroke-dasharray="7 5"')
+_rail = "M226,0 C200,90 282,170 244,250 S250,320 236,340"
+W4 = svg("Oakfield",
+    P("M0,0 h150 q-20,66 -150,74 Z", "#cfe0a8") + P("M20,44 l30,-32 30,32 Z", "#a8bf7a") + '<ellipse cx="462" cy="296" rx="44" ry="26" fill="#8ecbee"/>' + _town
+    + P(_rail, stroke="#6b4a3a", w=13, extra='stroke-dasharray="3 5"') + P(_rail, stroke="#3c4a46", w=3) + tag(204, 30, "Railway") + tag(130, 152, "Town")
+    + paved("M84,240 C180,214 330,262 434,226", 16)
+    + ic("library", 290, 84) + tag(290, 97, "Library") + ic("bank", 368, 84) + tag(368, 97, "Bank") + ic("hospital", 452, 84) + tag(452, 97, "Hospital")
+    + ic("school", 162, 214) + tag(108, 204, "School") + R(116, 262, 108, 48, "#cfe8b4") + trees((132, 270), (206, 270), (206, 294), (132, 294)) + tag(170, 286, "Park")
+    + ic("factory", 356, 186) + trees((306, 152), (306, 190), (340, 208), (380, 208), (408, 186), (406, 148), (330, 122), (372, 112)) + tag(356, 200, "Factory"), land="#eef6e2")
+M_Q = (fig(W1("Millford in 1990", False), W1("Millford in 2020", True)), fig(W2("Ashton in 2000", False), W2("Ashton today", True)),
+       fig(W3("Redhill now", False), W3("Redhill: plan for 2035", True)), fig(W4))
+
 S = []
 # ---------------- A ----------------
 S.append(("A", "What Is a Map Task?", "Dạng bài bản đồ là gì?", f"""
@@ -153,17 +258,17 @@ S.append(("B", "Language for Maps", "Ngôn ngữ mô tả bản đồ", f"""
 <p>Bài bản đồ cần hai nhóm từ: từ chỉ <b>vị trí</b> (mục a đến c) và từ chỉ <b>sự thay đổi</b> (mục d đến f).</p>
 {h3("Compass points", "Các hướng trên bản đồ")}
 <p>Bản đồ thường có mũi tên chữ <b>N</b> chỉ hướng bắc. Bốn hướng chính là <i>north, east, south, west</i>; bốn hướng phụ ghép từ hai hướng chính, trong đó <i>north</i> và <i>south</i> luôn đứng trước: <i>north-east</i>, không viết <i>east-north</i>.</p>
-{M_ROSE}
+{SIDE(M_ROSE)}
 {note("<b>Cách viết:</b> tiếng Anh – Anh dùng dấu gạch nối (<i>north-west</i>), tiếng Anh – Mỹ viết liền (<i>northwest</i>). Các hướng <b>không viết hoa</b>, trừ khi là tên riêng của một vùng (<i>the Northwest</i> là một vùng của nước Mỹ).")}
 {h3("in, on and to", "Phân biệt in, on và to")}
 <p>Ba giới từ này cho biết vật ở <b>bên trong</b>, <b>ở cạnh</b> hay <b>bên ngoài</b> một khu vực. <b>in the south of</b>: nằm bên trong, ở phần phía nam. <b>on the south side of</b>: nằm ở cạnh phía nam. <b>to the south of</b>: nằm bên ngoài, về phía nam.</p>
-{M_GARDEN}
+{SIDE(M_GARDEN)}
 {exv(("There is a pond <b>in the south of</b> the garden.", "Có một cái ao ở phía nam khu vườn (bên trong vườn)."),
      ("There is a wall <b>on the south side of</b> the garden.", "Có một bức tường ở cạnh phía nam của khu vườn."),
      ("There is a car park <b>to the south of</b> the garden.", "Có một bãi đỗ xe về phía nam khu vườn (bên ngoài vườn)."))}
 {h3("Describing locations", "Mô tả vị trí")}
 <p>Để nói vật gì nằm ở đâu, dùng <b>is located / is situated / lies</b> + vị trí, hoặc <b>There is / There are</b> + vật + vị trí. Đường sá, sông và đường sắt dùng <b>run</b>: <i>run through</i> (chạy xuyên qua), <i>run from … to …</i> (chạy từ … đến …).</p>
-{M_EASTON}
+{SIDE(M_EASTON)}
 {exv(("The hospital <b>is located to the north-east of</b> Easton.", "Bệnh viện nằm về phía đông bắc của Easton."),
      ("A lake <b>lies</b> to the south-west of the town.", "Một hồ nước nằm về phía tây nam của thị trấn."),
      ("A railway <b>runs through</b> the town <b>from north to south</b>.", "Một tuyến đường sắt chạy xuyên qua thị trấn từ bắc xuống nam."),
@@ -383,11 +488,11 @@ EX = [
 ]
 GAPS = ("Exercise 5", "Xem bản đồ và hoàn thành hai bài mô tả bằng các từ trong khung. Mỗi từ dùng một lần.", [
  (["around", "east", "extended", "into", "located", "overall", "remained", "replaced", "south", "was"],
-  M_LP + "The plans illustrate how Linden Park has changed since 2000. [[Overall]], the park now has more facilities for visitors, while the lake and the flower garden have [[remained]] unchanged. "
+  SIDE(M_LP) + "The plans illustrate how Linden Park has changed since 2000. [[Overall]], the park now has more facilities for visitors, while the lake and the flower garden have [[remained]] unchanged. "
   "In 2000, there [[was]] a lake in the north-west of the park and a playground in the north-east. A statue stood in the centre, and the tennis courts were [[located]] in the south-west. Visitors could enter the park only from Park Road, which runs along the [[south]] side of the park. "
   "Today, the statue has been [[replaced]] by a café, and the tennis courts have been converted [[into]] a car park. The playground has been [[extended]], and a footpath has been built [[around]] the lake. A second entrance has also been added on the [[east]] side of the park."),
  (["are", "built", "corner", "down", "enlarged", "lies", "place", "to", "way", "whereas"],
-  M_CP + "The maps compare the present layout of Eastgate campus with a plan for 2035. Overall, the campus will gain several new facilities, [[whereas]] the lecture hall will not change. "
+  SIDE(M_CP) + "The maps compare the present layout of Eastgate campus with a plan for 2035. Overall, the campus will gain several new facilities, [[whereas]] the lecture hall will not change. "
   "At present, the library is in the north-west [[corner]] of the campus, and the lecture hall is in the north-east. A car park [[lies]] in the centre, while a sports field and a dormitory [[are]] in the south. "
   "According to the plan, the library will be [[enlarged]], and a sports centre will be [[built]] on the sports field. The dormitory will be knocked [[down]] to make [[way]] for a student centre. The car park will be relocated [[to]] the north of the campus, and a garden will take its [[place]]."),
 ])
@@ -418,9 +523,10 @@ if __name__ == "__main__":
     k = first.index("</h3>") + 5
     prac = first[:k] + M_GF + first[k:] + "".join(render_mc(*e) for e in EXS[1:]) + render_gap(*GAPS)
     total = sum(len(e[2]) for e in EXS)
-    items6 = "".join(f'<div class="wq"><p class="s">{i+1}. {html.escape(q)}</p><textarea class="wa" rows="2" data-k="a-{i+1}" data-q="{i+1}. {html.escape(q)}"></textarea></div>' for i, q in enumerate(Q6))
+    qs = [f'<div class="wq"><p class="s">{i+1}. {html.escape(q)}</p><textarea class="wa" rows="2" data-k="a-{i+1}" data-q="{i+1}. {html.escape(q)}"></textarea></div>' for i, q in enumerate(Q6)]
+    items6 = "".join(f'<div class="wg">{m}<div>{"".join(qs[x:y])}</div></div>' for m, (x, y) in zip(M_Q, ((0, 7), (7, 12), (12, 15), (15, 20))))
     wr, wjs = writing("gg_t1m_", "Writing Task 1: Map", "Exercise 6", "Viết câu mô tả bản đồ", "Exercise 7", "Viết bài Task 1 hoàn chỉnh", items6,
-      '<p>Viết một câu hoàn chỉnh cho mỗi ghi chú dưới đây. Câu 1–7 dùng quá khứ đơn, câu 8–12 dùng hiện tại hoàn thành, câu 13–15 dùng <i>will be + V3</i>, câu 16–20 dùng hiện tại đơn để mô tả vị trí.</p><div class="note"><p><b>Ví dụ:</b> 1990–2020: old market → car park → <i>The old market was converted into a car park between 1990 and 2020.</i></p></div>',
+      '<p>Viết một câu hoàn chỉnh cho mỗi ghi chú dưới đây. Câu 1–7 dùng quá khứ đơn, câu 8–12 dùng hiện tại hoàn thành, câu 13–15 dùng <i>will be + V3</i>, câu 16–20 dùng hiện tại đơn để mô tả vị trí. Nhìn bản đồ bên cạnh mỗi nhóm câu.</p><div class="note"><p><b>Ví dụ:</b> 1990–2020: old market → car park → <i>The old market was converted into a car park between 1990 and 2020.</i></p></div>',
       '<p>Viết bài mô tả hai bản đồ dưới đây, ít nhất 150 từ, theo bố cục bốn đoạn: mở bài, tổng quan, hai đoạn chi tiết.</p>',
       '<div class="box" style="font-weight:400"><i>The maps below show the village of Sandy Bay in 1985 and 2015. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</i></div>' + M_SB)
     prac += wr

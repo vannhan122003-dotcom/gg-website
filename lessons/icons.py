@@ -54,6 +54,10 @@ ICONS = {
   'friendship': ('#f76707', c(8, 8, 3) + c(16, 8, 3) + p('M3 20v-2a5 5 0 0 1 9-3 5 5 0 0 1 9 3v2')),
   'aid': ('#1971c2', p('M12 10c-1.500-3-6-2-4.500 1.500L12 15l4.500-3.500C18 8 13.500 7 12 10z') + c(12, 11, 9.500) + p('M5 20h14')),
 }
+ICONS.update({
+ 'park': ('#2e9e5b', p('M12 3l6 8h-3l4 6H5l4-6H6zM12 17v4')),
+ 'burger': ('#d9480f', p('M4 10c0-4 3.5-6 8-6s8 2 8 6zM3 13.500h18M4 17h16a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z')),
+})
 def svg(slug, size=34):
     color, body = ICONS.get(slug, ('#1d4f91', c(12, 12, 6)))
     return ('<svg width="%d" height="%d" viewBox="-6 -6 36 36" aria-hidden="true" style="flex:none;display:block"><circle cx="12" cy="12" r="18" fill="%s"/>'

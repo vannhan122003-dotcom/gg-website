@@ -16,7 +16,8 @@ def xo2(*rows):
 def para(q, a, av): return f"<li><b>Đề:</b> <i>{q}</i><br>→ {E(a, av)}{tv(a)}</li>"
 
 # ---------------- diagrams (Mr. Nhan's handout diagrams, coloured: process_art/colour.py) ----------------
-def fig(name, alt): return f'<figure style="margin:14px 0 18px;padding:8px;border:1px solid #e3e9ef;border-radius:14px;background:#fff"><img src="pd-{name}.jpg" alt="{alt}" style="width:100%;max-width:720px;height:auto;display:block;margin:0 auto"></figure>'
+def fig(name, alt, side=False): return f'<figure class="pf{" side" if side else ""}" title="Bấm để phóng to · Click to enlarge" onclick="this.classList.toggle(\'big\')"><img src="pd-{name}.jpg" alt="{alt}"></figure>'
+def row(*figs): return '<div class="pfrow">' + "".join(figs) + "</div>"
 M_OJ = fig("oj", "How orange juice is produced")
 M_BRICK = fig("brick", "How bricks are made")
 M_SUGAR = fig("sugar", "How sugar is produced from sugar cane")
@@ -24,6 +25,7 @@ M_NOODLE = fig("noodles", "How instant noodles are made")
 M_MOSQ = fig("mosquito", "The life cycle of a mosquito")
 M_PLASTIC = fig("plastic", "How plastic bottles are recycled")
 
+def SIDE(f): return f.replace('class="pf"', 'class="pf side"')
 S = []
 # ---------------- A ----------------
 S.append(("A", "What Is a Process Task?", "Dạng bài quy trình là gì?", f"""
@@ -32,8 +34,7 @@ S.append(("A", "What Is a Process Task?", "Dạng bài quy trình là gì?", f""
  ["<b>Nhân tạo</b> (<i>man-made</i>)", "Con người hoặc máy móc làm ra sản phẩm. Thường dùng <b>bị động</b>.", E("The oranges <b>are washed</b>.", "Cam được rửa.")],
  ["<b>Tự nhiên</b> (<i>natural</i>)", "Sự việc tự xảy ra. Thường dùng <b>chủ động</b>.", E("The egg <b>hatches</b>.", "Trứng nở.")]])}
 <p><b>Đường thẳng</b> (<i>linear</i>) có điểm đầu và điểm cuối. <b>Vòng tròn</b> (<i>cycle</i>) lặp lại, bước cuối dẫn về bước đầu.</p>
-{M_OJ}
-{M_MOSQ}
+{row(M_OJ, M_MOSQ)}
 {h3("Tenses", "Thì của động từ")}
 <p>Quy trình mô tả việc <b>lặp đi lặp lại theo cùng một cách</b>, nên dùng <b>hiện tại đơn</b>. Bị động: <i>am / is / are + V3</i>. Danh từ số ít và không đếm được dùng <i>is</i>; danh từ số nhiều dùng <i>are</i>.</p>
 {exv(("The juice <b>is packaged</b>.", "Nước ép được đóng gói."),
@@ -52,7 +53,7 @@ S.append(("A", "What Is a Process Task?", "Dạng bài quy trình là gì?", f""
      ("The diagram illustrates the process of produce orange juice.", "of + V-ing", "The diagram illustrates the process of producing orange juice.", "Sơ đồ minh họa quy trình sản xuất nước cam."))}
 {h3("The Overview", "Đoạn tổng quan")}
 <p>Đoạn tổng quan nêu <b>số bước chính</b>, <b>bước đầu</b> và <b>bước cuối</b>. Với vòng tròn, nói rằng quy trình <b>lặp lại</b>. Không kể chi tiết các bước ở giữa.</p>
-{M_PLASTIC}
+{SIDE(M_PLASTIC)}
 {exv(("Overall, there are nine stages in the process, <b>beginning with</b> the collection of used bottles and <b>ending with</b> the production of new items.", "Nhìn chung, quy trình có chín bước, bắt đầu bằng việc thu gom chai đã dùng và kết thúc bằng việc sản xuất đồ mới."),
      ("Overall, plastic recycling is a man-made cycle, from throwing bottles into a bin to making new products.", "Nhìn chung, tái chế nhựa là một vòng quy trình nhân tạo, từ việc bỏ chai vào thùng đến việc làm ra sản phẩm mới."),
      ("Overall, the life cycle of a mosquito is a natural process with four main stages, and it repeats itself continuously.", "Nhìn chung, vòng đời của muỗi là một quy trình tự nhiên gồm bốn giai đoạn chính và lặp lại liên tục."))}
@@ -74,7 +75,7 @@ S.append(("B", "Language for Processes", "Ngôn ngữ mô tả quy trình", f"""
  ["Cùng lúc", "<i>At the same time, Meanwhile</i>"],
  ["Bước cuối", "<i>Finally, At the final stage</i>"]])}
 <p><b>Then</b> có thể đứng đầu câu hoặc sau <i>be</i> (<i>is then washed</i>). Không nối hai câu chỉ bằng dấu phẩy và <i>then</i>; dùng <i>and then</i> hoặc tách thành hai câu.</p>
-{M_PLASTIC}
+{SIDE(M_PLASTIC)}
 {exv(("<b>First</b>, used bottles are thrown into a recycling bin.", "Đầu tiên, chai đã dùng được bỏ vào thùng tái chế."),
      ("<b>After that</b>, they are collected by a truck.", "Sau đó, chúng được xe tải thu gom."),
      ("<b>Finally</b>, the raw material is used to make new products.", "Cuối cùng, nguyên liệu thô được dùng để làm sản phẩm mới."))}
@@ -90,14 +91,14 @@ S.append(("B", "Language for Processes", "Ngôn ngữ mô tả quy trình", f"""
      ("After sorted, the bottles are compressed.", "thiếu being", "After being sorted, the bottles are compressed.", "Sau khi được phân loại, chai được ép khối."))}
 {h3("Linking with which and where", "Nối bằng which và where")}
 <p><b>, which is then + V3</b> nói tiếp về sản phẩm vừa nhắc. <b>, where + mệnh đề</b> nói tiếp về một nơi. <b>, after which + mệnh đề</b> nghĩa là "sau đó". <b>, resulting in / forming</b> + danh từ nêu kết quả.</p>
-{M_SUGAR}
+{SIDE(M_SUGAR)}
 {exv(("The canes are crushed to produce juice, <b>which is then</b> purified.", "Mía được ép để lấy nước, rồi nước này được lọc sạch."),
      ("The juice is moved to an evaporator, <b>where</b> it becomes syrup.", "Nước mía được chuyển đến máy bốc hơi, tại đó nó thành si-rô."),
      ("The crystals are separated from the syrup, <b>after which</b> they are dried and cooled.", "Tinh thể được tách khỏi si-rô, sau đó được sấy khô và làm nguội."),
      ("The juice is heated, <b>forming</b> a thick syrup.", "Nước mía được đun nóng, tạo thành si-rô đặc."))}
 {h3("Cycles and life cycles", "Vòng tròn và vòng đời")}
 <p>Ở bước cuối của vòng tròn, cho biết quy trình quay lại từ đầu: <i>the cycle then begins again</i>, <i>the process repeats itself</i>. Vòng đời thường dùng <i>hatch into</i> (nở thành), <i>develop into</i> (phát triển thành), <i>emerge from</i> (chui ra từ).</p>
-{M_MOSQ}
+{SIDE(M_MOSQ)}
 {exv(("The egg <b>hatches into</b> a larva.", "Trứng nở thành ấu trùng."),
      ("The larva <b>develops into</b> a pupa.", "Ấu trùng phát triển thành nhộng."),
      ("An adult mosquito <b>emerges from</b> the pupa, and <b>the cycle begins again</b> when it lays eggs.", "Muỗi trưởng thành chui ra từ nhộng, và vòng đời bắt đầu lại khi muỗi đẻ trứng."))}
@@ -123,14 +124,12 @@ NW = sum(len(en.split()) for _, en, _ in MODEL)
 S.append(("C", "Writing the Report", "Viết bài hoàn chỉnh", f"""
 {h3("From basic to improved sentences", "Từ câu đơn giản đến câu hoàn chỉnh")}
 <p>Nhiều câu ngắn lặp lại chủ ngữ làm bài rời rạc. Câu tốt <b>gộp</b> các bước liên quan.</p>
-{M_OJ}
-{M_BRICK}
-{M_SUGAR}
+{row(M_OJ, M_BRICK, M_SUGAR)}
 <ul class="ex xo">{"".join(f'<li><span class="x">✗</span> {b}<br><span class="o">✓</span> {E(i, v)}{tv(i)}</li>' for b, i, v in BASIC)}</ul>
 <p class="legend">Câu có dấu ✗ đúng ngữ pháp nhưng lặp và rời rạc.</p>
 {h3("A model answer", "Bài mẫu")}
 <div class="box" style="font-weight:400"><i>The diagram below shows how sugar is produced from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</i></div>
-{M_SUGAR}
+{SIDE(M_SUGAR)}
 {"".join(f'<p><span class="cl {"ind" if k == "Overview" else "dep" if k.startswith("Details") else ""}"><b>{k}</b></span> {en}{tv(en)}</p>' for k, en, _ in MODEL)}
 <p class="legend">{NW} words · tổng quan nêu số bước, bước đầu và bước cuối; đoạn chi tiết thứ nhất mô tả việc trồng, thu hoạch và ép mía, đoạn thứ hai mô tả các bước chế biến nước mía.</p>
 """))
@@ -200,11 +199,11 @@ EX = [("Exercise 1", "Xem sơ đồ làm gạch và chọn đáp án đúng", E1
 EX = [(t_, v_, [(q[0], list(q[1:5]) if len(q) == 6 else q[1], q[-1]) for q in items]) for t_, v_, items in EX]
 GAPS = ("Exercise 4", "Xem sơ đồ và hoàn thành hai bài mô tả bằng các từ trong khung. Mỗi từ dùng một lần.", [
  (["beginning", "being", "Finally", "how", "into", "stages", "turned", "where", "which", "with"],
-  M_PLASTIC + "The diagram illustrates [[how]] plastic bottles are recycled. Overall, there are nine [[stages]] in the process, [[beginning]] with the throwing away of used bottles and ending [[with]] the production of new items. "
+  SIDE(M_PLASTIC) + "The diagram illustrates [[how]] plastic bottles are recycled. Overall, there are nine [[stages]] in the process, [[beginning]] with the throwing away of used bottles and ending [[with]] the production of new items. "
   "First, the bottles are collected by a truck and taken to a recycling centre, [[where]] they are sorted. After [[being]] compressed [[into]] blocks, they are crushed and washed. The plastic is then [[turned]] into pellets, [[which]] are heated to form raw material. "
   "[[Finally]], this material is used to make new products."),
  (["after", "are", "cycle", "develops", "emerges", "hatches", "is", "natural", "Once", "which"],
-  M_MOSQ + "The diagram shows the life [[cycle]] of a mosquito. It is a [[natural]] process with four main stages. First, eggs [[are]] laid on water by an adult mosquito. Each egg then [[hatches]] into a larva, [[which]] breathes through an air tube. "
+  SIDE(M_MOSQ) + "The diagram shows the life [[cycle]] of a mosquito. It is a [[natural]] process with four main stages. First, eggs [[are]] laid on water by an adult mosquito. Each egg then [[hatches]] into a larva, [[which]] breathes through an air tube. "
   "Later, the larva [[develops]] into a pupa. [[Once]] the change inside is complete, an adult mosquito [[emerges]], [[after]] which the whole process [[is]] repeated."),
 ])
 Q6 = ["Orange juice: oranges – transport – factory", "Orange juice: oranges – wash", "Orange juice: after washing → extract juice (After being …)", "Orange juice: waste – use – animal feed", "Orange juice: fresh juice – package, then take to shops",
@@ -217,9 +216,10 @@ if __name__ == "__main__":
     first = render_mc(*EXS[0]); k = first.index("</h3>") + 5
     prac = first[:k] + M_BRICK + first[k:] + "".join(render_mc(*e) for e in EXS[1:]) + render_gap(*GAPS)
     total = sum(len(e[2]) for e in EXS)
-    items6 = "".join(f'<div class="wq"><p class="s">{i+1}. {html.escape(q)}</p><textarea class="wa" rows="2" data-k="a-{i+1}" data-q="{i+1}. {html.escape(q)}"></textarea></div>' for i, q in enumerate(Q6))
+    qs = [f'<div class="wq"><p class="s">{i+1}. {html.escape(q)}</p><textarea class="wa" rows="2" data-k="a-{i+1}" data-q="{i+1}. {html.escape(q)}"></textarea></div>' for i, q in enumerate(Q6)]
+    items6 = "".join(f'<div class="wg">{m}<div>{"".join(qs[n*5:n*5+5])}</div></div>' for n, m in enumerate((M_OJ, M_BRICK, M_PLASTIC, M_MOSQ)))
     wr, wjs = writing("gg_t1p_", "Writing Task 1: Process", "Exercise 5", "Viết câu mô tả quy trình", "Exercise 6", "Viết bài Task 1 hoàn chỉnh", items6,
-      '<p>Viết một câu hoàn chỉnh cho mỗi ghi chú dưới đây, dùng thì hiện tại đơn. Chọn chủ động hoặc bị động cho phù hợp. Các sơ đồ tương ứng ở phần bài học phía trên.</p><div class="note"><p><b>Ví dụ:</b> Plastic: used bottles – throw into bin (first) → <i>First, used bottles are thrown into a bin.</i></p></div>',
+      '<p>Viết một câu hoàn chỉnh cho mỗi ghi chú dưới đây, dùng thì hiện tại đơn. Chọn chủ động hoặc bị động cho phù hợp. Nhìn sơ đồ bên cạnh mỗi nhóm câu.</p><div class="note"><p><b>Ví dụ:</b> Plastic: used bottles – throw into bin (first) → <i>First, used bottles are thrown into a bin.</i></p></div>',
       '<p>Viết bài mô tả sơ đồ dưới đây, ít nhất 150 từ, theo bố cục bốn đoạn: mở bài, tổng quan, hai đoạn chi tiết.</p>',
       '<div class="box" style="font-weight:400"><i>The diagram below shows how instant noodles are made. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</i></div>' + M_NOODLE)
     prac += wr

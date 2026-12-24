@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """PRIVATE preview of «Coherence and Cohesion · Tính mạch lạc và liên kết» (14/12/2026).
 Source: Mr. Nhan's COHERENCE COHESION lesson (Pre H 01/07/2026) + Band 6+ ver.1.0 Unit 4 (unity, consistent pronoun, chain).
-Linking words are taught in Paragraph Structure / a later Transitions lesson, so here they are only mentioned."""
+Section B = Transitions (24/12/2026), from Mr. Nhan's TRANSITIONS lesson (Pre M 03/10/2026)."""
 import html, itertools, os, random, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lesson_kit import *
@@ -27,7 +27,7 @@ S.append(("A", "What Are Coherence and Cohesion?", "Coherence và cohesion là g
    ("Online courses are popular. Some teachers are strict. Many students have laptops.", "Các khóa học trực tuyến phổ biến. Một số giáo viên nghiêm khắc. Nhiều sinh viên có máy tính xách tay. (ba ý rời rạc)",
     "Online courses are popular because they are flexible. Students can watch the lessons at any time and study around a full-time job.", "Các khóa học trực tuyến phổ biến vì linh hoạt. Học viên có thể xem bài giảng bất cứ lúc nào và vừa học vừa làm việc toàn thời gian."))}
 {h3("Cohesion", "Tính liên kết")}
-<p><b>Cohesion</b> nói về <b>ngôn ngữ</b>: các câu được nối với nhau bằng từ vựng và ngữ pháp. Ba công cụ chính là từ nối (<i>linking words</i>), từ thay thế (<i>reference words</i>) như <i>it, they, this, these</i>, và từ đồng nghĩa (<i>synonyms</i>). Trong bài này, phần được nhắc lại có màu {B("xanh")}, từ dùng để nhắc lại có màu {O("cam")}.</p>
+<p><b>Cohesion</b> nói về <b>ngôn ngữ</b>: các câu được nối với nhau bằng từ vựng và ngữ pháp. Ba công cụ chính là từ nối (<i>linking words</i>, xem phần B), từ thay thế (<i>reference words</i>) như <i>it, they, this, these</i>, và từ đồng nghĩa (<i>synonyms</i>). Trong bài này, phần được nhắc lại có màu {B("xanh")}, từ dùng để nhắc lại có màu {O("cam")}.</p>
 {E((f"{B('Electric buses')} produce no exhaust fumes. {O('They')} are also quieter than diesel buses.", "Xe buýt điện không thải khói. Chúng cũng chạy êm hơn xe buýt chạy dầu."),
    (f"{B('The city offers free bus travel to students.')} {O('This policy')} encourages young people to use public transport.", "Thành phố miễn phí xe buýt cho học sinh, sinh viên. Chính sách này khuyến khích người trẻ sử dụng phương tiện công cộng."),
    (f"{B('Elderly people')} often live alone. {O('Older residents')} therefore need community activities.", "Người cao tuổi thường sống một mình. Vì vậy, những cư dân lớn tuổi cần có các hoạt động cộng đồng."))}
@@ -37,7 +37,69 @@ S.append(("A", "What Are Coherence and Cohesion?", "Coherence và cohesion là g
 {X(("Public transport is an important part of city life. It helps people go to work or school. Trains are faster than buses. Some people use motorbikes because they are convenient. Ticket prices are sometimes too high. People also use apps to plan their trips.", "Phương tiện công cộng là một phần quan trọng của đời sống đô thị. Nó giúp mọi người đi làm hoặc đi học. Tàu nhanh hơn xe buýt. Một số người đi xe máy vì tiện. Giá vé đôi khi quá cao. Mọi người cũng dùng ứng dụng để lên kế hoạch chuyến đi.",
     f"Public transport benefits both city residents and the environment. {B('Buses and trains')} carry large numbers of passengers at a low cost, so {O('they')} help workers to save money on travel. {O('They')} also reduce {B('the number of private vehicles')} on the roads. {O('This reduction')} leads to lower carbon emissions and cleaner air.", "Phương tiện công cộng mang lại lợi ích cho cả cư dân thành phố và môi trường. Xe buýt và tàu chở được nhiều hành khách với chi phí thấp, nên giúp người lao động tiết kiệm tiền đi lại. Chúng cũng làm giảm số lượng xe cá nhân trên đường. Sự sụt giảm này giúp giảm lượng khí thải carbon và làm không khí sạch hơn."))}
 """))
-S.append(("B", "Logical Order", "Trình tự hợp lý", f"""
+S.append(("B", "Transitions", "Từ nối", f"""
+<p><b>Từ nối</b> (<i>transitions</i>) cho người đọc biết câu sau liên quan thế nào với câu trước: thêm ý, trái ý, nêu kết quả hay đưa ví dụ. Chọn từ nối theo <b>quan hệ giữa hai ý</b>, không chọn theo việc từ đó nghe hay.</p>
+{h3("Three ways to join ideas", "Ba cách nối ý")}
+
+<p>Từ nối có ba loại về ngữ pháp, và mỗi loại đi với dấu câu riêng. Trạng từ nối như <i>however, therefore</i> đứng đầu câu mới hoặc sau dấu chấm phẩy. Liên từ như <i>but, so, although</i> nối hai mệnh đề trong một câu. Giới từ như <i>despite, due to</i> chỉ đi với danh từ hoặc V-ing.</p>
+{E(("The course is cheap. However, it is very demanding.", "Khóa học rẻ. Tuy nhiên, nó rất nặng."),
+   ("The course is cheap, but it is very demanding.", "Khóa học rẻ nhưng rất nặng."),
+   ("Despite the low price, the course is very demanding.", "Dù giá thấp, khóa học rất nặng."))}
+{h3("Addition", "Bổ sung ý")}
+<figure class="tfig"><img src="tr-addition.jpg" alt="A bicycle in a city cycle lane" loading="lazy"><figcaption>Cycling keeps people fit. <b>In addition</b>, it costs very little.</figcaption></figure>
+<p>Dùng khi câu sau thêm một ý <b>cùng hướng</b> với câu trước. <i>In addition</i> thêm một ý ngang hàng. <i>Moreover</i> và <i>furthermore</i> trang trọng hơn, thường đưa ra một lý do nặng thêm cho lập luận. <i>Also</i> thường đứng trước động từ chính. <i>Besides</i> đi với danh từ hoặc V-ing.</p>
+{E(("Cycling keeps people fit. In addition, it costs very little.", "Đạp xe giúp giữ dáng. Ngoài ra, chi phí rất thấp."),
+   ("The project is expensive. Moreover, it may take ten years to complete.", "Dự án tốn kém. Hơn nữa, có thể mất mười năm mới xong."),
+   ("Museums protect historical objects. They also attract tourists.", "Bảo tàng bảo vệ hiện vật lịch sử. Chúng còn thu hút khách du lịch."),
+   ("Besides creating jobs, new factories support local shops.", "Bên cạnh việc tạo việc làm, nhà máy mới còn hỗ trợ cửa hàng địa phương."))}
+{h3("Contrast", "Tương phản")}
+<figure class="tfig"><img src="tr-urban.jpg" alt="A school computer room" loading="lazy"><img src="tr-rural.jpg" alt="A rural classroom without computers" loading="lazy"><figcaption>Urban schools are often well equipped. <b>In contrast</b>, many rural schools lack computers.</figcaption></figure>
+<p>Dùng khi câu sau <b>đi ngược</b> điều người đọc đang chờ. <i>However</i> là cách chuyển ý chung nhất. <i>On the other hand</i> nêu mặt còn lại của cùng một vấn đề. <i>In contrast</i> so sánh hai đối tượng khác nhau. <i>Although</i> đi với một mệnh đề, còn <i>despite</i> đi với danh từ hoặc V-ing.</p>
+{E(("Online shopping is convenient. However, it produces a lot of packaging.", "Mua sắm trực tuyến tiện lợi. Tuy nhiên, nó tạo ra nhiều bao bì."),
+   ("Living in a city offers more jobs. On the other hand, housing is expensive.", "Sống ở thành phố có nhiều việc làm hơn. Mặt khác, nhà ở đắt tiền."),
+   ("Urban schools are often well equipped. In contrast, many rural schools lack computers.", "Trường thành thị thường được trang bị tốt. Ngược lại, nhiều trường nông thôn thiếu máy tính."),
+   ("Although the museum charges a fee, it attracts many visitors.", "Mặc dù bảo tàng thu phí, nơi đây vẫn thu hút nhiều khách."))}
+{h3("Cause and effect", "Nguyên nhân và kết quả")}
+<figure class="tfig"><img src="tr-cause.jpg" alt="An airplane waiting in thick fog" loading="lazy"><figcaption>Many flights were cancelled <b>due to</b> heavy fog.</figcaption></figure>
+<p>Cần phân biệt từ giới thiệu <b>nguyên nhân</b> với từ giới thiệu <b>kết quả</b>. <i>Because</i> và <i>since</i> đứng trước mệnh đề chỉ nguyên nhân. <i>Due to</i> và <i>because of</i> đứng trước danh từ chỉ nguyên nhân. <i>As a result, therefore, consequently</i> và <i>so</i> đứng trước kết quả.</p>
+{E(("Fewer tourists visited the island because the weather was bad.", "Ít khách đến đảo hơn vì thời tiết xấu."),
+   ("Many flights were cancelled due to heavy fog.", "Nhiều chuyến bay bị hủy do sương mù dày."),
+   ("Fuel prices rose sharply. As a result, bus fares also went up.", "Giá nhiên liệu tăng mạnh. Do đó, giá vé xe buýt cũng tăng."),
+   ("Demand for electric cars is growing; therefore, more charging stations are needed.", "Nhu cầu xe điện đang tăng; vì vậy, cần thêm trạm sạc."))}
+{h3("Example", "Đưa ví dụ")}
+<figure class="tfig"><img src="tr-example.jpg" alt="Recycling bins on a street in Japan" loading="lazy"><figcaption><b>For example</b>, Japan sorts waste into several categories.</figcaption></figure>
+<p><i>For example</i> và <i>for instance</i> mở một câu ví dụ đầy đủ. <i>Such as</i> đứng ngay sau danh từ và liệt kê vài ví dụ trong cùng câu. <i>Namely</i> dùng khi kể <b>đủ tất cả</b> những điều đã nhắc đến.</p>
+{E(("Many countries encourage recycling. For example, Japan sorts waste into several categories.", "Nhiều nước khuyến khích tái chế. Ví dụ, Nhật Bản phân rác thành nhiều loại."),
+   ("Fruits such as mangoes and papayas grow well in tropical climates.", "Các loại quả như xoài và đu đủ phát triển tốt ở khí hậu nhiệt đới."),
+   ("The city faces two main problems, namely traffic and pollution.", "Thành phố đối mặt hai vấn đề chính, cụ thể là kẹt xe và ô nhiễm."))}
+{h3("Sequence", "Trình tự")}
+<figure class="tfig"><img src="tr-sequence.jpg" alt="Clay bricks at a brickworks" loading="lazy"><figcaption>The clay is mixed with water. <b>After that</b>, it is shaped into bricks.</figcaption></figure>
+<p>Trong bài luận, <i>firstly</i> và <i>secondly</i> đánh dấu từng lý do. Khi mô tả quy trình, <i>next, then, after that</i> cho biết bước tiếp theo. <i>Finally</i> báo hiệu ý hoặc bước cuối cùng.</p>
+{E(("Firstly, public transport reduces congestion. Secondly, it lowers pollution.", "Thứ nhất, giao thông công cộng giảm kẹt xe. Thứ hai, nó giảm ô nhiễm."),
+   ("The clay is mixed with water. After that, it is shaped into bricks.", "Đất sét được trộn với nước. Sau đó, nó được tạo hình thành gạch."),
+   ("Finally, the finished products are delivered to shops.", "Cuối cùng, thành phẩm được giao đến cửa hàng."))}
+{h3("Conclusion", "Kết luận")}
+<figure class="tfig"><img src="tr-conclusion.jpg" alt="The inside of a public library" loading="lazy"><figcaption><b>To sum up</b>, the benefits of public libraries are greater than their costs.</figcaption></figure>
+<p><i>In conclusion</i> và <i>to sum up</i> mở <b>đoạn kết bài</b>. <i>Overall</i> thường mở câu tổng quan trong Task 1. Không dùng các từ này để tóm tắt cuối mỗi đoạn thân bài.</p>
+{E(("In conclusion, both governments and individuals should protect the environment.", "Tóm lại, cả chính phủ và cá nhân nên bảo vệ môi trường."),
+   ("To sum up, the benefits of public libraries are greater than their costs.", "Tóm lại, lợi ích của thư viện công lớn hơn chi phí."),
+   ("Overall, the number of visitors rose during the period.", "Nhìn chung, số khách tăng trong giai đoạn này."))}
+{h3("Between paragraphs", "Nối giữa các đoạn")}
+
+<p>Câu đầu của mỗi đoạn cho người đọc biết đoạn đó nối với phần trước thế nào. Nhờ vậy, bốn đoạn của bài luận thành một mạch.</p>
+{E(("The main reason is that public transport can ease congestion.", "Lý do chính là giao thông công cộng có thể giảm kẹt xe. (mở thân bài 1)"),
+   ("Another reason is that it benefits public health.", "Một lý do khác là nó có lợi cho sức khỏe cộng đồng. (mở thân bài 2)"),
+   ("On the other hand, some rural areas still need better roads.", "Mặt khác, một số vùng nông thôn vẫn cần đường tốt hơn. (chuyển sang mặt còn lại)"),
+   ("In conclusion, public transport should be the priority.", "Tóm lại, giao thông công cộng nên được ưu tiên. (mở kết bài)"))}
+{h3("Common mistakes", "Lỗi thường gặp")}
+
+{X(("The plan is useful, however it is costly.", "thiếu dấu câu trước however", "The plan is useful; however, it is costly.", "Kế hoạch hữu ích; tuy nhiên, nó tốn kém."),
+   ("Despite of the rain, the event continued.", "despite không đi với of", "Despite the rain, the event continued.", "Dù trời mưa, sự kiện vẫn tiếp tục."),
+   ("The gym is cheap. In addition, it is always too crowded.", "dùng từ bổ sung cho ý trái ngược", "The gym is cheap. However, it is always too crowded.", "Phòng tập rẻ. Tuy nhiên, lúc nào cũng quá đông."),
+   ("Also, it saves time. Also, it saves money.", "lặp một từ nối", "It saves time. It also saves money.", "Nó tiết kiệm thời gian. Nó còn tiết kiệm tiền."))}
+{note("Không cần mở câu nào cũng bằng từ nối. Nếu quan hệ giữa hai câu đã rõ nhờ từ thay thế hoặc nội dung, hãy bỏ từ nối.")}
+"""))
+S.append(("C", "Logical Order", "Trình tự hợp lý", f"""
 <p>Một đoạn văn mạch lạc đi theo một trình tự rõ ràng. Ba trình tự dưới đây rất hữu ích trong IELTS Writing Task 2.</p>
 {h3("General to specific", "Từ khái quát đến cụ thể")}
 <p>Câu đầu nêu ý khái quát. Các câu sau thu hẹp dần: giải thích, rồi đưa ví dụ cụ thể.</p>
@@ -56,7 +118,7 @@ S.append(("B", "Logical Order", "Trình tự hợp lý", f"""
    ("Many rural areas do not have enough doctors. Patients often travel long distances for basic treatment. Higher salaries could attract more medical staff to these areas.", "Nhiều vùng nông thôn không có đủ bác sĩ. Bệnh nhân thường phải đi xa để được điều trị cơ bản. Mức lương cao hơn có thể thu hút thêm nhân viên y tế đến những vùng này."),
    ("Some graduates lack practical skills. Employers then have to spend time and money on training. Universities can reduce this problem by offering internships.", "Một số sinh viên tốt nghiệp thiếu kỹ năng thực tế. Khi đó, nhà tuyển dụng phải tốn thời gian và tiền bạc để đào tạo. Các trường đại học có thể giảm vấn đề này bằng cách tổ chức thực tập."))}
 """))
-S.append(("C", "Reference Words", "Từ thay thế", f"""
+S.append(("D", "Reference Words", "Từ thay thế", f"""
 <p><b>Từ thay thế</b> (<i>reference words</i>) nhắc lại một điều đã nêu mà không lặp lại nguyên văn. Đây là cách liên kết câu tự nhiên nhất, và không cần thêm từ nối.</p>
 {h3("it, they, them, its and their", "Đại từ và tính từ sở hữu")}
 <p>Dùng <i>it, its</i> cho sự vật, tổ chức hoặc khái niệm ở dạng số ít hoặc không đếm được. Dùng <i>they, them, their</i> cho danh từ số nhiều.</p>
@@ -86,7 +148,7 @@ S.append(("C", "Reference Words", "Từ thay thế", f"""
    ("Cars are replacing bicycles in many towns, although they are better for the environment.", "Ô tô đang thay thế xe đạp ở nhiều thị trấn, mặc dù chúng tốt hơn cho môi trường. (<i>they</i> là ô tô hay xe đạp?)", "Cars are replacing bicycles in many towns, although bicycles are better for the environment.", "Ô tô đang thay thế xe đạp ở nhiều thị trấn, mặc dù xe đạp tốt hơn cho môi trường."),
    ("Large companies often buy small firms because they need new technology.", "Các công ty lớn thường mua lại các công ty nhỏ vì họ cần công nghệ mới. (<i>they</i> là công ty nào?)", "Large companies often buy small firms in order to obtain new technology.", "Các công ty lớn thường mua lại các công ty nhỏ để có được công nghệ mới."))}
 """))
-S.append(("D", "Consistent Pronouns", "Đại từ nhất quán", f"""
+S.append(("E", "Consistent Pronouns", "Đại từ nhất quán", f"""
 <p>Khi đã chọn một chủ ngữ, hãy giữ đúng <b>ngôi</b> và <b>số</b> của chủ ngữ đó trong cả đoạn văn. Đổi đại từ giữa chừng khiến người đọc tưởng rằng câu đang nói về người khác.</p>
 {h3("Keep the same person", "Giữ nguyên ngôi")}
 <p>Lỗi thường gặp là bắt đầu bằng <i>people</i> hoặc <i>students</i> rồi chuyển sang <i>you</i>. Trong bài luận học thuật, tránh dùng <i>you</i> để chỉ mọi người nói chung.</p>
@@ -99,7 +161,7 @@ S.append(("D", "Consistent Pronouns", "Đại từ nhất quán", f"""
    ("Smartphones are useful, but it can distract learners.", "Điện thoại thông minh hữu ích, nhưng <b>nó</b> có thể làm người học mất tập trung.", "Smartphones are useful, but <b>they</b> can distract learners.", "Điện thoại thông minh hữu ích, nhưng <b>chúng</b> có thể làm người học mất tập trung."),
    ("Public transport is cheap, and they reduce traffic.", "Phương tiện công cộng rẻ, và <b>chúng</b> làm giảm lưu lượng xe cộ. (<i>transport</i> không đếm được)", "Public transport is cheap, and <b>it</b> reduces traffic.", "Phương tiện công cộng rẻ, và <b>nó</b> làm giảm lưu lượng xe cộ."))}
 """))
-S.append(("E", "Avoiding Repetition", "Tránh lặp từ", f"""
+S.append(("F", "Avoiding Repetition", "Tránh lặp từ", f"""
 <p>Lặp lại cùng một cụm từ ở mọi câu khiến đoạn văn nặng nề. Tuy nhiên, thay đổi từ quá nhiều lại làm người đọc rối. Mục tiêu là lặp lại vừa đủ để giữ chủ đề.</p>
 {h3("Use a pronoun or combine the sentences", "Dùng đại từ hoặc gộp câu")}
 {X(("Public transport is important. Public transport is cheap. Public transport reduces pollution.", "Phương tiện công cộng quan trọng. Phương tiện công cộng rẻ. Phương tiện công cộng làm giảm ô nhiễm.", "Public transport is important because <b>it</b> is cheap and reduces pollution.", "Phương tiện công cộng quan trọng vì <b>nó</b> rẻ và làm giảm ô nhiễm."),
@@ -116,7 +178,7 @@ S.append(("E", "Avoiding Repetition", "Tránh lặp từ", f"""
    ("Primary schools need more funding. These universities are often overcrowded.", "Trường tiểu học cần thêm kinh phí. Những trường đại học này thường quá đông. (hai loại trường khác nhau)", "Primary schools need more funding. <b>These schools</b> are often overcrowded.", "Trường tiểu học cần thêm kinh phí. <b>Những trường này</b> thường quá đông."))}
 """))
 def para(t, vn): return f'<li>{t}<span class="tv">{vn}</span></li>'
-S.append(("F", "A Complete Paragraph", "Đoạn văn hoàn chỉnh", f"""
+S.append(("G", "A Complete Paragraph", "Đoạn văn hoàn chỉnh", f"""
 <p>Hai đoạn thân bài dưới đây kết hợp tất cả các kỹ năng trên: ý đi theo trình tự hợp lý, đại từ nhất quán, và mỗi câu nhắc lại một phần của câu trước. {O("Màu cam")} là các từ dùng để liên kết.</p>
 {h3("Example paragraphs", "Đoạn văn mẫu")}
 <ul class="ex">{para(f"Working from home can improve employees' finances and well-being. Remote workers do not travel to an office, so {O('they')} spend less on fuel and parking. Over a year, {O('these savings')} can make a real difference to a family's budget. Working from home also gives employees more free time, since {O('they')} no longer spend hours in traffic. Many of {O('them')} use {O('this extra time')} to exercise or to have dinner with their families. {O('Such activities')} reduce stress and strengthen family relationships.",
@@ -212,11 +274,57 @@ KEYS = [("these visitors", "the hotels", "such jobs"), ("this pollution", "their
         ("much of it", "this edible food", "these organisations"), ("they contain", "these substances", "such damage")]
 for s, k in zip(EX4, KEYS):
     for a, b in zip(s[1:], k): assert b.lower() in a.lower(), (a, b)
-EX = [("Exercise 1", "Chọn từ hoặc cụm từ thay thế đúng.", [(s, [c, a, b, d], w) for s, c, a, b, d, w in EX1]),
-      ("Exercise 2", "Chọn câu nối tiếp mạch lạc nhất.", [(s, [c, a, b, d], "Câu đúng phát triển ý của câu trước, và từ nhắc lại (nếu có) chỉ đúng người hoặc vật vừa nêu. Các câu còn lại lạc ý hoặc nhắc tới điều chưa được nêu.") for s, c, a, b, d in EX2]),
-      ("Exercise 3", "Chọn câu viết đúng, với đại từ và từ thay thế nhất quán.", [("", [c, a, b, d], w) for c, a, b, d, w in EX3]),
-      ("Exercise 4", "Chọn thứ tự đúng để bốn câu tạo thành một đoạn văn mạch lạc.", order_items())]
-GAPS = ("Exercise 5", "Hoàn thành mỗi đoạn văn bằng các từ trong khung. Mỗi từ dùng một lần.", [
+# ---------------- TRANSITIONS PRACTICE ----------------
+T1 = [  # sentence, correct, wrong x3, why
+ ("The new policy lowered costs. ______, it reduced the quality of service.", "However", "Therefore", "For example", "In addition", "Hai ý trái ngược."),
+ ("Regular exercise strengthens the heart. ______, it improves sleep.", "In addition", "However", "In contrast", "For example", "Thêm một lợi ích cùng hướng."),
+ ("Heavy rain flooded several streets. ______, many shops closed early.", "As a result", "However", "For instance", "In addition", "Câu sau là kết quả."),
+ ("Many countries promote clean energy. ______, Denmark invests heavily in wind power.", "For example", "Therefore", "However", "In conclusion", "Câu sau là ví dụ."),
+ ("______ the harvest was poor, vegetable prices rose.", "Because", "Although", "Despite", "Therefore", "Mệnh đề nêu nguyên nhân."),
+ ("______ the ticket is expensive, the concert is sold out.", "Although", "Because", "Due to", "So", "Hai ý trái ngược, sau đó là mệnh đề."),
+ ("______ strict safety rules, the factory checks its machines every week.", "Due to", "Because", "Although", "So", "Sau chỗ trống là danh từ chỉ nguyên nhân."),
+ ("______ the heavy traffic, the ambulance arrived on time.", "Despite", "Although", "Because of", "However", "Trái ngược, sau đó là danh từ."),
+ ("Some household tasks, ______ cooking and cleaning, take a lot of time.", "such as", "for example that", "namely that", "so as", "Liệt kê ví dụ ngay sau danh từ."),
+ ("Large supermarkets offer low prices. ______, small local markets sell fresher food.", "On the other hand", "As a result", "For this reason", "To sum up", "Nêu mặt còn lại."),
+ ("Fewer young people choose farming; ______, many villages lack workers.", "consequently", "nevertheless", "for instance", "in contrast", "Câu sau là kết quả."),
+ ("The task was extremely difficult. ______, the team completed it on time.", "Nevertheless", "Therefore", "Moreover", "For example", "Kết quả ngược với dự đoán."),
+ ("Electric cars are quiet. ______, they produce no exhaust fumes.", "Furthermore", "However", "Otherwise", "In contrast", "Thêm một ưu điểm."),
+ ("The clay is shaped into bricks. ______, the bricks are dried in an oven.", "After that", "However", "For example", "Because", "Bước tiếp theo."),
+ ("The country has two official languages, ______ English and French.", "namely", "so", "because", "although", "Kể đủ cả hai."),
+ ("______, governments and citizens share responsibility for the environment.", "In conclusion", "For instance", "In contrast", "Otherwise", "Câu mở kết bài."),
+ ("Cities must reduce traffic; ______, air quality will continue to fall.", "otherwise", "therefore", "for example", "moreover", "Nếu không làm thì điều xấu xảy ra."),
+ ("Urban residents have many hospitals nearby, ______ villagers often travel long distances.", "whereas", "so", "because", "therefore", "So sánh hai đối tượng."),
+ ("______ offering free books, libraries provide quiet places to study.", "Besides", "However", "Moreover", "Although", "Sau chỗ trống là V-ing, ý bổ sung."),
+ ("The museum is free on Sundays, ______ it is very crowded then.", "so", "but", "or", "nor", "Câu sau là kết quả."),
+]
+T2 = [  # correct sentence, wrong x3, why
+ ("The plan is useful; however, it is costly.", "The plan is useful, however it is costly.", "The plan is useful however, it is costly.", "The plan is useful; however it, is costly.", "<i>However</i> nối hai câu cần dấu chấm phẩy (hoặc dấu chấm) trước và dấu phẩy sau."),
+ ("Although public transport is cheap, many people prefer to drive.", "Although public transport is cheap, but many people prefer to drive.", "Although public transport is cheap. Many people prefer to drive.", "Despite public transport is cheap, many people prefer to drive.", "<i>Although</i> không đi cùng <i>but</i> và không đứng một mình thành câu."),
+ ("Despite the high cost, the project continued.", "Despite of the high cost, the project continued.", "Despite the cost was high, the project continued.", "Despite of the cost was high, the project continued.", "<i>Despite</i> + danh từ, không có <i>of</i>."),
+ ("Flights were delayed because of the storm.", "Flights were delayed because the storm.", "Flights were delayed because of the storm was strong.", "Flights were delayed due the storm.", "<i>Because of</i> / <i>due to</i> + danh từ."),
+ ("Demand rose sharply. As a result, prices increased.", "Demand rose sharply. As a result prices, increased.", "Demand rose sharply, as a result, prices increased.", "Demand rose sharply. As result, prices increased.", "<i>As a result,</i> mở câu mới."),
+ ("Many sports, such as football, require teamwork.", "Many sports, such as for example football, require teamwork.", "Many sports, such like football, require teamwork.", "Many sports. Such as football, require teamwork.", "<i>Such as</i> đứng ngay sau danh từ trong cùng câu."),
+ ("The library is free. In addition, it is open every day.", "The library is free. In addition of, it is open every day.", "The library is free. In additional, it is open every day.", "The library is free, in addition it is open every day.", "Cụm đúng là <i>In addition,</i> và mở câu mới."),
+ ("The roads are narrow, so traffic moves slowly.", "The roads are narrow, so that is why traffic moves slowly.", "Because the roads are narrow, so traffic moves slowly.", "The roads are narrow, therefore traffic moves slowly.", "<i>So</i> là liên từ; <i>therefore</i> cần dấu chấm hoặc chấm phẩy."),
+ ("Besides creating jobs, tourism protects traditions.", "Besides to create jobs, tourism protects traditions.", "Besides create jobs, tourism protects traditions.", "Besides it creates jobs, tourism protects traditions.", "<i>Besides</i> + V-ing."),
+ ("Rural areas are quiet, whereas cities are noisy.", "Rural areas are quiet. Whereas cities are noisy.", "Rural areas are quiet, whereas but cities are noisy.", "Rural areas are quiet, whereas of the noisy cities.", "<i>Whereas</i> nối hai mệnh đề trong một câu."),
+ ("The water is polluted; therefore, it is unsafe to drink.", "The water is polluted, therefore it is unsafe to drink.", "The water is polluted; therefore of it is unsafe to drink.", "The water is polluted therefore, it is unsafe to drink.", "Trạng từ nối đứng sau dấu chấm phẩy, có dấu phẩy theo sau."),
+ ("Recycling saves energy. It also reduces waste.", "Recycling saves energy. Also it reduces, waste.", "Recycling saves energy, also reduces it waste.", "Recycling saves energy. It reduces also waste.", "<i>Also</i> đứng trước động từ chính."),
+]
+TGAPS = ("Exercise 3", "Hoàn thành hai đoạn văn bằng các từ nối trong khung. Mỗi từ dùng một lần.", [
+ (["although", "because", "due to", "first of all", "for example", "however", "in addition", "in conclusion", "such as", "therefore"],
+  "<b>Public Libraries</b><br>Public libraries remain valuable for several reasons. [[First of all]], they offer free materials [[such as]] novels and textbooks. [[In addition]], they provide quiet study areas. This is important [[because]] many students live in small, noisy homes. [[For example]], a pupil who shares a bedroom may find it hard to concentrate there. [[However]], some people argue that libraries are outdated [[due to]] the growth of the internet. [[Although]] much information is now online, not every family can afford a computer. Governments should [[therefore]] continue to fund this service. [[In conclusion]], libraries still play an important part in education."),
+ (["because of", "consequently", "even though", "firstly", "for instance", "moreover", "on the other hand", "secondly", "so", "to sum up"],
+  "<b>City Traffic</b><br>Traffic congestion harms cities in two main ways. [[Firstly]], it wastes time. Many employees spend hours on the road [[because of]] long queues of vehicles. [[Consequently]], they arrive at work tired and produce less. [[Secondly]], it damages the environment. Thousands of engines run at the same time, [[so]] the air becomes dirty. [[For instance]], people living near main roads often breathe smoke all day. [[Moreover]], the same smoke leaves black marks on historic buildings. [[Even though]] wider roads seem helpful, they soon fill with more vehicles. Better public transport, [[on the other hand]], reduces the number of cars. [[To sum up]], cities should invest in buses and trains."),
+])
+
+EX = [("Exercise 1", "Chọn từ nối đúng với quan hệ giữa hai ý.", [(s_, [c, a, b, d], w) for s_, c, a, b, d, w in T1]),
+      ("Exercise 2", "Chọn câu dùng từ nối và dấu câu đúng.", [("", [c, a, b, d], w) for c, a, b, d, w in T2]),
+      ("Exercise 4", "Chọn từ hoặc cụm từ thay thế đúng.", [(s, [c, a, b, d], w) for s, c, a, b, d, w in EX1]),
+      ("Exercise 5", "Chọn câu nối tiếp mạch lạc nhất.", [(s, [c, a, b, d], "Câu đúng phát triển ý của câu trước, và từ nhắc lại (nếu có) chỉ đúng người hoặc vật vừa nêu. Các câu còn lại lạc ý hoặc nhắc tới điều chưa được nêu.") for s, c, a, b, d in EX2]),
+      ("Exercise 6", "Chọn câu viết đúng, với đại từ và từ thay thế nhất quán.", [("", [c, a, b, d], w) for c, a, b, d, w in EX3]),
+      ("Exercise 7", "Chọn thứ tự đúng để bốn câu tạo thành một đoạn văn mạch lạc.", order_items())]
+GAPS = ("Exercise 8", "Hoàn thành mỗi đoạn văn bằng các từ trong khung. Mỗi từ dùng một lần.", [
  (["effects", "emissions", "income", "it", "services", "solution", "such", "their", "them", "they"],
   "<b>Cleaner Air in Cities</b><br>Air pollution is a serious concern in many large cities. [[It]] comes mainly from traffic and industry. Thousands of commuters drive to work every day, and [[their]] vehicles release harmful gases. These [[emissions]] can damage the lungs and the heart. The health [[effects]] are especially serious for children because [[they]] breathe faster than adults. Some governments therefore charge drivers a fee to enter the city centre. [[Such]] a policy encourages people to leave the car at home. The [[income]] from the fee can also be spent on public transport. However, charges alone are not a complete [[solution]]. Low-income workers may live far from the centre, and the extra cost can be a heavy burden for [[them]]. Cities should therefore improve bus and train [[services]] at the same time."),
  (["activities", "advantages", "convenience", "fees", "it", "its", "problem", "them", "these", "they"],
@@ -230,15 +338,15 @@ Q6 = ["Solar energy is clean. Solar energy is becoming cheaper.", "Many people b
  "The population of many villages is falling. The falling population forces local schools to close.", "Wind farms produce clean electricity. Wind farms can be noisy.", "Some factories recycle waste water. Recycling waste water protects rivers.",
  "Elderly people often live alone. Volunteers can visit elderly people.", "Many cities host music festivals and food fairs. Music festivals and food fairs bring communities together."]
 EXS = shuffle(EX, 20261214)
-prac = "".join(render_mc(*e) for e in EXS).replace("¶", "<br>") + render_gap(*GAPS)
+prac = "".join(render_mc(*e) for e in EXS[:2]) + render_gap(*TGAPS) + "".join(render_mc(*e) for e in EXS[2:]).replace("¶", "<br>") + render_gap(*GAPS, start=21)
 total = sum(len(e[2]) for e in EXS)
-wr, wjs = writing("gg_cc_", "Coherence and Cohesion", "Exercise 6", "Viết lại câu", "Exercise 7", "Viết lại đoạn văn", bad_items(Q6),
+wr, wjs = writing("gg_cc_", "Coherence and Cohesion", "Exercise 9", "Viết lại câu", "Exercise 10", "Viết lại đoạn văn", bad_items(Q6),
  '<p>Viết lại mỗi mục để không lặp từ. Dùng đại từ (<i>it, they, them, its, their</i>), <i>this / these</i> + danh từ, hoặc <i>such</i> + danh từ.</p><div class="note"><p><b>Ví dụ:</b> Many factories release waste into rivers. Releasing waste into rivers harms fish. → Many factories release waste into rivers. <b>This practice</b> harms fish.</p></div>',
  '<p>Đoạn văn dưới đây đúng ngữ pháp nhưng các ý rời rạc. Viết lại thành một đoạn văn mạch lạc dài 100–130 từ: chọn một ý chính, bỏ các câu lạc ý, sắp xếp theo trình tự hợp lý và liên kết các câu.</p>',
  '<div class="box" style="font-weight:400">Online learning has become more popular in recent years. Many students enjoy using mobile apps to review vocabulary. Teachers should check students\' understanding regularly. It is convenient because students can study at home. A quiet place is necessary for better concentration. Some students feel lonely when they study online. There are many platforms that support online classes. Having a timetable helps students to manage their learning.</div>')
 prac += wr
 lead = ("<b class='k'>Coherence</b> (tính mạch lạc) là các ý được sắp xếp hợp lý và cùng phục vụ một chủ đề. <b class='k'>Cohesion</b> (tính liên kết) là các câu được nối với nhau bằng từ ngữ. "
-        "Bài này hướng dẫn cách sắp xếp ý, dùng từ thay thế, giữ đại từ nhất quán và tránh lặp từ trong IELTS Writing.")
+        "Bài này hướng dẫn cách dùng từ nối, sắp xếp ý, dùng từ thay thế, giữ đại từ nhất quán và tránh lặp từ trong IELTS Writing.")
 crumb = '<div class="crumb"><a href="knowledge-hub.html">Kiến thức Quan trọng</a> › <a href="ielts-structures.html">IELTS Structures · Cấu trúc IELTS</a></div>'
 page_html = page("Coherence and Cohesion", "Tính mạch lạc và liên kết", crumb, lead, S, prac, mc_js(total) + wjs)
 open(OUT, "w").write(page_html)
