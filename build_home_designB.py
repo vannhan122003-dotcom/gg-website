@@ -226,6 +226,13 @@ html{overflow-x:clip}
 .ggb .hdr .burger{color:#fff}
 @media (prefers-reduced-motion:reduce){.ggb .hsky i{animation:none;display:none}}
 @media (prefers-reduced-motion:reduce){.ggb .mq2__t{animation:none}#gg-snow{display:none}}
+/* SANTA SLEIGH 2026 */
+.ggb .hsky .santa{position:absolute;top:8px;left:0;width:230px;height:67px;pointer-events:none;animation:ggsanta 16s linear infinite,ggbob 2.4s ease-in-out infinite;filter:drop-shadow(0 0 8px rgba(255,230,160,.35))}
+.ggb .hsky .santa img{width:100%;height:100%;display:block}
+@keyframes ggsanta{0%{transform:translateX(-260px)}100%{transform:translateX(100vw)}}
+@keyframes ggbob{50%{margin-top:7px}}
+@media (max-width:760px){.ggb .hsky .santa{width:160px;height:47px;top:4px}}
+@media (prefers-reduced-motion:reduce){.ggb .hsky .santa{animation:none;left:58%}}
 @media (max-width:760px){.ggb .rbtn .hat{width:36px;top:-17px;left:-11px}.ggb .mq2 span{font-size:12.5px}}
 </style>
 """
@@ -246,6 +253,7 @@ var n=innerWidth<760?10:18,b=document.createElement('div');b.id='gg-snow';b.setA
 for(var i=0;i<n;i++){var f=document.createElement('i');f.textContent='\u2744';var z=11+Math.random()*10;
 f.style.cssText='left:'+(Math.random()*100)+'%;font-size:'+z+'px;opacity:'+(.75+Math.random()*.25)+';animation-duration:'+(11+Math.random()*10)+'s;animation-delay:-'+(Math.random()*20)+'s';b.appendChild(f);}
 document.body.appendChild(b);
+(function(){var h=document.querySelector('.ggb .hsky');if(!h||h.querySelector('.santa'))return;var s=document.createElement('div');s.className='santa';s.setAttribute('aria-hidden','true');s.innerHTML='<img alt="" width="230" height="67" src="https://ggacademy.edu.vn/wp-content/uploads/2026/12/christmas-santa-sleigh.webp">';h.appendChild(s);})();
 var h=document.querySelector('.ggb .hsky');if(h){for(var j=0;j<(innerWidth<760?16:34);j++){var e=document.createElement('i');e.textContent='\u2744';
 e.style.cssText='left:'+(Math.random()*100)+'%;font-size:'+(7+Math.random()*7)+'px;opacity:'+(.6+Math.random()*.4)+';animation-duration:'+(5+Math.random()*5)+'s;animation-delay:-'+(Math.random()*10)+'s';h.appendChild(e);}}
 })();</script>"""

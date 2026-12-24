@@ -50,6 +50,9 @@ LESSONS = [  # section slug, lesson slug, English title, Vietnamese title, build
     ("ielts-structures", "writing-task-1-map", "Writing Task 1: Map", "Bản đồ",
      "task1_map.py", "task1-map.html",
      "Cách viết IELTS Writing Task 1 dạng bản đồ (map): thì của động từ, đoạn tổng quan, cụm từ chỉ vị trí và sự thay đổi, bài mẫu có dịch nghĩa và hơn 100 câu luyện tập – GG Academy."),
+    ("ielts-structures", "writing-task-1-process", "Writing Task 1: Process", "Quy trình",
+     "task1_process.py", "task1-process.html",
+     "Cách viết IELTS Writing Task 1 dạng quy trình (process): thì hiện tại đơn, thể bị động, từ chỉ thứ tự, đoạn tổng quan, bài mẫu có dịch nghĩa và hơn 90 câu luyện tập – GG Academy."),
 ]
 # lesson pictures kept in preview/ : local file -> (name on the website, alt text)
 IMAGES = {"sp-choppy.png": ("gg-lesson-choppy-sentences.png", "Chopping vegetables into small pieces"),
@@ -57,7 +60,13 @@ IMAGES = {"sp-choppy.png": ("gg-lesson-choppy-sentences.png", "Chopping vegetabl
           "sp-fragment.jpg": ("gg-lesson-sentence-fragments.jpg", "A missing puzzle piece"),
           "hd-exaggeration.jpg": ("gg-lesson-hedging-exaggeration.jpg", "A man exaggerating the size of a fish"),
           "ts-hamburger.png": ("gg-lesson-paragraph-hamburger.png", "Paragraph structure as a hamburger"),
-          "ts-four-areas.png": ("gg-lesson-money-health-education.png", "Money, health and education")}
+          "ts-four-areas.png": ("gg-lesson-money-health-education.png", "Money, health and education"),
+          "pd-oj.jpg": ("gg-process-oj.jpg", "How orange juice is produced"),
+          "pd-brick.jpg": ("gg-process-brick.jpg", "How bricks are made"),
+          "pd-sugar.jpg": ("gg-process-sugar.jpg", "How sugar is produced from sugar cane"),
+          "pd-noodles.jpg": ("gg-process-noodles.jpg", "How instant noodles are made"),
+          "pd-mosquito.jpg": ("gg-process-mosquito.jpg", "The life cycle of a mosquito"),
+          "pd-plastic.jpg": ("gg-process-plastic.jpg", "How plastic bottles are recycled")}
 NO_LEAD = {"ielts-structures"}  # Mr. Nhan 09/12: no intro text under the title (still used for the Google description)
 PJ, MJ = os.path.join(D, "pages.json"), os.path.join(D, "media.json")
 pages = json.load(open(PJ)) if os.path.exists(PJ) else {"sections": {}, "lessons": {}}

@@ -109,6 +109,13 @@ html{overflow-x:clip}
 .ggb-site .mq2 span.v{color:#1b7a3a}
 .ggb-site .mq2 i{font-style:normal;color:#9fc4e8;margin:0 14px;font-size:13px}
 @keyframes ggxmq{from{transform:translateX(calc(-50% - 5px))}to{transform:translateX(0)}}
+/* SANTA SLEIGH 2026 */
+.ggb-site .hsky .santa{position:absolute;top:8px;left:0;width:230px;height:67px;pointer-events:none;animation:ggsanta 16s linear infinite,ggbob 2.4s ease-in-out infinite;filter:drop-shadow(0 0 8px rgba(255,230,160,.35))}
+.ggb-site .hsky .santa img{width:100%;height:100%;display:block}
+@keyframes ggsanta{0%{transform:translateX(-260px)}100%{transform:translateX(100vw)}}
+@keyframes ggbob{50%{margin-top:7px}}
+@media (max-width:760px){.ggb-site .hsky .santa{width:160px;height:47px;top:4px}}
+@media (prefers-reduced-motion:reduce){.ggb-site .hsky .santa{animation:none;left:58%}}
 @media (prefers-reduced-motion:reduce){.ggb-site .hsky i{display:none}.ggb-site .mq2__t{animation:none}}
 @media (max-width:760px){.ggb-site .mq2 span{font-size:12.5px}}
 /* ===== end CHRISTMAS 2026 ===== */
@@ -129,7 +136,8 @@ html{overflow-x:clip}
 </div></div>
 <script>(function(){var p=location.pathname.replace(/\\/+$/,'/');var k=/\\/(ielts|toeic|tieng-anh-nen-tang|tieng-anh-giao-tiep)\\//.test(p)?'/khoa-hoc/':p;
 document.querySelectorAll('.ggb-site .nav a,.ggb-site .mnav a').forEach(function(a){if(new URL(a.href).pathname===k)a.classList.add('on')});})();
-(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;var h=document.querySelector('.ggb-site .hsky');if(!h||h.children.length)return;
+(function(){var h=document.querySelector('.ggb-site .hsky');if(!h||h.querySelector('.santa'))return;var s=document.createElement('div');s.className='santa';s.setAttribute('aria-hidden','true');s.innerHTML='<img alt="" width="230" height="67" src="https://ggacademy.edu.vn/wp-content/uploads/2026/12/christmas-santa-sleigh.webp">';h.appendChild(s);})();
+(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;var h=document.querySelector('.ggb-site .hsky');if(!h||h.querySelector('i'))return;
 for(var j=0;j<(innerWidth<760?16:34);j++){var e=document.createElement('i');e.textContent='\\u2744';
 e.style.cssText='left:'+(Math.random()*100)+'%;font-size:'+(7+Math.random()*7)+'px;opacity:'+(.6+Math.random()*.4)+';animation-duration:'+(5+Math.random()*5)+'s;animation-delay:-'+(Math.random()*10)+'s';h.appendChild(e);}})();</script>
 """

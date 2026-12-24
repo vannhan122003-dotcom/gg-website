@@ -1,0 +1,6 @@
+.hsky .santa{position:absolute;top:8px;left:0;width:230px;height:67px;pointer-events:none;animation:ggsanta 16s linear infinite,ggbob 2.4s ease-in-out infinite;filter:drop-shadow(0 0 8px rgba(255,230,160,.35))}
+.hsky .santa img{width:100%;height:100%;display:block}
+@keyframes ggsanta{0%{transform:translateX(-260px)}100%{transform:translateX(100vw)}}
+@keyframes ggbob{50%{margin-top:7px}}
+@media (max-width:760px){.hsky .santa{width:160px;height:47px;top:4px}}
+@media (prefers-reduced-motion:reduce){.hsky .santa{animation:none;left:58%}}
